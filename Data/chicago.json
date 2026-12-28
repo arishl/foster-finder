@@ -1,0 +1,9 @@
+[
+  {
+    "id":"mirabella-chicago","name":"Mirabella Italian Cuisine","city":"Chicago","state":"IL","stateName":"Illinois",
+    "address":"3454 W Addison St","phone":"7734631962","lat":41.94686,"lon":-87.71444,"zone":"America/Chicago",
+    "price":25,"priceUnit":"forTwo","dish":"Bananas Foster","note":"Prepared tableside for two at this Irving Park Italian restaurant.",
+    "menu":"https://mirabellaitaliancuisinechicago.com/menu","hoursURL":"https://mirabellaitaliancuisine.com/",
+    "hours":[["11:00-21:00"],[],["15:00-22:00"],["15:00-22:00"],["15:00-22:00"],["15:00-22:00"],["15:00-22:00"]]
+  }
+]

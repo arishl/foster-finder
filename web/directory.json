@@ -1,0 +1,3929 @@
+[
+  {
+    "id": "brennans-new-orleans",
+    "name": "Brennan’s",
+    "city": "New Orleans",
+    "state": "LA",
+    "address": "417 Royal Street",
+    "lat": 29.95615,
+    "lon": -90.06665,
+    "zone": "America/Chicago",
+    "price": 14,
+    "dish": "World Famous Bananas Foster",
+    "note": "Per person, two-person minimum. Brennan’s created the dish in 1951 and still flambés it tableside at breakfast, lunch and dinner.",
+    "menu": "https://www.brennansneworleans.com/menus/dessert/",
+    "hoursURL": "https://www.brennansneworleans.com/about",
+    "hours": [
+      [
+        "08:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "08:00-14:00",
+        "17:45-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "arnauds-new-orleans",
+    "name": "Arnaud’s",
+    "city": "New Orleans",
+    "state": "LA",
+    "address": "813 Bienville Street",
+    "lat": 29.95574,
+    "lon": -90.06868,
+    "zone": "America/Chicago",
+    "price": 14,
+    "dish": "Bananas Foster",
+    "note": "Per person, two-person minimum. Dark rum flambé with French vanilla ice cream. Sunday jazz brunch offers it for a $5 supplement per person.",
+    "menu": "https://www.arnaudsrestaurant.com/menus/dessert-menu/",
+    "hoursURL": "https://www.arnaudsrestaurant.com/contact/",
+    "hours": [
+      [
+        "10:00-13:30"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "11:30-13:30",
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "brennans-houston",
+    "name": "Brennan’s of Houston",
+    "city": "Houston",
+    "state": "TX",
+    "address": "3300 Smith Street",
+    "lat": 29.74311,
+    "lon": -95.38155,
+    "zone": "America/Chicago",
+    "price": 14,
+    "dish": "Brennan’s Bananas Foster",
+    "note": "The sample dessert menu lists a tableside flambé with Caribbean rum and cinnamon. Private dining menus differ.",
+    "menu": "https://www.brennanshouston.com/menu/dessert/",
+    "hoursURL": "https://www.brennanshouston.com/location/brennans-houston/",
+    "hours": [
+      [
+        "10:00-14:00",
+        "16:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "16:00-21:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "berns-tampa",
+    "name": "Bern’s Steak House",
+    "city": "Tampa",
+    "state": "FL",
+    "address": "1208 South Howard Avenue",
+    "lat": 27.93153,
+    "lon": -82.48281,
+    "zone": "America/New_York",
+    "price": 34,
+    "dish": "Bananas Foster for Two",
+    "note": "Price for two. The Harry Waugh Dessert Room opens at 6 PM and serves caramelized bananas with brandy, rum and banana liqueur.",
+    "menu": "https://bernssteakhouse.com/wp-content/uploads/2026/11/Dessert-Menu-92026.pdf#page=3",
+    "hoursURL": "https://bernssteakhouse.com/contact/",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-23:00"
+      ],
+      [
+        "17:00-23:00"
+      ]
+    ],
+    "service": [
+      [
+        "18:00-22:00"
+      ],
+      [],
+      [
+        "18:00-22:00"
+      ],
+      [
+        "18:00-22:00"
+      ],
+      [
+        "18:00-22:00"
+      ],
+      [
+        "18:00-23:00"
+      ],
+      [
+        "18:00-23:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "sperrys-belle-meade",
+    "name": "Sperry’s Belle Meade",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "5109 Harding Pike",
+    "lat": 36.10481,
+    "lon": -86.86841,
+    "zone": "America/Chicago",
+    "price": 22,
+    "dish": "Bananas Foster for Two",
+    "note": "The dinner menu lists one shared dessert for two at this Belle Meade steakhouse.",
+    "menu": "https://www.sperrys.com/belle-meade-menu",
+    "hoursURL": "https://www.sperrys.com/belle-meade",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "sperrys-cool-springs",
+    "name": "Sperry’s Cool Springs",
+    "city": "Franklin",
+    "state": "TN",
+    "address": "650 Frazier Drive",
+    "lat": 35.944,
+    "lon": -86.824,
+    "zone": "America/Chicago",
+    "price": 22,
+    "dish": "Bananas Foster for Two",
+    "note": "Price for two, flambéed tableside. Listed on the dinner menu from 3 PM. Call to check earlier availability.",
+    "menu": "https://www.sperrys.com/menus/dessert-menu?location=sperrys-cool-springs",
+    "hoursURL": "https://www.sperrys.com/cool-springs",
+    "hours": [
+      [
+        "10:30-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "service": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "el-gaucho-seattle",
+    "name": "El Gaucho Seattle",
+    "city": "Seattle",
+    "state": "WA",
+    "address": "2200 Western Ave, Ste 101",
+    "lat": 47.6123,
+    "lon": -122.3462,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé for at least two. Price is per person before a 20% service charge. Hours end at last seating.",
+    "menu": "https://elgaucho.com/seattle/",
+    "hoursURL": "https://elgaucho.com/seattle/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "el-gaucho-bellevue",
+    "name": "El Gaucho Bellevue",
+    "city": "Bellevue",
+    "state": "WA",
+    "address": "450 108th Ave NE",
+    "lat": 47.61486,
+    "lon": -122.19454,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "dish": "Bananas Foster",
+    "note": "Prepared tableside. Two orders minimum, priced per person before a 20% service charge. Last seating is at 9 pm.",
+    "menu": "https://elgaucho.com/bellevue/",
+    "hoursURL": "https://elgaucho.com/bellevue/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "el-gaucho-portland",
+    "name": "El Gaucho Portland",
+    "city": "Portland",
+    "state": "OR",
+    "address": "319 SW Broadway",
+    "lat": 45.5216,
+    "lon": -122.6784,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "dish": "Bananas Foster",
+    "note": "Flambéed at your table. Two orders minimum, priced per person before a 20% service charge.",
+    "menu": "https://elgaucho.com/portland/",
+    "hoursURL": "https://elgaucho.com/portland/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:30-22:00"
+      ],
+      [
+        "16:30-22:00"
+      ],
+      [
+        "16:30-22:00"
+      ],
+      [
+        "16:30-23:00"
+      ],
+      [
+        "16:30-23:00"
+      ]
+    ]
+  },
+  {
+    "id": "delmonico-las-vegas",
+    "name": "Delmonico Steakhouse",
+    "city": "Las Vegas",
+    "state": "NV",
+    "address": "3355 S Las Vegas Blvd",
+    "lat": 36.12315,
+    "lon": -115.16918,
+    "zone": "America/Los_Angeles",
+    "price": 28,
+    "dish": "Bananas Foster for Two",
+    "note": "Price covers two guests. Prepared tableside with house-made vanilla ice cream. Confirm lunch availability before visiting.",
+    "menu": "https://delmonicosteakhouse.com/menus/",
+    "hoursURL": "https://delmonicosteakhouse.com/contact/",
+    "hours": [
+      [
+        "11:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "11:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "11:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "11:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "11:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "11:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "11:30-14:00",
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "michels-honolulu",
+    "name": "Michel’s at the Colony Surf",
+    "city": "Honolulu",
+    "state": "HI",
+    "address": "2895 Kalākaua Ave",
+    "lat": 21.26228,
+    "lon": -157.82136,
+    "zone": "Pacific/Honolulu",
+    "price": 18,
+    "dish": "Hawaiian Apple Bananas Foster",
+    "note": "Local apple bananas with dark rum and vanilla gelato. Priced per person, minimum two. Last seating is at 9 pm.",
+    "menu": "https://michelshawaii.com/pdf/menu.pdf",
+    "hoursURL": "https://michelshawaii.com/",
+    "hours": [
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "dal-rae-pico-rivera",
+    "name": "Dal Rae",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "address": "9023 E Washington Blvd",
+    "lat": 33.983,
+    "lon": -118.096,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "dish": "Bananas Foster",
+    "note": "The restaurant lists Bananas Foster as a tableside specialty on its About page. Call to confirm the price and serving times.",
+    "menu": "https://www.dalrae.com/menus/",
+    "hoursURL": "https://www.dalrae.com/location/dal-rae-restaurant/",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ]
+    ]
+  },
+  {
+    "id": "storyville-chicago",
+    "name": "Storyville",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "712 N Clark St",
+    "lat": 41.89537,
+    "lon": -87.63124,
+    "zone": "America/Chicago",
+    "price": 14,
+    "dish": "Bananas Foster",
+    "note": "Flambéed tableside with white rum, pecans and chocolate. The kitchen closes before the bar.",
+    "menu": "https://storyvillechicago.com/menu/dessert/",
+    "hoursURL": "https://storyvillechicago.com/hours/",
+    "hours": [
+      [
+        "11:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-02:00"
+      ],
+      [
+        "16:00-02:00"
+      ],
+      [
+        "11:00-03:00"
+      ]
+    ],
+    "service": [
+      [
+        "16:00-22:30"
+      ],
+      [
+        "16:00-22:30"
+      ],
+      [
+        "16:00-22:30"
+      ],
+      [
+        "16:00-22:30"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "1875-french-lick",
+    "name": "1875: The Steakhouse",
+    "city": "French Lick",
+    "state": "IN",
+    "address": "8670 West State Road 56",
+    "lat": 38.55417,
+    "lon": -86.62083,
+    "zone": "America/Indiana/Indianapolis",
+    "price": 36,
+    "dish": "Bananas Foster for Two",
+    "note": "A citrus and rum flambé over vanilla ice cream. Ask about tableside availability when reserving.",
+    "menu": "https://www.frenchlick.com/1875-main-menu.htm",
+    "hoursURL": "https://www.frenchlick.com/dining.htm",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "golden-steer-nyc",
+    "name": "Golden Steer at One Fifth",
+    "city": "New York",
+    "state": "NY",
+    "address": "1 Fifth Ave",
+    "lat": 40.732062,
+    "lon": -73.996293,
+    "zone": "America/New_York",
+    "price": 26,
+    "dish": "Bananas Foster",
+    "note": "Dark rum flambé with house-made vanilla ice cream. The listed end time is the last seating.",
+    "menu": "https://goldensteer.com/pages/new-york/",
+    "hoursURL": "https://goldensteer.com/pages/new-york/",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "italian-prime-depew",
+    "name": "Italian Prime at Salvatore’s",
+    "city": "Depew",
+    "state": "NY",
+    "address": "6461 Transit Rd",
+    "lat": 42.93663,
+    "lon": -78.69612,
+    "zone": "America/New_York",
+    "price": 32.95,
+    "dish": "Bananas Foster for Two",
+    "note": "Made at your table with cinnamon and brown sugar, then spooned over vanilla gelato.",
+    "menu": "https://salvatoreshospitality.com/locations/italian-prime/",
+    "hoursURL": "https://salvatoreshospitality.com/locations/italian-prime/contact/",
+    "hours": [
+      [
+        "16:00-20:30"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "16:30-22:00"
+      ],
+      [
+        "16:30-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "monterey-nyc",
+    "name": "Monterey",
+    "city": "New York",
+    "state": "NY",
+    "address": "37 E 50th St",
+    "lat": 40.757612,
+    "lon": -73.974714,
+    "zone": "America/New_York",
+    "price": 36,
+    "dish": "Bananas Foster for Two",
+    "note": "Tableside rum flambé with candied pecans and vanilla ice cream. Check with the restaurant for daytime service.",
+    "menu": "https://www.montereyny.com/menu/desserts/",
+    "hoursURL": "https://www.opentable.com/r/monterey-new-york-1",
+    "hours": [
+      [],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:30"
+      ],
+      [
+        "17:00-22:30"
+      ]
+    ],
+    "service": [
+      [],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:30"
+      ],
+      [
+        "17:00-22:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "slims-bal-harbour",
+    "name": "Slim’s",
+    "city": "Bal Harbour",
+    "state": "FL",
+    "address": "9700 Collins Ave, Suite 101",
+    "lat": 25.88856,
+    "lon": -80.12474,
+    "zone": "America/New_York",
+    "price": 26,
+    "dish": "Bananas Foster",
+    "note": "A tableside flambé with walnuts and vanilla ice cream. Brunch has a separate French toast version.",
+    "menu": "https://slimsbalharbour.com/",
+    "hoursURL": "https://www.balharbourshops.com/store-directory/slims/",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "mirabella-chicago",
+    "name": "Mirabella Italian Cuisine",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3454 W Addison St",
+    "phone": "7734631962",
+    "lat": 41.94686,
+    "lon": -87.71444,
+    "zone": "America/Chicago",
+    "price": 25,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Prepared tableside for two at this Irving Park Italian restaurant.",
+    "menu": "https://mirabellaitaliancuisinechicago.com/menu",
+    "hoursURL": "https://mirabellaitaliancuisine.com/",
+    "hours": [
+      [
+        "11:00-21:00"
+      ],
+      [],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "evangelines-st-louis",
+    "name": "Evangeline’s Bistro & Music House",
+    "city": "St. Louis",
+    "state": "MO",
+    "stateName": "Missouri",
+    "address": "512 N Euclid Ave",
+    "lat": 38.64922,
+    "lon": -90.26102,
+    "zone": "America/Chicago",
+    "price": 12,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Tableside flambé costs $6 extra. Brunch and late-night menus differ.",
+    "menu": "https://www.evangelinesstl.com/menu/",
+    "hoursURL": "https://www.evangelinesstl.com/",
+    "hours": [
+      [
+        "10:30-15:00"
+      ],
+      [],
+      [],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "10:30-15:00",
+        "16:00-23:00"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "giannis-wayzata",
+    "name": "Gianni’s Steakhouse & Seafood",
+    "city": "Wayzata",
+    "state": "MN",
+    "stateName": "Minnesota",
+    "address": "635 Lake Street East",
+    "lat": 44.96965,
+    "lon": -93.5133,
+    "zone": "America/Chicago",
+    "price": 18,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with Sebastian Joe’s vanilla ice cream. Hours follow the kitchen schedule.",
+    "menu": "https://www.giannis-steakhouse.com/menu/desserts/",
+    "hoursURL": "https://www.giannis-steakhouse.com/location/giannis-steakhouse-and-seafood/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "carbones-hartford",
+    "name": "Carbone’s Hartford",
+    "city": "Hartford",
+    "state": "CT",
+    "stateName": "Connecticut",
+    "address": "91 Columbus Blvd",
+    "lat": 41.7631,
+    "lon": -72.6689,
+    "zone": "America/New_York",
+    "price": 18,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside preparation with caramel sauce and vanilla gelato. Check before ordering at lunch.",
+    "menu": "https://www.carboneshartford.com/menus/",
+    "hoursURL": "https://www.carboneshartford.com/location/carbones-hartford/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "service": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "occidental-washington",
+    "name": "The Occidental",
+    "city": "Washington",
+    "state": "DC",
+    "stateName": "District of Columbia",
+    "address": "1475 Pennsylvania Ave NW",
+    "lat": 38.8964,
+    "lon": -77.0339,
+    "zone": "America/New_York",
+    "price": 26,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with walnuts, rum and vanilla ice cream. Check availability before dinner.",
+    "menu": "https://theoccidentaldc.com/",
+    "hoursURL": "https://www.downtowndc.org/explore/places/the-occidental/",
+    "hours": [
+      [
+        "10:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "10:00-14:30",
+        "17:00-22:00"
+      ]
+    ],
+    "service": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "mendenhall-inn",
+    "name": "Mendenhall Inn",
+    "city": "Mendenhall",
+    "state": "PA",
+    "stateName": "Pennsylvania",
+    "address": "323 Kennett Pike",
+    "lat": 39.8547,
+    "lon": -75.6413,
+    "zone": "America/New_York",
+    "price": 12,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Flambéed tableside with banana liqueur and rum. Dinner hours end at last seating. Sunday brunch also lists this dessert.",
+    "menu": "https://www.mendenhallinn.com/menus/",
+    "hoursURL": "https://www.mendenhallinn.com/location/mendenhall-inn/",
+    "hours": [
+      [
+        "10:00-14:30",
+        "15:00-20:00"
+      ],
+      [],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "15:00-20:30"
+      ],
+      [
+        "15:00-20:30"
+      ]
+    ],
+    "service": [
+      [
+        "10:00-13:00",
+        "15:00-20:00"
+      ],
+      [],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "15:00-20:30"
+      ],
+      [
+        "15:00-20:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "fava-glen-mills",
+    "name": "Fava Ristorante Italiano",
+    "city": "Glen Mills",
+    "state": "PA",
+    "stateName": "Pennsylvania",
+    "address": "1102 Baltimore Pike, Suite 101",
+    "lat": 39.882074,
+    "lon": -75.541041,
+    "zone": "America/New_York",
+    "price": 15,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with vanilla gelato. The menu lists a per-person price and OpenTable indicates a two-person minimum.",
+    "menu": "https://favaglenmills.com/food-menu",
+    "hoursURL": "https://favaglenmills.com/",
+    "hours": [
+      [
+        "10:30-20:30"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "10:30-21:00"
+      ]
+    ],
+    "service": [
+      [
+        "14:00-20:30"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "le-petit-triangle-cleveland",
+    "name": "Le Petit Triangle Café",
+    "city": "Cleveland",
+    "state": "OH",
+    "stateName": "Ohio",
+    "address": "1881 Fulton Rd",
+    "lat": 41.4853,
+    "lon": -81.7102,
+    "zone": "America/New_York",
+    "price": 11,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Sautéed bananas with rum and Mitchell’s vanilla ice cream. Listed on both daytime and dessert menus.",
+    "menu": "https://lepetittriangle.com/",
+    "hoursURL": "https://lepetittriangle.com/",
+    "hours": [
+      [
+        "10:00-20:00"
+      ],
+      [],
+      [],
+      [
+        "10:00-21:00"
+      ],
+      [
+        "10:00-21:00"
+      ],
+      [
+        "10:00-21:30"
+      ],
+      [
+        "10:00-21:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "steakhouse-85-new-brunswick",
+    "name": "Steakhouse 85",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "stateName": "New Jersey",
+    "address": "85 Church St",
+    "lat": 40.49532,
+    "lon": -74.44353,
+    "zone": "America/New_York",
+    "price": 9,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Bananas sautéed in rum and brown sugar, served with vanilla ice cream. Confirm the price for dinner.",
+    "menu": "https://steakhouse85.com/menus.html",
+    "hoursURL": "https://www.opentable.com/steakhouse-85",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "golden-steer-las-vegas",
+    "name": "Golden Steer Steakhouse",
+    "city": "Las Vegas",
+    "state": "NV",
+    "stateName": "Nevada",
+    "address": "308 W Sahara Ave",
+    "lat": 36.14406,
+    "lon": -115.1591,
+    "zone": "America/Los_Angeles",
+    "price": 25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with cinnamon, rum and banana liqueur. Last seating is at 9:45 PM.",
+    "menu": "https://goldensteer.com/pages/las-vegas",
+    "hoursURL": "https://goldensteer.com/pages/las-vegas",
+    "hours": [
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "hugos-cellar-las-vegas",
+    "name": "Hugo’s Cellar",
+    "city": "Las Vegas",
+    "state": "NV",
+    "stateName": "Nevada",
+    "address": "202 Fremont St",
+    "lat": 36.1697,
+    "lon": -115.1437,
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster for Two",
+    "note": "Classic tableside flambé for two at the Four Queens Hotel & Casino.",
+    "menu": "https://www.fourqueens.com/pdf/hugos_cellar_specialty_menu.pdf",
+    "hoursURL": "https://www.fourqueens.com/dining/hugos_cellar/index.php",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "bimini-steakhouse-reno",
+    "name": "Bimini Steakhouse",
+    "city": "Reno",
+    "state": "NV",
+    "stateName": "Nevada",
+    "address": "2707 S Virginia St",
+    "lat": 39.4975,
+    "lon": -119.8006,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The Peppermill lists a tableside flambé for two or more. Confirm the price when booking.",
+    "menu": "https://www.peppermillreno.com/dining/fine-dining/bimini-steakhouse",
+    "hoursURL": "https://www.peppermillreno.com/dining/fine-dining/bimini-steakhouse",
+    "hours": [
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-22:00"
+      ],
+      [
+        "17:30-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "porterhouse-san-mateo",
+    "name": "Porterhouse",
+    "city": "San Mateo",
+    "state": "CA",
+    "stateName": "California",
+    "address": "164 S B St",
+    "lat": 37.5656,
+    "lon": -122.3238,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The restaurant lists Bananas Foster among its tableside specialties. Ask for the current price.",
+    "menu": "https://www.porterhousesanmateo.com/",
+    "hoursURL": "https://www.porterhousesanmateo.com/",
+    "hours": [
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "buzzard-billys-des-moines",
+    "name": "Buzzard Billy’s Des Moines",
+    "city": "Des Moines",
+    "state": "IA",
+    "stateName": "Iowa",
+    "address": "615 3rd St",
+    "lat": 41.59054,
+    "lon": -93.62144,
+    "zone": "America/Chicago",
+    "price": 8.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The dessert is flambéed tableside. Weekend breakfast has a separate French toast version.",
+    "menu": "https://desmoines.buzzardbillys.com/des-moines-buzzard-billy-s-des-moines-food-menu",
+    "hoursURL": "https://desmoines.buzzardbillys.com/",
+    "hours": [
+      [
+        "08:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "08:00-23:00"
+      ],
+      [
+        "08:00-23:00"
+      ]
+    ],
+    "service": [
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "buzzard-billys-lincoln",
+    "name": "Buzzard Billy’s Lincoln",
+    "city": "Lincoln",
+    "state": "NE",
+    "stateName": "Nebraska",
+    "address": "247 N 8th St, Suite 101",
+    "lat": 40.81565,
+    "lon": -96.7099,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Prepared tableside with dark rum. Brunch and game-day hours vary.",
+    "menu": "https://lincoln.buzzardbillys.com/lincoln-haymarket-district-buzzard-billy-s-food-menu",
+    "hoursURL": "https://lincoln.buzzardbillys.com/",
+    "hours": [
+      [
+        "10:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "10:00-23:00"
+      ]
+    ],
+    "service": [
+      [
+        "14:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "14:00-23:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "olivias-jonesville",
+    "name": "Olivia’s Chop House",
+    "city": "Jonesville",
+    "state": "MI",
+    "stateName": "Michigan",
+    "address": "205 E Chicago St",
+    "lat": 41.9835,
+    "lon": -84.6634,
+    "zone": "America/Detroit",
+    "price": 14,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Classic tableside presentation with vanilla bean ice cream.",
+    "menu": "https://www.oliviaschophouse.com/lunch",
+    "hoursURL": "https://www.oliviaschophouse.com/contact",
+    "hours": [
+      [],
+      [],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "touch-of-tuscany-hurricane",
+    "name": "Touch of Tuscany",
+    "city": "Hurricane",
+    "state": "UT",
+    "stateName": "Utah",
+    "address": "4059 S Jellystone Rd, 2nd Floor",
+    "lat": 37.15727,
+    "lon": -113.3831,
+    "zone": "America/Denver",
+    "price": 16,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "House-made rum caramel sauce, cinnamon and ice cream. Upstairs in the Ropes Complex at Jellystone Park.",
+    "menu": "https://touchoftuscanyutah.com/menu",
+    "hoursURL": "https://touchoftuscanyutah.com/",
+    "hours": [
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-22:00"
+      ],
+      [
+        "12:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "afton-house-inn",
+    "name": "Afton House Inn",
+    "city": "Afton",
+    "state": "MN",
+    "stateName": "Minnesota",
+    "address": "3291 S St Croix Trail",
+    "lat": 44.9045,
+    "lon": -92.7826,
+    "zone": "America/Chicago",
+    "price": 11,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé on Friday and Saturday evenings only. Confirm seasonal hours before visiting.",
+    "menu": "https://aftonhouseinn.com/eat-drink/fine-dining/",
+    "hoursURL": "https://aftonhouseinn.com/eat-drink/fine-dining/",
+    "hours": [
+      [
+        "17:00-20:00"
+      ],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "dowlings-at-the-carlyle",
+    "name": "Dowling’s at The Carlyle",
+    "city": "New York",
+    "state": "NY",
+    "stateName": "New York",
+    "address": "981 Madison Ave",
+    "lat": 40.7743,
+    "lon": -73.9633,
+    "zone": "America/New_York",
+    "price": 32,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with orange caramel and rum raisin ice cream. Check with the restaurant about daytime service.",
+    "menu": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/dowlings-at-the-carlyle/dowlings-at-the-carlyle-dining-menu",
+    "hoursURL": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/dowlings-at-the-carlyle",
+    "hours": [
+      [
+        "08:00-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:30"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:30"
+      ]
+    ],
+    "service": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:30"
+      ],
+      [
+        "17:00-22:30"
+      ]
+    ]
+  },
+  {
+    "id": "hys-honolulu",
+    "name": "Hy’s Steak House",
+    "city": "Honolulu",
+    "state": "HI",
+    "stateName": "Hawaii",
+    "address": "2440 Kūhiō Ave",
+    "lat": 21.27762,
+    "lon": -157.8229,
+    "zone": "Pacific/Honolulu",
+    "price": 25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with orange curaçao, cinnamon and dark rum. Hours end at last seating.",
+    "menu": "https://hyswaikiki.com/menus/",
+    "hoursURL": "https://hyswaikiki.com/reservations/",
+    "hours": [
+      [
+        "17:00-21:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-21:30"
+      ],
+      [
+        "17:00-21:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "stonehouse-montecito",
+    "name": "Stonehouse at San Ysidro Ranch",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "stateName": "California",
+    "address": "900 San Ysidro Lane",
+    "lat": 34.4477,
+    "lon": -119.6144,
+    "zone": "America/Los_Angeles",
+    "price": 28,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Dark rum flambé with Tahitian vanilla ice cream. Listed at lunch and dinner.",
+    "menu": "https://www.stonehouserestaurant.com/best-restaurants-montecito-menus",
+    "hoursURL": "https://www.stonehouserestaurant.com/",
+    "hours": [
+      [
+        "07:00-09:30",
+        "10:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ]
+    ],
+    "service": [
+      [
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "tableau-new-orleans",
+    "name": "Tableau",
+    "city": "New Orleans",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "616 St. Peter Street",
+    "lat": 29.95751,
+    "lon": -90.06355,
+    "zone": "America/Chicago",
+    "price": 24,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Brunch and dinner both feature rum-flambéed bananas with cinnamon and vanilla bean ice cream.",
+    "menu": "https://www.tableaufrenchquarter.com/menus/",
+    "hoursURL": "https://www.tableaufrenchquarter.com/location/tableau/",
+    "hours": [
+      [
+        "11:00-21:00"
+      ],
+      [],
+      [],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "dickie-brennans-new-orleans",
+    "name": "Dickie Brennan’s Steakhouse",
+    "city": "New Orleans",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "716 Iberville Street",
+    "lat": 29.95483,
+    "lon": -90.06846,
+    "zone": "America/Chicago",
+    "price": 13,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé with a two-order minimum. Dinner hours follow OpenTable. The restaurant also mentions Sunday service without a closing time, so call about Sundays.",
+    "menu": "https://www.dickiebrennanssteakhouse.com/menus/",
+    "hoursURL": "https://www.opentable.com/r/dickie-brennans-steakhouse-new-orleans",
+    "hours": [
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "arabellas-winter-haven",
+    "name": "Arabellas Ristorante",
+    "city": "Winter Haven",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "346 W Central Avenue",
+    "lat": 28.02233,
+    "lon": -81.73136,
+    "zone": "America/New_York",
+    "price": 20,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé for two with banana liqueur and vanilla ice cream. Confirm lunchtime availability.",
+    "menu": "https://arabellas.us/",
+    "hoursURL": "https://arabellas.us/",
+    "hours": [
+      [],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "17:00-21:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "kiepersol-tyler",
+    "name": "The Restaurant at Kiepersol",
+    "city": "Tyler",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "21508 Merlot Lane",
+    "lat": 32.16581,
+    "lon": -95.29547,
+    "zone": "America/Chicago",
+    "price": 19,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé for two. The service estimate excludes Saturday breakfast and the limited afternoon bar menu.",
+    "menu": "https://www.kiepersol.com/dessert",
+    "hoursURL": "https://www.kiepersol.com/steakhouse-tyler-tx",
+    "hours": [
+      [],
+      [],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "tonys-houston",
+    "name": "Tony’s",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "3755 Richmond Avenue",
+    "lat": 29.73248,
+    "lon": -95.43568,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The tableside menu lists a rum and banana liqueur flambé. Ask for the à la carte price. The tasting menu supplement is separate.",
+    "menu": "https://www.tonyshouston.com/menu/",
+    "hoursURL": "https://www.tonyshouston.com/location/tonys-houston/",
+    "hours": [
+      [],
+      [],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "17:30-23:00"
+      ]
+    ]
+  },
+  {
+    "id": "table-100-flowood",
+    "name": "Table 100",
+    "city": "Flowood",
+    "state": "MS",
+    "stateName": "Mississippi",
+    "address": "100 Ridge Way",
+    "lat": 32.3368,
+    "lon": -90.0663,
+    "zone": "America/Chicago",
+    "price": 20,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "The online ordering menu lists a starting price for two. Prepared at the table with vanilla ice cream.",
+    "menu": "https://order.tableonehundred.com/order/table-100-100-ridge-way/item-bananas-foster_7f488be4-48db-41ca-8bee-4bf09b844ace",
+    "hoursURL": "https://www.tableonehundred.com/location/table-100/",
+    "hours": [
+      [
+        "10:30-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "woodys-tupelo",
+    "name": "Woody’s Tupelo",
+    "city": "Tupelo",
+    "state": "MS",
+    "stateName": "Mississippi",
+    "address": "619 North Gloster Street",
+    "lat": 34.26497,
+    "lon": -88.71577,
+    "zone": "America/Chicago",
+    "price": 14.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Full portion with toasted cinnamon and caramel, flambéed tableside. A half portion is also available.",
+    "menu": "https://order.toasttab.com/online/woodystupelo",
+    "hoursURL": "https://woodyssteak.com/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:30"
+      ],
+      [
+        "16:30-21:30"
+      ]
+    ]
+  },
+  {
+    "id": "cabernet-alpharetta",
+    "name": "Cabernet Steakhouse",
+    "city": "Alpharetta",
+    "state": "GA",
+    "stateName": "Georgia",
+    "address": "5575 Windward Parkway",
+    "lat": 34.0885,
+    "lon": -84.2666,
+    "zone": "America/New_York",
+    "price": null,
+    "priceUnit": "forTwo",
+    "dish": "Cabernet Bananas Foster for Two",
+    "note": "A tableside dessert for two with vanilla ice cream. Ask the restaurant for the current price.",
+    "menu": "https://www.cabernetsteakhouse.com/desserts/",
+    "hoursURL": "https://www.cabernetsteakhouse.com/desserts/",
+    "hours": [
+      [],
+      [
+        "11:30-16:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:30-16:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:30-16:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:30-16:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "havanas-carolina-beach",
+    "name": "Havana’s Restaurant",
+    "city": "Carolina Beach",
+    "state": "NC",
+    "stateName": "North Carolina",
+    "address": "1 N Lake Park Boulevard",
+    "lat": 34.0339,
+    "lon": -77.8941,
+    "zone": "America/New_York",
+    "price": 16,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster for Two",
+    "note": "A rum flambé for two with vanilla bean ice cream and whipped cream. Also appears on the gluten-free menu. Check availability during weekend brunch.",
+    "menu": "https://havanasrestaurant.com/carolina-beach-central-business-district-havana-s-restaurant-food-menu",
+    "hoursURL": "https://havanasrestaurant.com/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "10:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "nineteen-86-glendale",
+    "name": "Nineteen 86 Steakhouse",
+    "city": "Glendale",
+    "state": "AZ",
+    "stateName": "Arizona",
+    "address": "9431 W Northern Avenue",
+    "lat": 33.5511,
+    "lon": -112.2635,
+    "zone": "America/Phoenix",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The restaurant’s OpenTable listing advertises tableside Bananas Foster at Desert Diamond Casino. Confirm price and availability before visiting.",
+    "menu": "https://www.opentable.com/r/nineteen-86-steakhouse-desert-diamond-casino-glendale-glendale",
+    "hoursURL": "https://www.ddcaz.com/west-valley/dining-nightlife/nineteen-86-steakhouse",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [],
+      [],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "americana-las-vegas",
+    "name": "Americana",
+    "city": "Las Vegas",
+    "state": "NV",
+    "stateName": "Nevada",
+    "address": "2620 Regatta Drive, Suite 118",
+    "lat": 36.2078,
+    "lon": -115.2669,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Part of a four-course tableside dinner with full-table participation. No separate dessert price is listed.",
+    "menu": "https://americanalasvegas.com/-food-menu",
+    "hoursURL": "https://americanalasvegas.com/",
+    "hours": [
+      [
+        "11:00-21:00"
+      ],
+      [],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ]
+    ],
+    "service": [
+      [
+        "15:00-21:00"
+      ],
+      [],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:30"
+      ],
+      [
+        "15:00-21:30"
+      ]
+    ]
+  },
+  {
+    "id": "prim-longview",
+    "name": "The Prim Restaurant",
+    "city": "Longview",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "3700 Judson Road, Suite B",
+    "lat": 32.5503,
+    "lon": -94.7445,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside preparation for two or more guests. Confirm the price and Sunday brunch availability with the restaurant.",
+    "menu": "https://theprimrestaurant.com/dessert-menu/",
+    "hoursURL": "https://theprimrestaurant.com/contact/",
+    "hours": [
+      [
+        "11:00-14:00"
+      ],
+      [],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "florida-keys-marathon",
+    "name": "Florida Keys Steak and Lobster House",
+    "city": "Marathon",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "3660 Overseas Highway",
+    "lat": 24.7167,
+    "lon": -81.0895,
+    "zone": "America/New_York",
+    "price": 10,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The dessert menu pairs vanilla Häagen-Dazs with banana rum.",
+    "menu": "https://flkeyssteakandlobster.com/desserts/",
+    "hoursURL": "https://flkeyssteakandlobster.com/desserts/",
+    "hours": [
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "seagars-miramar-beach",
+    "name": "Seagar’s Prime Steaks & Seafood",
+    "city": "Miramar Beach",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "4000 Sandestin Boulevard South",
+    "lat": 30.3705,
+    "lon": -86.3266,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "forTwo",
+    "dish": "Bananas or Peaches Foster for Two",
+    "note": "Choose bananas for the tableside flambé for two. The menu also offers peaches. Check the dining schedule for changes.",
+    "menu": "https://www.seagars.com/menus",
+    "hoursURL": "https://www.seagars.com/hours-and-location/",
+    "hours": [
+      [
+        "17:30-21:00"
+      ],
+      [],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [],
+      [],
+      [
+        "17:30-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "la-merise-denver",
+    "name": "La Merise",
+    "city": "Denver",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "2700 East 3rd Avenue",
+    "lat": 39.7209,
+    "lon": -104.9557,
+    "zone": "America/Denver",
+    "price": 14.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Butter, brown sugar and rum form the sauce for bananas over vanilla ice cream.",
+    "menu": "https://lamerisedenver.com/food-menu",
+    "hoursURL": "https://lamerisedenver.com/food-menu",
+    "hours": [
+      [
+        "10:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "17:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "bon-ami-denver",
+    "name": "Bon Ami",
+    "city": "Denver",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "295 South Pennsylvania Street",
+    "lat": 39.71085,
+    "lon": -104.98144,
+    "zone": "America/Denver",
+    "price": 13.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum and brown sugar bananas with vanilla ice cream, listed separately from the dessert crêpes.",
+    "menu": "https://bonamidenver.com/food-menu",
+    "hoursURL": "https://bonamidenver.com/food-menu",
+    "hours": [
+      [
+        "09:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "09:00-15:00",
+        "17:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "steakhouse-10-englewood",
+    "name": "Steakhouse 10",
+    "city": "Englewood",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "3517 South Elati Street",
+    "lat": 39.6528,
+    "lon": -104.995,
+    "zone": "America/Denver",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Caribbean rum and vanilla ice cream. The restaurant lists two different prices for this dessert, so confirm before ordering.",
+    "menu": "https://thesteakhouse10.com/our-menu",
+    "hoursURL": "https://thesteakhouse10.com/our-menu",
+    "hours": [
+      [],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "16:30-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "perrys-summit-area",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Birmingham",
+    "state": "AL",
+    "stateName": "Alabama",
+    "address": "4 Perimeter Park South",
+    "lat": 33.4353,
+    "lon": -86.7249,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/al/birmingham/summit-area/",
+    "hoursURL": "https://perryssteakhouse.com/locations/al/birmingham/summit-area/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-gilbert",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Gilbert",
+    "state": "AZ",
+    "stateName": "Arizona",
+    "address": "1865 S Santan Village Pkwy",
+    "lat": 33.316,
+    "lon": -111.743,
+    "zone": "America/Phoenix",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/az/phoenix/gilbert/",
+    "hoursURL": "https://perryssteakhouse.com/locations/az/phoenix/gilbert/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-park-meadows",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Lone Tree",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "8433 Park Meadows Center Drive",
+    "lat": 39.563,
+    "lon": -104.873,
+    "zone": "America/Denver",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/co/denver/park-meadows/",
+    "hoursURL": "https://perryssteakhouse.com/locations/co/denver/park-meadows/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-coral-gables",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Coral Gables",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "4251 Salzedo St, Suite 1325",
+    "lat": 25.731,
+    "lon": -80.259,
+    "zone": "America/New_York",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/fl/miami/coral-gables/",
+    "hoursURL": "https://perryssteakhouse.com/locations/fl/miami/coral-gables/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-oak-brook",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Oak Brook",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "5 Oakbrook Center",
+    "lat": 41.85,
+    "lon": -87.953,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/il/chicago/oak-brook/",
+    "hoursURL": "https://perryssteakhouse.com/locations/il/chicago/oak-brook/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-schaumburg",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Schaumburg",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1780 East Golf Road",
+    "lat": 42.05,
+    "lon": -88.035,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/il/chicago/schaumburg/",
+    "hoursURL": "https://perryssteakhouse.com/locations/il/chicago/schaumburg/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-vernon-hills",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Vernon Hills",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1050 N Milwaukee Ave",
+    "lat": 42.241,
+    "lon": -87.945,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/il/chicago/vernon-hills/",
+    "hoursURL": "https://perryssteakhouse.com/locations/il/chicago/vernon-hills/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-raleigh",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Raleigh",
+    "state": "NC",
+    "stateName": "North Carolina",
+    "address": "4509 Creedmoor Road",
+    "lat": 35.842,
+    "lon": -78.682,
+    "zone": "America/New_York",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/nc/raleigh/raleigh/",
+    "hoursURL": "https://perryssteakhouse.com/locations/nc/raleigh/raleigh/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-cool-springs",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Franklin",
+    "state": "TN",
+    "stateName": "Tennessee",
+    "address": "5028 Aspen Grove Drive",
+    "lat": 35.95,
+    "lon": -86.821,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-domain-northside",
+    "name": "Perry’s Steakhouse & Grille – Domain Northside",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "11801 Domain Blvd",
+    "lat": 30.405,
+    "lon": -97.725,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/austin/domain-northside/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/austin/domain-northside/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-downtown",
+    "name": "Perry’s Steakhouse & Grille – Downtown",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "114 West 7th St",
+    "lat": 30.269,
+    "lon": -97.743,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/austin/downtown/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/austin/downtown/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-frisco",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Frisco",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "2440 Parkwood Blvd",
+    "lat": 33.097,
+    "lon": -96.818,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/dallas/frisco/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/dallas/frisco/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-grapevine",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Grapevine",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "2400 West State Highway 114",
+    "lat": 32.932,
+    "lon": -97.103,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/dallas/grapevine/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/dallas/grapevine/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-park-district",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Dallas",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "2100 Olive St, Suite 100",
+    "lat": 32.792,
+    "lon": -96.802,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/dallas/park-district/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/dallas/park-district/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-baybrook",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Friendswood",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "700 Baybrook Mall Drive",
+    "lat": 29.544,
+    "lon": -95.152,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/baybrook/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/baybrook/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-champions",
+    "name": "Perry’s Steakhouse & Grille – Champions",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "9730 Cypresswood Drive",
+    "lat": 29.986,
+    "lon": -95.558,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/champions/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/champions/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-katy",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Katy",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "23501 Cinco Ranch Blvd, Q100",
+    "lat": 29.743,
+    "lon": -95.776,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/katy/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/katy/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-memorial-city",
+    "name": "Perry’s Steakhouse & Grille – Memorial City",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "9827 Katy Freeway",
+    "lat": 29.784,
+    "lon": -95.538,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/memorial-city/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/memorial-city/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-sugar-land",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Sugar Land",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "2115 Town Square Place",
+    "lat": 29.596,
+    "lon": -95.622,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/sugar-land/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/sugar-land/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-the-woodlands",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "The Woodlands",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "6700 Woodlands Parkway",
+    "lat": 30.175,
+    "lon": -95.535,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/the-woodlands/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/the-woodlands/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-la-cantera",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "San Antonio",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "15900 La Cantera Parkway, Suite 22200",
+    "lat": 29.594,
+    "lon": -98.614,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/san-antonio/la-cantera/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/san-antonio/la-cantera/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-short-pump",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Richmond",
+    "state": "VA",
+    "stateName": "Virginia",
+    "address": "11788 W Broad St",
+    "lat": 37.656,
+    "lon": -77.622,
+    "zone": "America/New_York",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/va/richmond/short-pump/",
+    "hoursURL": "https://perryssteakhouse.com/locations/va/richmond/short-pump/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "el-gaucho-tacoma",
+    "name": "El Gaucho Tacoma",
+    "city": "Tacoma",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "2119 Pacific Avenue",
+    "lat": 47.2427,
+    "lon": -122.4355,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé. Two orders minimum, priced per person. Hours end at last seating.",
+    "menu": "https://elgaucho.com/tacoma/",
+    "hoursURL": "https://elgaucho.com/tacoma/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "el-gaucho-vancouver",
+    "name": "El Gaucho Vancouver",
+    "city": "Vancouver",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "510 Waterfront Way",
+    "lat": 45.6224,
+    "lon": -122.6751,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé. Two orders minimum, priced per person. Hours end at last seating.",
+    "menu": "https://elgaucho.com/vancouver/",
+    "hoursURL": "https://elgaucho.com/vancouver/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "copelands-covington",
+    "name": "Copeland’s of New Orleans",
+    "city": "Covington",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "680 N Hwy 190",
+    "lat": 30.44,
+    "lon": -90.083,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-covington-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-slidell",
+    "name": "Copeland’s of New Orleans",
+    "city": "Slidell",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1337 Gause Blvd",
+    "lat": 30.284,
+    "lon": -89.762,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-slidell-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-jefferson",
+    "name": "Copeland’s of New Orleans",
+    "city": "Jefferson",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1001 S Clearview Pkwy",
+    "lat": 29.958,
+    "lon": -90.184,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-jefferson-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-kenner",
+    "name": "Copeland’s of New Orleans",
+    "city": "Kenner",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1319 W Esplanade Ave",
+    "lat": 30.021,
+    "lon": -90.24,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-kenner-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-harvey",
+    "name": "Copeland’s of New Orleans",
+    "city": "Harvey",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "2333 Manhattan Blvd",
+    "lat": 29.872,
+    "lon": -90.052,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-harvey-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-houma",
+    "name": "Copeland’s of New Orleans",
+    "city": "Houma",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1534 Martin Luther King Blvd",
+    "lat": 29.62,
+    "lon": -90.757,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/houma-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-shreveport",
+    "name": "Copeland’s of New Orleans",
+    "city": "Shreveport",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1665 E Bert Kouns Industrial Loop",
+    "lat": 32.417,
+    "lon": -93.713,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-shreveport-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-jacksonville",
+    "name": "Copeland’s of New Orleans",
+    "city": "Jacksonville",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "4310 Southside Blvd",
+    "lat": 30.269,
+    "lon": -81.559,
+    "zone": "America/New_York",
+    "price": 12,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsjax.com/brunch/",
+    "hoursURL": "https://copelandsjax.com/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "10:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  }
+]

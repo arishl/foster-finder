@@ -1,0 +1,293 @@
+[
+  {
+    "id": "brennans-new-orleans",
+    "name": "Brennan’s",
+    "city": "New Orleans",
+    "state": "LA",
+    "address": "417 Royal Street",
+    "lat": 29.95615,
+    "lon": -90.06665,
+    "zone": "America/Chicago",
+    "price": 14,
+    "dish": "World Famous Bananas Foster",
+    "note": "Per person, two-person minimum. Brennan’s created the dish in 1951 and still flambés it tableside at breakfast, lunch and dinner.",
+    "menu": "https://www.brennansneworleans.com/menus/dessert/",
+    "hoursURL": "https://www.brennansneworleans.com/about",
+    "hours": [
+      [
+        "08:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "09:00-14:00",
+        "17:45-22:00"
+      ],
+      [
+        "08:00-14:00",
+        "17:45-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "arnauds-new-orleans",
+    "name": "Arnaud’s",
+    "city": "New Orleans",
+    "state": "LA",
+    "address": "813 Bienville Street",
+    "lat": 29.95574,
+    "lon": -90.06868,
+    "zone": "America/Chicago",
+    "price": 14,
+    "dish": "Bananas Foster",
+    "note": "Per person, two-person minimum. Dark rum flambé with French vanilla ice cream. Sunday jazz brunch offers it for a $5 supplement per person.",
+    "menu": "https://www.arnaudsrestaurant.com/menus/dessert-menu/",
+    "hoursURL": "https://www.arnaudsrestaurant.com/contact/",
+    "hours": [
+      [
+        "10:00-13:30"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "11:30-13:30",
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "brennans-houston",
+    "name": "Brennan’s of Houston",
+    "city": "Houston",
+    "state": "TX",
+    "address": "3300 Smith Street",
+    "lat": 29.74311,
+    "lon": -95.38155,
+    "zone": "America/Chicago",
+    "price": 14,
+    "dish": "Brennan’s Bananas Foster",
+    "note": "The sample dessert menu lists a tableside flambé with Caribbean rum and cinnamon. Private dining menus differ.",
+    "menu": "https://www.brennanshouston.com/menu/dessert/",
+    "hoursURL": "https://www.brennanshouston.com/location/brennans-houston/",
+    "hours": [
+      [
+        "10:00-14:00",
+        "16:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "16:00-21:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "berns-tampa",
+    "name": "Bern’s Steak House",
+    "city": "Tampa",
+    "state": "FL",
+    "address": "1208 South Howard Avenue",
+    "lat": 27.93153,
+    "lon": -82.48281,
+    "zone": "America/New_York",
+    "price": 34,
+    "dish": "Bananas Foster for Two",
+    "note": "Price for two. The Harry Waugh Dessert Room opens at 6 PM and serves caramelized bananas with brandy, rum and banana liqueur.",
+    "menu": "https://bernssteakhouse.com/wp-content/uploads/2026/11/Dessert-Menu-92026.pdf#page=3",
+    "hoursURL": "https://bernssteakhouse.com/contact/",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-23:00"
+      ],
+      [
+        "17:00-23:00"
+      ]
+    ],
+    "service": [
+      [
+        "18:00-22:00"
+      ],
+      [],
+      [
+        "18:00-22:00"
+      ],
+      [
+        "18:00-22:00"
+      ],
+      [
+        "18:00-22:00"
+      ],
+      [
+        "18:00-23:00"
+      ],
+      [
+        "18:00-23:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "sperrys-belle-meade",
+    "name": "Sperry’s Belle Meade",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "5109 Harding Pike",
+    "lat": 36.10481,
+    "lon": -86.86841,
+    "zone": "America/Chicago",
+    "price": 22,
+    "dish": "Bananas Foster for Two",
+    "note": "The dinner menu lists one shared dessert for two at this Belle Meade steakhouse.",
+    "menu": "https://www.sperrys.com/belle-meade-menu",
+    "hoursURL": "https://www.sperrys.com/belle-meade",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "sperrys-cool-springs",
+    "name": "Sperry’s Cool Springs",
+    "city": "Franklin",
+    "state": "TN",
+    "address": "650 Frazier Drive",
+    "lat": 35.944,
+    "lon": -86.824,
+    "zone": "America/Chicago",
+    "price": 22,
+    "dish": "Bananas Foster for Two",
+    "note": "Price for two, flambéed tableside. Listed on the dinner menu from 3 PM. Call to check earlier availability.",
+    "menu": "https://www.sperrys.com/menus/dessert-menu?location=sperrys-cool-springs",
+    "hoursURL": "https://www.sperrys.com/cool-springs",
+    "hours": [
+      [
+        "10:30-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "service": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  }
+]

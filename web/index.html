@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffdb70"><title>Foster Finder • Bananas Foster near you</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="wrap">
+<div class="brand"><div><h1>Foster Finder</h1><p>Find Bananas Foster near you</p></div><span class="art hero"></span></div>
+<form id="search"><label for="q" data-icon="search"></label><input type="search" id="q" aria-label="City, state or restaurant" placeholder="City, state or restaurant" autocomplete="off" enterkeyhint="search"><button id="locate" type="button"><i data-icon="location"></i>Near me</button></form>
+<nav><button id="open" aria-pressed="false"><i data-icon="clock"></i>Open now</button><button id="cheap" aria-pressed="false"><i data-icon="price"></i>Price ↑</button><button id="saved" aria-pressed="false"><i data-icon="heart"></i>Saved</button></nav>
+</div></header>
+<main class="wrap">
+<div class="heading"><h2 id="title">Chicago area</h2><button id="all">All US</button></div>
+<p id="summary" role="status">Loading restaurants…</p>
+<div id="list"></div>
+<footer>Selected U.S. restaurants · Distances are approximate. Times refer to each restaurant’s local schedule. Confirm holiday hours and dessert availability before traveling.</footer>
+</main>
+<dialog id="detail"><div id="sheet"></div></dialog>
+<script src="app.js"></script></body></html>

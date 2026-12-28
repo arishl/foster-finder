@@ -1,0 +1,1304 @@
+[
+  {
+    "id": "perrys-summit-area",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Birmingham",
+    "state": "AL",
+    "stateName": "Alabama",
+    "address": "4 Perimeter Park South",
+    "lat": 33.4353,
+    "lon": -86.7249,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/al/birmingham/summit-area/",
+    "hoursURL": "https://perryssteakhouse.com/locations/al/birmingham/summit-area/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-gilbert",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Gilbert",
+    "state": "AZ",
+    "stateName": "Arizona",
+    "address": "1865 S Santan Village Pkwy",
+    "lat": 33.316,
+    "lon": -111.743,
+    "zone": "America/Phoenix",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/az/phoenix/gilbert/",
+    "hoursURL": "https://perryssteakhouse.com/locations/az/phoenix/gilbert/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-park-meadows",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Lone Tree",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "8433 Park Meadows Center Drive",
+    "lat": 39.563,
+    "lon": -104.873,
+    "zone": "America/Denver",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/co/denver/park-meadows/",
+    "hoursURL": "https://perryssteakhouse.com/locations/co/denver/park-meadows/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-coral-gables",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Coral Gables",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "4251 Salzedo St, Suite 1325",
+    "lat": 25.731,
+    "lon": -80.259,
+    "zone": "America/New_York",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/fl/miami/coral-gables/",
+    "hoursURL": "https://perryssteakhouse.com/locations/fl/miami/coral-gables/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-oak-brook",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Oak Brook",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "5 Oakbrook Center",
+    "lat": 41.85,
+    "lon": -87.953,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/il/chicago/oak-brook/",
+    "hoursURL": "https://perryssteakhouse.com/locations/il/chicago/oak-brook/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-schaumburg",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Schaumburg",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1780 East Golf Road",
+    "lat": 42.05,
+    "lon": -88.035,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/il/chicago/schaumburg/",
+    "hoursURL": "https://perryssteakhouse.com/locations/il/chicago/schaumburg/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-vernon-hills",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Vernon Hills",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1050 N Milwaukee Ave",
+    "lat": 42.241,
+    "lon": -87.945,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/il/chicago/vernon-hills/",
+    "hoursURL": "https://perryssteakhouse.com/locations/il/chicago/vernon-hills/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-raleigh",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Raleigh",
+    "state": "NC",
+    "stateName": "North Carolina",
+    "address": "4509 Creedmoor Road",
+    "lat": 35.842,
+    "lon": -78.682,
+    "zone": "America/New_York",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/nc/raleigh/raleigh/",
+    "hoursURL": "https://perryssteakhouse.com/locations/nc/raleigh/raleigh/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-cool-springs",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Franklin",
+    "state": "TN",
+    "stateName": "Tennessee",
+    "address": "5028 Aspen Grove Drive",
+    "lat": 35.95,
+    "lon": -86.821,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-domain-northside",
+    "name": "Perry’s Steakhouse & Grille – Domain Northside",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "11801 Domain Blvd",
+    "lat": 30.405,
+    "lon": -97.725,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/austin/domain-northside/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/austin/domain-northside/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-downtown",
+    "name": "Perry’s Steakhouse & Grille – Downtown",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "114 West 7th St",
+    "lat": 30.269,
+    "lon": -97.743,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/austin/downtown/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/austin/downtown/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-frisco",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Frisco",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "2440 Parkwood Blvd",
+    "lat": 33.097,
+    "lon": -96.818,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/dallas/frisco/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/dallas/frisco/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-grapevine",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Grapevine",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "2400 West State Highway 114",
+    "lat": 32.932,
+    "lon": -97.103,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/dallas/grapevine/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/dallas/grapevine/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-park-district",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Dallas",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "2100 Olive St, Suite 100",
+    "lat": 32.792,
+    "lon": -96.802,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/dallas/park-district/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/dallas/park-district/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-baybrook",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Friendswood",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "700 Baybrook Mall Drive",
+    "lat": 29.544,
+    "lon": -95.152,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/baybrook/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/baybrook/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-champions",
+    "name": "Perry’s Steakhouse & Grille – Champions",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "9730 Cypresswood Drive",
+    "lat": 29.986,
+    "lon": -95.558,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/champions/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/champions/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-katy",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Katy",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "23501 Cinco Ranch Blvd, Q100",
+    "lat": 29.743,
+    "lon": -95.776,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/katy/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/katy/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-memorial-city",
+    "name": "Perry’s Steakhouse & Grille – Memorial City",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "9827 Katy Freeway",
+    "lat": 29.784,
+    "lon": -95.538,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/memorial-city/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/memorial-city/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-sugar-land",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Sugar Land",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "2115 Town Square Place",
+    "lat": 29.596,
+    "lon": -95.622,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/sugar-land/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/sugar-land/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-the-woodlands",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "The Woodlands",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "6700 Woodlands Parkway",
+    "lat": 30.175,
+    "lon": -95.535,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/houston/the-woodlands/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/houston/the-woodlands/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-la-cantera",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "San Antonio",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "15900 La Cantera Parkway, Suite 22200",
+    "lat": 29.594,
+    "lon": -98.614,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/tx/san-antonio/la-cantera/",
+    "hoursURL": "https://perryssteakhouse.com/locations/tx/san-antonio/la-cantera/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "perrys-short-pump",
+    "name": "Perry’s Steakhouse & Grille",
+    "city": "Richmond",
+    "state": "VA",
+    "stateName": "Virginia",
+    "address": "11788 W Broad St",
+    "lat": 37.656,
+    "lon": -77.622,
+    "zone": "America/New_York",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé over vanilla ice cream with cinnamon and nutmeg. The menu lists this under Signature Flaming Desserts. Ask for the current price.",
+    "menu": "https://perryssteakhouse.com/locations/va/richmond/short-pump/",
+    "hoursURL": "https://perryssteakhouse.com/locations/va/richmond/short-pump/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "el-gaucho-tacoma",
+    "name": "El Gaucho Tacoma",
+    "city": "Tacoma",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "2119 Pacific Avenue",
+    "lat": 47.2427,
+    "lon": -122.4355,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé. Two orders minimum, priced per person. Hours end at last seating.",
+    "menu": "https://elgaucho.com/tacoma/",
+    "hoursURL": "https://elgaucho.com/tacoma/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "el-gaucho-vancouver",
+    "name": "El Gaucho Vancouver",
+    "city": "Vancouver",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "510 Waterfront Way",
+    "lat": 45.6224,
+    "lon": -122.6751,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé. Two orders minimum, priced per person. Hours end at last seating.",
+    "menu": "https://elgaucho.com/vancouver/",
+    "hoursURL": "https://elgaucho.com/vancouver/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "copelands-covington",
+    "name": "Copeland’s of New Orleans",
+    "city": "Covington",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "680 N Hwy 190",
+    "lat": 30.44,
+    "lon": -90.083,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-covington-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-slidell",
+    "name": "Copeland’s of New Orleans",
+    "city": "Slidell",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1337 Gause Blvd",
+    "lat": 30.284,
+    "lon": -89.762,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-slidell-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-jefferson",
+    "name": "Copeland’s of New Orleans",
+    "city": "Jefferson",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1001 S Clearview Pkwy",
+    "lat": 29.958,
+    "lon": -90.184,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-jefferson-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-kenner",
+    "name": "Copeland’s of New Orleans",
+    "city": "Kenner",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1319 W Esplanade Ave",
+    "lat": 30.021,
+    "lon": -90.24,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-kenner-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-harvey",
+    "name": "Copeland’s of New Orleans",
+    "city": "Harvey",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "2333 Manhattan Blvd",
+    "lat": 29.872,
+    "lon": -90.052,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-harvey-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-houma",
+    "name": "Copeland’s of New Orleans",
+    "city": "Houma",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1534 Martin Luther King Blvd",
+    "lat": 29.62,
+    "lon": -90.757,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/houma-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-shreveport",
+    "name": "Copeland’s of New Orleans",
+    "city": "Shreveport",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "1665 E Bert Kouns Industrial Loop",
+    "lat": 32.417,
+    "lon": -93.713,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsofneworleans.com/wp-content/uploads/2026/11/CNO_Menu_DrinksandDessert_11.26.pdf",
+    "hoursURL": "https://copelandsofneworleans.com/store_location/cajun-restaurant-shreveport-la/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "copelands-jacksonville",
+    "name": "Copeland’s of New Orleans",
+    "city": "Jacksonville",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "4310 Southside Blvd",
+    "lat": 30.269,
+    "lon": -81.559,
+    "zone": "America/New_York",
+    "price": 12,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with ice cream. Check dessert availability during brunch.",
+    "menu": "https://copelandsjax.com/brunch/",
+    "hoursURL": "https://copelandsjax.com/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "10:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  }
+]

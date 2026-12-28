@@ -1,0 +1,288 @@
+[
+  {
+    "id": "storyville-chicago",
+    "name": "Storyville",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "712 N Clark St",
+    "lat": 41.89537,
+    "lon": -87.63124,
+    "zone": "America/Chicago",
+    "price": 14,
+    "dish": "Bananas Foster",
+    "note": "Flambéed tableside with white rum, pecans and chocolate. The kitchen closes before the bar.",
+    "menu": "https://storyvillechicago.com/menu/dessert/",
+    "hoursURL": "https://storyvillechicago.com/hours/",
+    "hours": [
+      [
+        "11:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-02:00"
+      ],
+      [
+        "16:00-02:00"
+      ],
+      [
+        "11:00-03:00"
+      ]
+    ],
+    "service": [
+      [
+        "16:00-22:30"
+      ],
+      [
+        "16:00-22:30"
+      ],
+      [
+        "16:00-22:30"
+      ],
+      [
+        "16:00-22:30"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ],
+      [
+        "16:00-00:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "1875-french-lick",
+    "name": "1875: The Steakhouse",
+    "city": "French Lick",
+    "state": "IN",
+    "address": "8670 West State Road 56",
+    "lat": 38.55417,
+    "lon": -86.62083,
+    "zone": "America/Indiana/Indianapolis",
+    "price": 36,
+    "dish": "Bananas Foster for Two",
+    "note": "A citrus and rum flambé over vanilla ice cream. Ask about tableside availability when reserving.",
+    "menu": "https://www.frenchlick.com/1875-main-menu.htm",
+    "hoursURL": "https://www.frenchlick.com/dining.htm",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "golden-steer-nyc",
+    "name": "Golden Steer at One Fifth",
+    "city": "New York",
+    "state": "NY",
+    "address": "1 Fifth Ave",
+    "lat": 40.732062,
+    "lon": -73.996293,
+    "zone": "America/New_York",
+    "price": 26,
+    "dish": "Bananas Foster",
+    "note": "Dark rum flambé with house-made vanilla ice cream. The listed end time is the last seating.",
+    "menu": "https://goldensteer.com/pages/new-york/",
+    "hoursURL": "https://goldensteer.com/pages/new-york/",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "italian-prime-depew",
+    "name": "Italian Prime at Salvatore’s",
+    "city": "Depew",
+    "state": "NY",
+    "address": "6461 Transit Rd",
+    "lat": 42.93663,
+    "lon": -78.69612,
+    "zone": "America/New_York",
+    "price": 32.95,
+    "dish": "Bananas Foster for Two",
+    "note": "Made at your table with cinnamon and brown sugar, then spooned over vanilla gelato.",
+    "menu": "https://salvatoreshospitality.com/locations/italian-prime/",
+    "hoursURL": "https://salvatoreshospitality.com/locations/italian-prime/contact/",
+    "hours": [
+      [
+        "16:00-20:30"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "16:30-22:00"
+      ],
+      [
+        "16:30-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "monterey-nyc",
+    "name": "Monterey",
+    "city": "New York",
+    "state": "NY",
+    "address": "37 E 50th St",
+    "lat": 40.757612,
+    "lon": -73.974714,
+    "zone": "America/New_York",
+    "price": 36,
+    "dish": "Bananas Foster for Two",
+    "note": "Tableside rum flambé with candied pecans and vanilla ice cream. Check with the restaurant for daytime service.",
+    "menu": "https://www.montereyny.com/menu/desserts/",
+    "hoursURL": "https://www.opentable.com/r/monterey-new-york-1",
+    "hours": [
+      [],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "08:00-11:00",
+        "11:30-16:00",
+        "17:00-22:30"
+      ],
+      [
+        "17:00-22:30"
+      ]
+    ],
+    "service": [
+      [],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:30"
+      ],
+      [
+        "17:00-22:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "slims-bal-harbour",
+    "name": "Slim’s",
+    "city": "Bal Harbour",
+    "state": "FL",
+    "address": "9700 Collins Ave, Suite 101",
+    "lat": 25.88856,
+    "lon": -80.12474,
+    "zone": "America/New_York",
+    "price": 26,
+    "dish": "Bananas Foster",
+    "note": "A tableside flambé with walnuts and vanilla ice cream. Brunch has a separate French toast version.",
+    "menu": "https://slimsbalharbour.com/",
+    "hoursURL": "https://www.balharbourshops.com/store-directory/slims/",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  }
+]

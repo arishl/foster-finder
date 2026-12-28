@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "evangelines-st-louis",
+    "name": "Evangeline’s Bistro & Music House",
+    "city": "St. Louis",
+    "state": "MO",
+    "stateName": "Missouri",
+    "address": "512 N Euclid Ave",
+    "lat": 38.64922,
+    "lon": -90.26102,
+    "zone": "America/Chicago",
+    "price": 12,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with vanilla ice cream. Tableside flambé costs $6 extra. Brunch and late-night menus differ.",
+    "menu": "https://www.evangelinesstl.com/menu/",
+    "hoursURL": "https://www.evangelinesstl.com/",
+    "hours": [
+      [
+        "10:30-15:00"
+      ],
+      [],
+      [],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "10:30-15:00",
+        "16:00-23:00"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "giannis-wayzata",
+    "name": "Gianni’s Steakhouse & Seafood",
+    "city": "Wayzata",
+    "state": "MN",
+    "stateName": "Minnesota",
+    "address": "635 Lake Street East",
+    "lat": 44.96965,
+    "lon": -93.5133,
+    "zone": "America/Chicago",
+    "price": 18,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Served with Sebastian Joe’s vanilla ice cream. Hours follow the kitchen schedule.",
+    "menu": "https://www.giannis-steakhouse.com/menu/desserts/",
+    "hoursURL": "https://www.giannis-steakhouse.com/location/giannis-steakhouse-and-seafood/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "carbones-hartford",
+    "name": "Carbone’s Hartford",
+    "city": "Hartford",
+    "state": "CT",
+    "stateName": "Connecticut",
+    "address": "91 Columbus Blvd",
+    "lat": 41.7631,
+    "lon": -72.6689,
+    "zone": "America/New_York",
+    "price": 18,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside preparation with caramel sauce and vanilla gelato. Check before ordering at lunch.",
+    "menu": "https://www.carboneshartford.com/menus/",
+    "hoursURL": "https://www.carboneshartford.com/location/carbones-hartford/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "service": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "occidental-washington",
+    "name": "The Occidental",
+    "city": "Washington",
+    "state": "DC",
+    "stateName": "District of Columbia",
+    "address": "1475 Pennsylvania Ave NW",
+    "lat": 38.8964,
+    "lon": -77.0339,
+    "zone": "America/New_York",
+    "price": 26,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with walnuts, rum and vanilla ice cream. Check availability before dinner.",
+    "menu": "https://theoccidentaldc.com/",
+    "hoursURL": "https://www.downtowndc.org/explore/places/the-occidental/",
+    "hours": [
+      [
+        "10:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "11:00-14:30",
+        "17:00-22:00"
+      ],
+      [
+        "10:00-14:30",
+        "17:00-22:00"
+      ]
+    ],
+    "service": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "mendenhall-inn",
+    "name": "Mendenhall Inn",
+    "city": "Mendenhall",
+    "state": "PA",
+    "stateName": "Pennsylvania",
+    "address": "323 Kennett Pike",
+    "lat": 39.8547,
+    "lon": -75.6413,
+    "zone": "America/New_York",
+    "price": 12,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Flambéed tableside with banana liqueur and rum. Dinner hours end at last seating. Sunday brunch also lists this dessert.",
+    "menu": "https://www.mendenhallinn.com/menus/",
+    "hoursURL": "https://www.mendenhallinn.com/location/mendenhall-inn/",
+    "hours": [
+      [
+        "10:00-14:30",
+        "15:00-20:00"
+      ],
+      [],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "15:00-20:30"
+      ],
+      [
+        "15:00-20:30"
+      ]
+    ],
+    "service": [
+      [
+        "10:00-13:00",
+        "15:00-20:00"
+      ],
+      [],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "16:00-20:30"
+      ],
+      [
+        "15:00-20:30"
+      ],
+      [
+        "15:00-20:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "fava-glen-mills",
+    "name": "Fava Ristorante Italiano",
+    "city": "Glen Mills",
+    "state": "PA",
+    "stateName": "Pennsylvania",
+    "address": "1102 Baltimore Pike, Suite 101",
+    "lat": 39.882074,
+    "lon": -75.541041,
+    "zone": "America/New_York",
+    "price": 15,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with vanilla gelato. The menu lists a per-person price and OpenTable indicates a two-person minimum.",
+    "menu": "https://favaglenmills.com/food-menu",
+    "hoursURL": "https://favaglenmills.com/",
+    "hours": [
+      [
+        "10:30-20:30"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "10:30-21:00"
+      ]
+    ],
+    "service": [
+      [
+        "14:00-20:30"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "le-petit-triangle-cleveland",
+    "name": "Le Petit Triangle Café",
+    "city": "Cleveland",
+    "state": "OH",
+    "stateName": "Ohio",
+    "address": "1881 Fulton Rd",
+    "lat": 41.4853,
+    "lon": -81.7102,
+    "zone": "America/New_York",
+    "price": 11,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Sautéed bananas with rum and Mitchell’s vanilla ice cream. Listed on both daytime and dessert menus.",
+    "menu": "https://lepetittriangle.com/",
+    "hoursURL": "https://lepetittriangle.com/",
+    "hours": [
+      [
+        "10:00-20:00"
+      ],
+      [],
+      [],
+      [
+        "10:00-21:00"
+      ],
+      [
+        "10:00-21:00"
+      ],
+      [
+        "10:00-21:30"
+      ],
+      [
+        "10:00-21:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "steakhouse-85-new-brunswick",
+    "name": "Steakhouse 85",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "stateName": "New Jersey",
+    "address": "85 Church St",
+    "lat": 40.49532,
+    "lon": -74.44353,
+    "zone": "America/New_York",
+    "price": 9,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Bananas sautéed in rum and brown sugar, served with vanilla ice cream. Confirm the price for dinner.",
+    "menu": "https://steakhouse85.com/menus.html",
+    "hoursURL": "https://www.opentable.com/steakhouse-85",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-21:30"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "golden-steer-las-vegas",
+    "name": "Golden Steer Steakhouse",
+    "city": "Las Vegas",
+    "state": "NV",
+    "stateName": "Nevada",
+    "address": "308 W Sahara Ave",
+    "lat": 36.14406,
+    "lon": -115.1591,
+    "zone": "America/Los_Angeles",
+    "price": 25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with cinnamon, rum and banana liqueur. Last seating is at 9:45 PM.",
+    "menu": "https://goldensteer.com/pages/las-vegas",
+    "hoursURL": "https://goldensteer.com/pages/las-vegas",
+    "hours": [
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ],
+      [
+        "16:30-21:45"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "hugos-cellar-las-vegas",
+    "name": "Hugo’s Cellar",
+    "city": "Las Vegas",
+    "state": "NV",
+    "stateName": "Nevada",
+    "address": "202 Fremont St",
+    "lat": 36.1697,
+    "lon": -115.1437,
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster for Two",
+    "note": "Classic tableside flambé for two at the Four Queens Hotel & Casino.",
+    "menu": "https://www.fourqueens.com/pdf/hugos_cellar_specialty_menu.pdf",
+    "hoursURL": "https://www.fourqueens.com/dining/hugos_cellar/index.php",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "bimini-steakhouse-reno",
+    "name": "Bimini Steakhouse",
+    "city": "Reno",
+    "state": "NV",
+    "stateName": "Nevada",
+    "address": "2707 S Virginia St",
+    "lat": 39.4975,
+    "lon": -119.8006,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The Peppermill lists a tableside flambé for two or more. Confirm the price when booking.",
+    "menu": "https://www.peppermillreno.com/dining/fine-dining/bimini-steakhouse",
+    "hoursURL": "https://www.peppermillreno.com/dining/fine-dining/bimini-steakhouse",
+    "hours": [
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-21:30"
+      ],
+      [
+        "17:30-22:00"
+      ],
+      [
+        "17:30-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "porterhouse-san-mateo",
+    "name": "Porterhouse",
+    "city": "San Mateo",
+    "state": "CA",
+    "stateName": "California",
+    "address": "164 S B St",
+    "lat": 37.5656,
+    "lon": -122.3238,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The restaurant lists Bananas Foster among its tableside specialties. Ask for the current price.",
+    "menu": "https://www.porterhousesanmateo.com/",
+    "hoursURL": "https://www.porterhousesanmateo.com/",
+    "hours": [
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "buzzard-billys-des-moines",
+    "name": "Buzzard Billy’s Des Moines",
+    "city": "Des Moines",
+    "state": "IA",
+    "stateName": "Iowa",
+    "address": "615 3rd St",
+    "lat": 41.59054,
+    "lon": -93.62144,
+    "zone": "America/Chicago",
+    "price": 8.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The dessert is flambéed tableside. Weekend breakfast has a separate French toast version.",
+    "menu": "https://desmoines.buzzardbillys.com/des-moines-buzzard-billy-s-des-moines-food-menu",
+    "hoursURL": "https://desmoines.buzzardbillys.com/",
+    "hours": [
+      [
+        "08:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "08:00-23:00"
+      ],
+      [
+        "08:00-23:00"
+      ]
+    ],
+    "service": [
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "buzzard-billys-lincoln",
+    "name": "Buzzard Billy’s Lincoln",
+    "city": "Lincoln",
+    "state": "NE",
+    "stateName": "Nebraska",
+    "address": "247 N 8th St, Suite 101",
+    "lat": 40.81565,
+    "lon": -96.7099,
+    "zone": "America/Chicago",
+    "price": 7.99,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Prepared tableside with dark rum. Brunch and game-day hours vary.",
+    "menu": "https://lincoln.buzzardbillys.com/lincoln-haymarket-district-buzzard-billy-s-food-menu",
+    "hoursURL": "https://lincoln.buzzardbillys.com/",
+    "hours": [
+      [
+        "10:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "10:00-23:00"
+      ]
+    ],
+    "service": [
+      [
+        "14:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "14:00-23:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "olivias-jonesville",
+    "name": "Olivia’s Chop House",
+    "city": "Jonesville",
+    "state": "MI",
+    "stateName": "Michigan",
+    "address": "205 E Chicago St",
+    "lat": 41.9835,
+    "lon": -84.6634,
+    "zone": "America/Detroit",
+    "price": 14,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Classic tableside presentation with vanilla bean ice cream.",
+    "menu": "https://www.oliviaschophouse.com/lunch",
+    "hoursURL": "https://www.oliviaschophouse.com/contact",
+    "hours": [
+      [],
+      [],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "touch-of-tuscany-hurricane",
+    "name": "Touch of Tuscany",
+    "city": "Hurricane",
+    "state": "UT",
+    "stateName": "Utah",
+    "address": "4059 S Jellystone Rd, 2nd Floor",
+    "lat": 37.15727,
+    "lon": -113.3831,
+    "zone": "America/Denver",
+    "price": 16,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "House-made rum caramel sauce, cinnamon and ice cream. Upstairs in the Ropes Complex at Jellystone Park.",
+    "menu": "https://touchoftuscanyutah.com/menu",
+    "hoursURL": "https://touchoftuscanyutah.com/",
+    "hours": [
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-21:00"
+      ],
+      [
+        "12:00-22:00"
+      ],
+      [
+        "12:00-22:00"
+      ]
+    ],
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "afton-house-inn",
+    "name": "Afton House Inn",
+    "city": "Afton",
+    "state": "MN",
+    "stateName": "Minnesota",
+    "address": "3291 S St Croix Trail",
+    "lat": 44.9045,
+    "lon": -92.7826,
+    "zone": "America/Chicago",
+    "price": 11,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé on Friday and Saturday evenings only. Confirm seasonal hours before visiting.",
+    "menu": "https://aftonhouseinn.com/eat-drink/fine-dining/",
+    "hoursURL": "https://aftonhouseinn.com/eat-drink/fine-dining/",
+    "hours": [
+      [
+        "17:00-20:00"
+      ],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "dowlings-at-the-carlyle",
+    "name": "Dowling’s at The Carlyle",
+    "city": "New York",
+    "state": "NY",
+    "stateName": "New York",
+    "address": "981 Madison Ave",
+    "lat": 40.7743,
+    "lon": -73.9633,
+    "zone": "America/New_York",
+    "price": 32,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with orange caramel and rum raisin ice cream. Check with the restaurant about daytime service.",
+    "menu": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/dowlings-at-the-carlyle/dowlings-at-the-carlyle-dining-menu",
+    "hoursURL": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/dowlings-at-the-carlyle",
+    "hours": [
+      [
+        "08:00-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:00"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:30"
+      ],
+      [
+        "06:30-14:00",
+        "17:00-22:30"
+      ]
+    ],
+    "service": [
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:30"
+      ],
+      [
+        "17:00-22:30"
+      ]
+    ]
+  },
+  {
+    "id": "hys-honolulu",
+    "name": "Hy’s Steak House",
+    "city": "Honolulu",
+    "state": "HI",
+    "stateName": "Hawaii",
+    "address": "2440 Kūhiō Ave",
+    "lat": 21.27762,
+    "lon": -157.8229,
+    "zone": "Pacific/Honolulu",
+    "price": 25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé with orange curaçao, cinnamon and dark rum. Hours end at last seating.",
+    "menu": "https://hyswaikiki.com/menus/",
+    "hoursURL": "https://hyswaikiki.com/reservations/",
+    "hours": [
+      [
+        "17:00-21:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-21:30"
+      ],
+      [
+        "17:00-21:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "stonehouse-montecito",
+    "name": "Stonehouse at San Ysidro Ranch",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "stateName": "California",
+    "address": "900 San Ysidro Lane",
+    "lat": 34.4477,
+    "lon": -119.6144,
+    "zone": "America/Los_Angeles",
+    "price": 28,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Dark rum flambé with Tahitian vanilla ice cream. Listed at lunch and dinner.",
+    "menu": "https://www.stonehouserestaurant.com/best-restaurants-montecito-menus",
+    "hoursURL": "https://www.stonehouserestaurant.com/",
+    "hours": [
+      [
+        "07:00-09:30",
+        "10:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "07:00-09:30",
+        "11:00-14:00",
+        "17:00-21:00"
+      ]
+    ],
+    "service": [
+      [
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:00"
+      ]
+    ]
+  }
+]

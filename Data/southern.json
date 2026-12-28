@@ -1,0 +1,745 @@
+[
+  {
+    "id": "tableau-new-orleans",
+    "name": "Tableau",
+    "city": "New Orleans",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "616 St. Peter Street",
+    "lat": 29.95751,
+    "lon": -90.06355,
+    "zone": "America/Chicago",
+    "price": 24,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Brunch and dinner both feature rum-flambéed bananas with cinnamon and vanilla bean ice cream.",
+    "menu": "https://www.tableaufrenchquarter.com/menus/",
+    "hoursURL": "https://www.tableaufrenchquarter.com/location/tableau/",
+    "hours": [
+      [
+        "11:00-21:00"
+      ],
+      [],
+      [],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "dickie-brennans-new-orleans",
+    "name": "Dickie Brennan’s Steakhouse",
+    "city": "New Orleans",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "address": "716 Iberville Street",
+    "lat": 29.95483,
+    "lon": -90.06846,
+    "zone": "America/Chicago",
+    "price": 13,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Rum flambé with a two-order minimum. Dinner hours follow OpenTable. The restaurant also mentions Sunday service without a closing time, so call about Sundays.",
+    "menu": "https://www.dickiebrennanssteakhouse.com/menus/",
+    "hoursURL": "https://www.opentable.com/r/dickie-brennans-steakhouse-new-orleans",
+    "hours": [
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "arabellas-winter-haven",
+    "name": "Arabellas Ristorante",
+    "city": "Winter Haven",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "346 W Central Avenue",
+    "lat": 28.02233,
+    "lon": -81.73136,
+    "zone": "America/New_York",
+    "price": 20,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé for two with banana liqueur and vanilla ice cream. Confirm lunchtime availability.",
+    "menu": "https://arabellas.us/",
+    "hoursURL": "https://arabellas.us/",
+    "hours": [
+      [],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "11:00-14:00",
+        "17:00-21:30"
+      ],
+      [
+        "17:00-21:30"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "kiepersol-tyler",
+    "name": "The Restaurant at Kiepersol",
+    "city": "Tyler",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "21508 Merlot Lane",
+    "lat": 32.16581,
+    "lon": -95.29547,
+    "zone": "America/Chicago",
+    "price": 19,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside flambé for two. The service estimate excludes Saturday breakfast and the limited afternoon bar menu.",
+    "menu": "https://www.kiepersol.com/dessert",
+    "hoursURL": "https://www.kiepersol.com/steakhouse-tyler-tx",
+    "hours": [
+      [],
+      [],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "tonys-houston",
+    "name": "Tony’s",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "3755 Richmond Avenue",
+    "lat": 29.73248,
+    "lon": -95.43568,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The tableside menu lists a rum and banana liqueur flambé. Ask for the à la carte price. The tasting menu supplement is separate.",
+    "menu": "https://www.tonyshouston.com/menu/",
+    "hoursURL": "https://www.tonyshouston.com/location/tonys-houston/",
+    "hours": [
+      [],
+      [],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "17:30-23:00"
+      ]
+    ]
+  },
+  {
+    "id": "table-100-flowood",
+    "name": "Table 100",
+    "city": "Flowood",
+    "state": "MS",
+    "stateName": "Mississippi",
+    "address": "100 Ridge Way",
+    "lat": 32.3368,
+    "lon": -90.0663,
+    "zone": "America/Chicago",
+    "price": 20,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "The online ordering menu lists a starting price for two. Prepared at the table with vanilla ice cream.",
+    "menu": "https://order.tableonehundred.com/order/table-100-100-ridge-way/item-bananas-foster_7f488be4-48db-41ca-8bee-4bf09b844ace",
+    "hoursURL": "https://www.tableonehundred.com/location/table-100/",
+    "hours": [
+      [
+        "10:30-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "woodys-tupelo",
+    "name": "Woody’s Tupelo",
+    "city": "Tupelo",
+    "state": "MS",
+    "stateName": "Mississippi",
+    "address": "619 North Gloster Street",
+    "lat": 34.26497,
+    "lon": -88.71577,
+    "zone": "America/Chicago",
+    "price": 14.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Full portion with toasted cinnamon and caramel, flambéed tableside. A half portion is also available.",
+    "menu": "https://order.toasttab.com/online/woodystupelo",
+    "hoursURL": "https://woodyssteak.com/",
+    "hours": [
+      [],
+      [],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:00"
+      ],
+      [
+        "16:30-21:30"
+      ],
+      [
+        "16:30-21:30"
+      ]
+    ]
+  },
+  {
+    "id": "cabernet-alpharetta",
+    "name": "Cabernet Steakhouse",
+    "city": "Alpharetta",
+    "state": "GA",
+    "stateName": "Georgia",
+    "address": "5575 Windward Parkway",
+    "lat": 34.0885,
+    "lon": -84.2666,
+    "zone": "America/New_York",
+    "price": null,
+    "priceUnit": "forTwo",
+    "dish": "Cabernet Bananas Foster for Two",
+    "note": "A tableside dessert for two with vanilla ice cream. Ask the restaurant for the current price.",
+    "menu": "https://www.cabernetsteakhouse.com/desserts/",
+    "hoursURL": "https://www.cabernetsteakhouse.com/desserts/",
+    "hours": [
+      [],
+      [
+        "11:30-16:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:30-16:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:30-16:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:30-16:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:30-16:00",
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "havanas-carolina-beach",
+    "name": "Havana’s Restaurant",
+    "city": "Carolina Beach",
+    "state": "NC",
+    "stateName": "North Carolina",
+    "address": "1 N Lake Park Boulevard",
+    "lat": 34.0339,
+    "lon": -77.8941,
+    "zone": "America/New_York",
+    "price": 16,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster for Two",
+    "note": "A rum flambé for two with vanilla bean ice cream and whipped cream. Also appears on the gluten-free menu. Check availability during weekend brunch.",
+    "menu": "https://havanasrestaurant.com/carolina-beach-central-business-district-havana-s-restaurant-food-menu",
+    "hoursURL": "https://havanasrestaurant.com/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "10:00-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "nineteen-86-glendale",
+    "name": "Nineteen 86 Steakhouse",
+    "city": "Glendale",
+    "state": "AZ",
+    "stateName": "Arizona",
+    "address": "9431 W Northern Avenue",
+    "lat": 33.5511,
+    "lon": -112.2635,
+    "zone": "America/Phoenix",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The restaurant’s OpenTable listing advertises tableside Bananas Foster at Desert Diamond Casino. Confirm price and availability before visiting.",
+    "menu": "https://www.opentable.com/r/nineteen-86-steakhouse-desert-diamond-casino-glendale-glendale",
+    "hoursURL": "https://www.ddcaz.com/west-valley/dining-nightlife/nineteen-86-steakhouse",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [],
+      [],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "americana-las-vegas",
+    "name": "Americana",
+    "city": "Las Vegas",
+    "state": "NV",
+    "stateName": "Nevada",
+    "address": "2620 Regatta Drive, Suite 118",
+    "lat": 36.2078,
+    "lon": -115.2669,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Part of a four-course tableside dinner with full-table participation. No separate dessert price is listed.",
+    "menu": "https://americanalasvegas.com/-food-menu",
+    "hoursURL": "https://americanalasvegas.com/",
+    "hours": [
+      [
+        "11:00-21:00"
+      ],
+      [],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:00"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ]
+    ],
+    "service": [
+      [
+        "15:00-21:00"
+      ],
+      [],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:30"
+      ],
+      [
+        "15:00-21:30"
+      ]
+    ]
+  },
+  {
+    "id": "prim-longview",
+    "name": "The Prim Restaurant",
+    "city": "Longview",
+    "state": "TX",
+    "stateName": "Texas",
+    "address": "3700 Judson Road, Suite B",
+    "lat": 32.5503,
+    "lon": -94.7445,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "eachMinTwo",
+    "dish": "Bananas Foster",
+    "note": "Tableside preparation for two or more guests. Confirm the price and Sunday brunch availability with the restaurant.",
+    "menu": "https://theprimrestaurant.com/dessert-menu/",
+    "hoursURL": "https://theprimrestaurant.com/contact/",
+    "hours": [
+      [
+        "11:00-14:00"
+      ],
+      [],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "florida-keys-marathon",
+    "name": "Florida Keys Steak and Lobster House",
+    "city": "Marathon",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "3660 Overseas Highway",
+    "lat": 24.7167,
+    "lon": -81.0895,
+    "zone": "America/New_York",
+    "price": 10,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "The dessert menu pairs vanilla Häagen-Dazs with banana rum.",
+    "menu": "https://flkeyssteakandlobster.com/desserts/",
+    "hoursURL": "https://flkeyssteakandlobster.com/desserts/",
+    "hours": [
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "11:30-22:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "seagars-miramar-beach",
+    "name": "Seagar’s Prime Steaks & Seafood",
+    "city": "Miramar Beach",
+    "state": "FL",
+    "stateName": "Florida",
+    "address": "4000 Sandestin Boulevard South",
+    "lat": 30.3705,
+    "lon": -86.3266,
+    "zone": "America/Chicago",
+    "price": null,
+    "priceUnit": "forTwo",
+    "dish": "Bananas or Peaches Foster for Two",
+    "note": "Choose bananas for the tableside flambé for two. The menu also offers peaches. Check the dining schedule for changes.",
+    "menu": "https://www.seagars.com/menus",
+    "hoursURL": "https://www.seagars.com/hours-and-location/",
+    "hours": [
+      [
+        "17:30-21:00"
+      ],
+      [],
+      [
+        "17:30-21:00"
+      ],
+      [
+        "17:30-21:00"
+      ],
+      [],
+      [],
+      [
+        "17:30-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "la-merise-denver",
+    "name": "La Merise",
+    "city": "Denver",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "2700 East 3rd Avenue",
+    "lat": 39.7209,
+    "lon": -104.9557,
+    "zone": "America/Denver",
+    "price": 14.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Butter, brown sugar and rum form the sauce for bananas over vanilla ice cream.",
+    "menu": "https://lamerisedenver.com/food-menu",
+    "hoursURL": "https://lamerisedenver.com/food-menu",
+    "hours": [
+      [
+        "10:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "11:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "17:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "bon-ami-denver",
+    "name": "Bon Ami",
+    "city": "Denver",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "295 South Pennsylvania Street",
+    "lat": 39.71085,
+    "lon": -104.98144,
+    "zone": "America/Denver",
+    "price": 13.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Rum and brown sugar bananas with vanilla ice cream, listed separately from the dessert crêpes.",
+    "menu": "https://bonamidenver.com/food-menu",
+    "hoursURL": "https://bonamidenver.com/food-menu",
+    "hours": [
+      [
+        "09:00-15:00",
+        "17:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "10:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "09:00-15:00",
+        "17:00-21:00"
+      ]
+    ],
+    "priceChecked": "2026-12-28"
+  },
+  {
+    "id": "steakhouse-10-englewood",
+    "name": "Steakhouse 10",
+    "city": "Englewood",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "3517 South Elati Street",
+    "lat": 39.6528,
+    "lon": -104.995,
+    "zone": "America/Denver",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Caribbean rum and vanilla ice cream. The restaurant lists two different prices for this dessert, so confirm before ordering.",
+    "menu": "https://thesteakhouse10.com/our-menu",
+    "hoursURL": "https://thesteakhouse10.com/our-menu",
+    "hours": [
+      [],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:30-22:00"
+      ],
+      [
+        "16:30-22:00"
+      ]
+    ]
+  }
+]
