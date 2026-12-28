@@ -798,6 +798,923 @@
     "priceChecked": "2026-12-28"
   },
   {
+    "id": "iron-gate-belmont",
+    "name": "The Iron Gate",
+    "city": "Belmont",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1360 El Camino Real",
+    "lat": 37.5166,
+    "lon": -122.2746,
+    "zone": "America/Los_Angeles",
+    "price": 45,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Flambé dessert for two. Select Dessert on the restaurant’s menu. Check lunch availability.",
+    "menu": "https://www.iron-gate.com/Menus.dc.html",
+    "hoursURL": "https://www.iron-gate.com/",
+    "hours": [
+      [
+        "17:00-20:00"
+      ],
+      [],
+      [
+        "11:30-14:30",
+        "17:00-20:30"
+      ],
+      [
+        "11:30-14:30",
+        "17:00-20:30"
+      ],
+      [
+        "11:30-14:30",
+        "17:00-20:30"
+      ],
+      [
+        "11:30-14:30",
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ],
+    "phone": "6505927893",
+    "service": [
+      [
+        "17:00-20:00"
+      ],
+      [],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "taurus-san-carlos",
+    "name": "Taurus Steakhouse",
+    "city": "San Carlos",
+    "state": "CA",
+    "stateName": "California",
+    "address": "727 Laurel St",
+    "lat": 37.5036,
+    "lon": -122.2593,
+    "zone": "America/Los_Angeles",
+    "price": 41,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Bananas with Caribbean rum and ice cream.",
+    "menu": "https://taurussteak.com/our-menu/",
+    "hoursURL": "https://taurussteak.com/",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "phone": "6503948878"
+  },
+  {
+    "id": "brendas-french-soul-food-sf",
+    "name": "Brenda’s French Soul Food",
+    "city": "San Francisco",
+    "state": "CA",
+    "stateName": "California",
+    "address": "652 Polk St",
+    "lat": 37.7829,
+    "lon": -122.4191,
+    "zone": "America/Los_Angeles",
+    "price": 18,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Full order from the brunch menu, served until 3 PM.",
+    "menu": "https://frenchsoulfood.com/southern-brunch-everyday/",
+    "hoursURL": "https://frenchsoulfood.com/",
+    "hours": [
+      [
+        "08:00-20:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-20:00"
+      ],
+      [
+        "08:00-20:00"
+      ],
+      [
+        "08:00-20:00"
+      ]
+    ],
+    "phone": "4153458100",
+    "service": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "brendas-oakland",
+    "name": "Brenda’s Oakland",
+    "city": "Oakland",
+    "state": "CA",
+    "stateName": "California",
+    "address": "4045 Broadway",
+    "lat": 37.828,
+    "lon": -122.2535,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Full order from the breakfast menu. A half order is also available.",
+    "menu": "https://brendasoakland.com/menus/breakfast/",
+    "hoursURL": "https://brendasoakland.com/menus/supper/",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ]
+    ],
+    "phone": "5109290510",
+    "service": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "scotts-jack-london-oakland",
+    "name": "Scott’s Seafood Grill & Bar",
+    "city": "Oakland",
+    "state": "CA",
+    "stateName": "California",
+    "address": "2 Broadway",
+    "lat": 37.7947,
+    "lon": -122.2774,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Bread Pudding",
+    "note": "A signature house-made bread pudding. Check availability during Sunday brunch.",
+    "menu": "https://www.scottsjls.com/menus",
+    "hoursURL": "https://www.scottsjls.com/",
+    "hours": [
+      [
+        "10:00-14:30",
+        "15:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "phone": "5104443456",
+    "variant": true
+  },
+  {
+    "id": "hobees-palo-alto",
+    "name": "Hobee’s",
+    "city": "Palo Alto",
+    "state": "CA",
+    "stateName": "California",
+    "address": "4224 El Camino Real",
+    "lat": 37.4076,
+    "lon": -122.1217,
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Brioche French toast with caramelized bananas, buttery streusel sauce and vanilla ice cream.",
+    "menu": "https://www.hobees.com/locations/palo-alto",
+    "hoursURL": "https://www.hobees.com/locations/palo-alto",
+    "hours": [
+      [
+        "08:00-14:30"
+      ],
+      [],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:30"
+      ]
+    ],
+    "phone": "6508566124",
+    "variant": true
+  },
+  {
+    "id": "hobees-sunnyvale",
+    "name": "Hobee’s",
+    "city": "Sunnyvale",
+    "state": "CA",
+    "stateName": "California",
+    "address": "800 West Ahwanee Ave",
+    "lat": 37.3955,
+    "lon": -122.0374,
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Brioche French toast with caramelized bananas, buttery streusel sauce and vanilla ice cream.",
+    "menu": "https://www.hobees.com/locations/sunnyvale",
+    "hoursURL": "https://www.hobees.com/locations/sunnyvale",
+    "hours": [
+      [
+        "08:00-14:30"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:30"
+      ]
+    ],
+    "phone": "4085243580",
+    "variant": true
+  },
+  {
+    "id": "hobees-downtown-san-jose",
+    "name": "Hobee’s",
+    "city": "San Jose",
+    "state": "CA",
+    "stateName": "California",
+    "address": "261 North Second St",
+    "lat": 37.3404,
+    "lon": -121.8929,
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Brioche French toast with caramelized bananas, buttery streusel sauce and vanilla ice cream.",
+    "menu": "https://www.hobees.com/locations/downtown-san-jose",
+    "hoursURL": "https://www.hobees.com/locations/downtown-san-jose",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "phone": "4087911117",
+    "variant": true
+  },
+  {
+    "id": "jacks-pleasant-hill",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "Pleasant Hill",
+    "state": "CA",
+    "stateName": "California",
+    "address": "60 Crescent Drive, Suite A",
+    "lat": 37.9457,
+    "lon": -122.0619,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-pleasant-hill",
+    "hoursURL": "https://www.ilovejacks.com/pleasant-hill",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "9258496195",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "jacks-san-bruno",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "San Bruno",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1050 Admiral Court, Suite A",
+    "lat": 37.6383,
+    "lon": -122.4207,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-san-bruno",
+    "hoursURL": "https://www.ilovejacks.com/san-bruno",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "6505892222",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "jacks-san-mateo",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "San Mateo",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1750 S El Camino Real",
+    "lat": 37.5519,
+    "lon": -122.3142,
+    "zone": "America/Los_Angeles",
+    "price": 17.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-san-mateo",
+    "hoursURL": "https://www.ilovejacks.com/san-mateo",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "6503501077",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "jacks-san-jose",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "San Jose",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1502 Saratoga Ave",
+    "lat": 37.2967,
+    "lon": -121.9896,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-san-jose",
+    "hoursURL": "https://www.ilovejacks.com/san-jose",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "4086802684",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "jacks-newark",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "Newark",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1029 Newpark Mall Road",
+    "lat": 37.5261,
+    "lon": -122.0001,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-newark",
+    "hoursURL": "https://www.ilovejacks.com/newark",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "5107890027",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "brothers-cafe-san-mateo",
+    "name": "Brothers Cafe",
+    "city": "San Mateo",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1338 W Hillsdale Blvd",
+    "lat": 37.5327,
+    "lon": -122.3277,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Brioche French Toast",
+    "note": "Caramelized bananas, whipped cinnamon cream and powdered sugar. Listed on the breakfast menu.",
+    "menu": "https://brotherscafes.com/menu/brothers-cafe-san-mateo-1338-west-hillsdale-boulevard",
+    "hoursURL": "https://sanmateolocal.com/business/brothers-cafe.html",
+    "hours": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ],
+    "variant": true,
+    "phone": "6503897263"
+  },
+  {
+    "id": "brothers-cafe-south-san-francisco",
+    "name": "Brothers Cafe",
+    "city": "South San Francisco",
+    "state": "CA",
+    "stateName": "California",
+    "address": "382 Grand Ave",
+    "lat": 37.6555,
+    "lon": -122.4127,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Brioche French Toast",
+    "note": "Caramelized bananas, whipped cinnamon cream and powdered sugar. Listed on the breakfast menu.",
+    "menu": "https://brotherscafes.com/order/brotherscafes",
+    "hoursURL": "https://toast.app/r/brotherscafes/order?diningOption=pickup",
+    "hours": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "08:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "08:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "08:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ],
+    "variant": true,
+    "service": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ]
+  },
+  {
+    "id": "huckleberrys-fairfield",
+    "name": "Huckleberry’s",
+    "city": "Fairfield",
+    "state": "CA",
+    "stateName": "California",
+    "address": "3101 Travis Boulevard",
+    "lat": 38.261,
+    "lon": -122.072,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast Platter",
+    "note": "French toast topped with sautéed bananas and pecans. Listed on the chain menu. Check local availability.",
+    "menu": "https://huckleberrys.com/menu-items/bananas-foster-french-toast-platter/",
+    "hoursURL": "https://huckleberrys.com/locations/huckleberrys-fairfield/",
+    "hours": [
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ]
+    ],
+    "variant": true,
+    "phone": "7074273800"
+  },
+  {
+    "id": "huckleberrys-san-jose",
+    "name": "Huckleberry’s",
+    "city": "San Jose",
+    "state": "CA",
+    "stateName": "California",
+    "address": "2071 Camden Avenue",
+    "lat": 37.2615,
+    "lon": -121.9353,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast Platter",
+    "note": "French toast topped with sautéed bananas and pecans. Listed on the chain menu. Check local availability.",
+    "menu": "https://huckleberrys.com/menu-items/bananas-foster-french-toast-platter/",
+    "hoursURL": "https://huckleberrys.com/locations/huckleberrys-san-jose/",
+    "hours": [
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ]
+    ],
+    "variant": true,
+    "phone": "4089636345"
+  },
+  {
     "id": "eddie-merlots-ashburn",
     "name": "Eddie Merlot’s",
     "city": "Ashburn",
@@ -1492,6 +2409,867 @@
       ]
     ],
     "variant": true
+  },
+  {
+    "id": "prairie-moon-evanston",
+    "name": "Prairie Moon",
+    "city": "Evanston",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1635 Chicago Ave",
+    "lat": 42.04775,
+    "lon": -87.67935,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 9.95,
+    "priceUnit": "dish",
+    "note": "Cinnamon bread pudding with bananas, banana caramel and vanilla cream. The kitchen may close before the bar.",
+    "menu": "https://www.prairiemoonrestaurant.com/menus",
+    "hoursURL": "https://www.prairiemoonrestaurant.com/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ]
+    ],
+    "phone": "8478648328",
+    "service": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:30"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "vault-232-lake-zurich",
+    "name": "Vault 232",
+    "city": "Lake Zurich",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "35 W Main St",
+    "lat": 42.19668,
+    "lon": -88.09369,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 16,
+    "priceUnit": "dish",
+    "note": "Brioche bread pudding with caramelized bananas and vanilla ice cream. Listed on the dinner menu.",
+    "menu": "https://www.opentable.com/restaurant/profile/1277641",
+    "hoursURL": "https://www.opentable.com/restaurant/profile/1277641",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ]
+    ],
+    "phone": "8474384900"
+  },
+  {
+    "id": "sullivans-naperville",
+    "name": "Sullivan’s Steakhouse",
+    "city": "Naperville",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "244 S Main St",
+    "lat": 41.77142,
+    "lon": -88.14958,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 14,
+    "priceUnit": "dish",
+    "note": "A warm bread pudding served with caramel sauce and vanilla bean ice cream.",
+    "menu": "https://www.sullivanssteakhouse.com/naperville/menus/dessert/",
+    "hoursURL": "https://www.sullivanssteakhouse.com/naperville/",
+    "hours": [
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "phone": "6303050230"
+  },
+  {
+    "id": "driftwood-oakbrook-terrace",
+    "name": "Driftwood Grille",
+    "city": "Oakbrook Terrace",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "17W648 22nd St, Suite A",
+    "lat": 41.84582,
+    "lon": -87.97242,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 12,
+    "priceUnit": "dish",
+    "note": "Pretzel bread soaked in custard, served with bananas, caramel and vanilla bean ice cream. Online ordering price.",
+    "menu": "https://order.driftwoodgrille.com/order/driftwood-grille-obt/item-bananas-foster-bread-pudding_013f4b7b-5658-4431-9a9a-131c2d7c4ffe",
+    "hoursURL": "https://driftwoodgrille.com/hours-location/",
+    "hours": [
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-00:00"
+      ],
+      [
+        "11:00-00:00"
+      ]
+    ],
+    "phone": "8153743893",
+    "service": [
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "maple-tree-inn-homewood",
+    "name": "Maple Tree Inn",
+    "city": "Homewood",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "18849 Dixie Highway",
+    "lat": 41.5489,
+    "lon": -87.666,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 15,
+    "priceUnit": "dish",
+    "note": "The bread pudding sits on a layer of banana crème brûlée with praline sauce.",
+    "menu": "https://mapletreeinnrestaurant.com/eat",
+    "hoursURL": "https://mapletreeinnrestaurant.com/location",
+    "hours": [
+      [
+        "14:00-21:00"
+      ],
+      [],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ]
+    ],
+    "phone": "7083883461"
+  },
+  {
+    "id": "le-chocolat-naperville",
+    "name": "The Bistro at Le Chocolat du Bouchard",
+    "city": "Naperville",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "127 S Washington St",
+    "lat": 41.77383,
+    "lon": -88.14826,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Dessert Crêpe",
+    "variant": true,
+    "price": 10,
+    "priceUnit": "dish",
+    "note": "The OpenTable menu lists this rum-flambéed crêpe only on Friday and Saturday evenings. Call ahead to verify.",
+    "menu": "https://www.opentable.com/r/the-bistro-le-chocolat-du-bouchard-naperville",
+    "hoursURL": "https://www.lechocolatdubouchard.com/contact-us",
+    "hours": [
+      [
+        "11:30-18:00"
+      ],
+      [],
+      [
+        "11:30-18:00"
+      ],
+      [
+        "11:30-18:00"
+      ],
+      [
+        "11:30-20:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "phone": "6303555720",
+    "service": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "19:00-22:00"
+      ],
+      [
+        "19:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "eddie-vs-oak-brook",
+    "name": "Eddie V’s Prime Seafood",
+    "city": "Oak Brook",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3001 Butterfield Rd",
+    "lat": 41.8448,
+    "lon": -87.9917,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Butter Cake",
+    "variant": true,
+    "price": null,
+    "priceUnit": "dish",
+    "note": "The restaurant’s OpenTable listing features a Bananas Foster butter cake. Call to verify availability and price.",
+    "menu": "https://www.opentable.com/r/eddie-vs-oak-brook",
+    "hoursURL": "https://www.opentable.com/r/eddie-vs-oak-brook",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "phone": "6303710002"
+  },
+  {
+    "id": "tribu-caffe-chicago",
+    "name": "Tribu Caffe",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3856 N Ashland Ave",
+    "lat": 41.95245,
+    "lon": -87.6693,
+    "zone": "America/Chicago",
+    "dish": "Banana Foster French Toast",
+    "variant": true,
+    "price": 16,
+    "priceUnit": "dish",
+    "note": "Challah with caramelized bananas, pecans, whipped cream and powdered sugar.",
+    "menu": "https://www.tribucaffechicago.com/menu?menu=menu",
+    "hoursURL": "https://www.tribucaffechicago.com/",
+    "hours": [
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ]
+    ],
+    "phone": "7739048436"
+  },
+  {
+    "id": "breakfast-club-grill-chicago",
+    "name": "The Breakfast Club and Grill",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1381 W Hubbard St",
+    "lat": 41.88988,
+    "lon": -87.66225,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster French Toast",
+    "variant": true,
+    "price": 10.95,
+    "priceUnit": "dish",
+    "note": "Starting price for cinnamon and vanilla challah French toast with Bananas Foster sauce.",
+    "menu": "https://thebreakfastclubchicago.com/menu",
+    "hoursURL": "https://thebreakfastclubchicago.com/",
+    "hours": [
+      [
+        "07:30-14:30"
+      ],
+      [
+        "07:30-14:00"
+      ],
+      [],
+      [
+        "07:30-14:00"
+      ],
+      [
+        "07:30-14:00"
+      ],
+      [
+        "07:30-14:00"
+      ],
+      [
+        "07:30-14:30"
+      ]
+    ],
+    "phone": "3126662372"
+  },
+  {
+    "id": "soule-to-soule-chicago",
+    "name": "Soule To Soule",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1931 W Chicago Ave",
+    "lat": 41.89569,
+    "lon": -87.67603,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Pancake Stack",
+    "variant": true,
+    "price": 16,
+    "priceUnit": "dish",
+    "note": "Two buttermilk pancakes with caramelized bananas and Bananas Foster sauce. Listed on the brunch menu.",
+    "menu": "https://souletosoule.com/food/brunch",
+    "hoursURL": "https://souletosoule.com/",
+    "hours": [
+      [
+        "09:00-16:00"
+      ],
+      [],
+      [
+        "09:00-16:00"
+      ],
+      [
+        "09:00-16:00"
+      ],
+      [
+        "09:00-16:00"
+      ],
+      [
+        "09:00-16:00"
+      ],
+      [
+        "09:00-16:00"
+      ]
+    ],
+    "phone": "3125263825"
+  },
+  {
+    "id": "wolfhound-chicago",
+    "name": "The Wolfhound Bar & Kitchen",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3188 N Elston Ave",
+    "lat": 41.93921,
+    "lon": -87.69847,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster French Toast",
+    "variant": true,
+    "price": 15,
+    "priceUnit": "dish",
+    "note": "Weekend brunch only. Check the current brunch menu before visiting.",
+    "menu": "https://wolfhoundchicago.com/wp-content/uploads/2025/04/brunch-menu-41925-1.pdf#page=2",
+    "hoursURL": "https://wolfhoundchicago.com/",
+    "hours": [
+      [
+        "10:30-21:00"
+      ],
+      [],
+      [
+        "16:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ],
+      [
+        "12:00-00:00"
+      ],
+      [
+        "10:30-00:00"
+      ]
+    ],
+    "service": [
+      [
+        "10:30-14:00"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "10:30-14:00"
+      ]
+    ]
+  },
+  {
+    "id": "ellys-glenview",
+    "name": "Elly’s Pancake House",
+    "city": "Glenview",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1624 N Milwaukee Ave",
+    "lat": 42.0825,
+    "lon": -87.8597,
+    "zone": "America/Chicago",
+    "dish": "Banana Foster Belgian Waffle",
+    "variant": true,
+    "price": 14.49,
+    "priceUnit": "dish",
+    "note": "Belgian waffle topped with caramelized bananas, roasted pecans and cinnamon.",
+    "menu": "https://www.ellysglenview.com/pick-up/",
+    "hoursURL": "https://www.ellysglenview.com/",
+    "hours": [
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ]
+    ],
+    "phone": "8476359500"
+  },
+  {
+    "id": "hidden-manna-matteson",
+    "name": "Hidden Manna Cafe",
+    "city": "Matteson",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3613 216th St",
+    "lat": 41.4988,
+    "lon": -87.7047,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Breakfast",
+    "variant": true,
+    "price": 17.99,
+    "priceUnit": "dish",
+    "note": "Starting price for a choice of pancake, waffle or French toast with banana topping. Check breakfast service before visiting.",
+    "menu": "https://hiddenmannacafe.com/food/breakfast",
+    "hoursURL": "https://hiddenmannacafe.com/",
+    "hours": [
+      [
+        "10:00-15:00"
+      ],
+      [
+        "11:00-17:00"
+      ],
+      [
+        "11:00-17:00"
+      ],
+      [],
+      [
+        "11:00-17:00"
+      ],
+      [],
+      [
+        "11:00-19:00"
+      ]
+    ],
+    "phone": "7082485571",
+    "service": [
+      [
+        "10:00-15:00"
+      ],
+      [
+        "11:00-17:00"
+      ],
+      [
+        "11:00-17:00"
+      ],
+      [],
+      [
+        "11:00-17:00"
+      ],
+      [],
+      [
+        "11:00-17:00"
+      ]
+    ]
+  },
+  {
+    "id": "rays-bbq-chicago",
+    "name": "Ray’s BBQ & Brunch",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1357 N Western Ave",
+    "lat": 41.90684,
+    "lon": -87.68725,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster French Toast",
+    "variant": true,
+    "price": 17.75,
+    "priceUnit": "dish",
+    "note": "Brunch menu served Wednesday through Sunday. Hours reflect online ordering. Confirm dine-in availability.",
+    "menu": "https://raysbbq.com/menu",
+    "hoursURL": "https://www.raysbbq.com/",
+    "hours": [
+      [
+        "08:00-14:30",
+        "15:30-19:30"
+      ],
+      [],
+      [],
+      [
+        "10:30-14:30"
+      ],
+      [
+        "10:30-14:30"
+      ],
+      [
+        "08:00-14:30",
+        "16:00-20:00"
+      ],
+      [
+        "08:00-14:30",
+        "16:00-20:00"
+      ]
+    ],
+    "phone": "7737709080",
+    "service": [
+      [
+        "11:00-14:00"
+      ],
+      [],
+      [],
+      [
+        "11:00-14:00"
+      ],
+      [
+        "11:00-14:00"
+      ],
+      [
+        "11:00-14:00"
+      ],
+      [
+        "11:00-14:00"
+      ]
+    ]
+  },
+  {
+    "id": "makse-vacaville",
+    "name": "Mäksē Restaurant",
+    "city": "Vacaville",
+    "state": "CA",
+    "stateName": "California",
+    "address": "555 Main St",
+    "phone": "7076859744",
+    "lat": 38.3567,
+    "lon": -121.9876,
+    "price": 15,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Caramelized bananas and vanilla ice cream. The menu also offers a double portion. Confirm when dinner service begins on weekends.",
+    "menu": "https://www.makserestaurant.com/menus/dinner?location=makse-restaurant",
+    "hoursURL": "https://www.makserestaurant.com/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [],
+      [],
+      [
+        "16:00-20:00"
+      ],
+      [
+        "16:00-20:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "10:00-21:00"
+      ]
+    ],
+    "zone": "America/Los_Angeles",
+    "service": [
+      [
+        "16:00-21:00"
+      ],
+      [],
+      [],
+      [
+        "16:00-20:00"
+      ],
+      [
+        "16:00-20:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "melting-pot-bellevue",
+    "name": "The Melting Pot",
+    "city": "Bellevue",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "302 108th Ave NE",
+    "phone": "4256462744",
+    "lat": 47.612625,
+    "lon": -122.195846,
+    "price": 28,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster Fondue",
+    "note": "White chocolate, fresh bananas and dulce de leche, flambéed tableside. The small portion serves up to two.",
+    "menu": "https://www.meltingpot.com/bellevue-wa/chocolate-fondue-dessert-menu.aspx",
+    "hoursURL": "https://www.meltingpot.com/bellevue-wa/",
+    "hours": [
+      [
+        "12:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "12:00-22:00"
+      ]
+    ],
+    "zone": "America/Los_Angeles",
+    "variant": true
+  },
+  {
+    "id": "melting-pot-tacoma",
+    "name": "The Melting Pot",
+    "city": "Tacoma",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "2121 Pacific Ave",
+    "phone": "2535353939",
+    "lat": 47.2423,
+    "lon": -122.4354,
+    "price": 28,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster Fondue",
+    "note": "White chocolate, fresh bananas and dulce de leche, flambéed tableside. The small portion serves up to two.",
+    "menu": "https://www.meltingpot.com/tacoma-wa/chocolate-fondue-dessert-menu.aspx",
+    "hoursURL": "https://www.meltingpot.com/tacoma-wa/",
+    "hours": [
+      [
+        "12:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "12:00-22:00"
+      ]
+    ],
+    "zone": "America/Los_Angeles",
+    "variant": true
+  },
+  {
+    "id": "osteria-capri-downers-grove",
+    "name": "Osteria by Capri",
+    "city": "Downers Grove",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "2111 Butterfield Rd",
+    "phone": "6304343896",
+    "lat": 41.8317,
+    "lon": -88.0328,
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Tableside Bananas Foster",
+    "note": "Chef Joey Capri described this tableside dessert in a 2025 interview. It is not on the regular online menu. Call to confirm before visiting.",
+    "menu": "https://www.osteriabycapri.com/dg",
+    "hoursURL": "https://www.osteriabycapri.com/dg",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "zone": "America/Chicago",
+    "special": true,
+    "evidenceURL": "https://www.chicagofoodmagazine.com/cfm-asks-joey-capri-chef-of-osteria-by-capri-in-downers-grove"
   },
   {
     "id": "evangelines-st-louis",
@@ -2537,6 +4315,639 @@
         "17:00-21:00"
       ]
     ]
+  },
+  {
+    "id": "metropolitan-grill-seattle",
+    "name": "The Metropolitan Grill",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "820 Second Avenue",
+    "lat": 47.60384,
+    "lon": -122.3338,
+    "phone": "2066243287",
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Flambéed tableside with rum, caramel and vanilla ice cream. Call for the current price. Dinner hours are used for dessert.",
+    "menu": "https://www.themetropolitangrill.com/menus/",
+    "hoursURL": "https://www.themetropolitangrill.com/reservations/",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:00-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:00-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:00-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "service": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "john-howie-steak-bellevue",
+    "name": "John Howie Steak",
+    "city": "Bellevue",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "11111 NE 8th St, Ste 125",
+    "lat": 47.61772,
+    "lon": -122.1917,
+    "phone": "4254400880",
+    "zone": "America/Los_Angeles",
+    "price": 32,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Dessert for two made with banana liqueur, cinnamon, rum and vanilla ice cream. Dinner hours shown.",
+    "menu": "https://johnhowiesteak.com/dessert/",
+    "hoursURL": "https://johnhowiesteak.com/hours-directions/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "flavour-bistro-duvall",
+    "name": "Flavour Bistro",
+    "city": "Duvall",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "15715 Main St NE, Ste 101",
+    "lat": 47.74255,
+    "lon": -121.9862,
+    "phone": "4253186095",
+    "zone": "America/Los_Angeles",
+    "price": 12,
+    "priceUnit": "dish",
+    "dish": "Banana Foster",
+    "note": "Chef Clive’s signature dessert appears on the dinner menu. Dinner hours from OpenTable.",
+    "menu": "https://flavourbistro.com/menu?menu=brunch",
+    "hoursURL": "https://www.opentable.com/r/flavour-bistro-reservations-fall-city",
+    "hours": [
+      [],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "cask-cleaver-mount-vernon",
+    "name": "Cask & Cleaver Steakhouse",
+    "city": "Mount Vernon",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "416 Myrtle Street",
+    "lat": 48.4198,
+    "lon": -122.3344,
+    "phone": "3604190674",
+    "zone": "America/Los_Angeles",
+    "price": 16,
+    "priceUnit": "dish",
+    "dish": "Bill’s Bananas Foster",
+    "note": "Flaming bourbon with bananas, roasted pistachios and vanilla bean ice cream.",
+    "menu": "https://www.candcsteakhouse.com/menu?menu=dessert",
+    "hoursURL": "https://www.candcsteakhouse.com/",
+    "hours": [
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "toulouse-petit-seattle",
+    "name": "Toulouse Petit Kitchen & Lounge",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "601 Queen Anne Ave N",
+    "lat": 47.62461,
+    "lon": -122.35705,
+    "phone": "2064329069",
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "dish",
+    "dish": "Toulouse Bananas Foster",
+    "variant": true,
+    "note": "Rum flambé with spice cake, candied pecans and vanilla bean ice cream. Confirm dessert service during late-night hours.",
+    "menu": "https://www.toulousepetit.com/wp-content/uploads/2026/06/Dessert-Menu_6.26.2026.pdf#page=2",
+    "hoursURL": "https://www.opentable.com/restaurant/profile/46096",
+    "hours": [
+      [
+        "09:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-00:00"
+      ],
+      [
+        "09:00-15:00",
+        "15:30-00:00"
+      ]
+    ],
+    "service": [
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "woodblock-redmond",
+    "name": "Woodblock",
+    "city": "Redmond",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "16175 Cleveland Street, Suite 109",
+    "lat": 47.6737,
+    "lon": -122.1242,
+    "phone": "4252859416",
+    "zone": "America/Los_Angeles",
+    "price": 13,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Bread Pudding",
+    "note": "Bananas and brioche baked in custard with pineapple rum caramel and a choice of ice cream.",
+    "menu": "https://www.woodblockredmond.com/dessert",
+    "hoursURL": "https://www.woodblockredmond.com/locate",
+    "hours": [
+      [
+        "11:00-20:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "11:30-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "lobster-shop-tacoma",
+    "name": "Lobster Shop",
+    "city": "Tacoma",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "4015 Ruston Way",
+    "lat": 47.285,
+    "lon": -122.492,
+    "phone": "2537592165",
+    "zone": "America/Los_Angeles",
+    "price": 15,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Bombe",
+    "note": "White chocolate mousse and caramel sauce. Confirm availability at lunch.",
+    "menu": "https://www.lobstershop.com/wp-content/uploads/LS-Dessert-0201.pdf",
+    "hoursURL": "https://www.lobstershop.com/",
+    "hours": [
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "13-coins-bellevue",
+    "name": "13 Coins – Bellevue",
+    "city": "Bellevue",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "900 Bellevue Way NE, Suite 100",
+    "lat": 47.61836,
+    "lon": -122.20165,
+    "phone": "4254551313",
+    "zone": "America/Los_Angeles",
+    "price": 21,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "All-day breakfast. Cinnamon French toast topped with caramelized bananas and brown sugar, served with bacon and maple syrup.",
+    "menu": "https://13coins.com/menu/13coinsbellevue",
+    "hoursURL": "https://13coins.com/13-coins-bellevue",
+    "hours": [
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-01:00"
+      ],
+      [
+        "07:00-01:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "13-coins-seatac",
+    "name": "13 Coins – SeaTac",
+    "city": "SeaTac",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "18000 International Blvd",
+    "lat": 47.44095,
+    "lon": -122.29435,
+    "phone": "2062439500",
+    "zone": "America/Los_Angeles",
+    "price": 21,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "All-day breakfast. Cinnamon French toast topped with caramelized bananas and brown sugar, served with bacon and maple syrup.",
+    "menu": "https://13coins.com/order/13coins",
+    "hoursURL": "https://13coins.com/13-coins-seatac",
+    "hours": [
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-01:00"
+      ],
+      [
+        "06:00-01:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "13-coins-pioneer-square",
+    "name": "13 Coins – Pioneer Square",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "255 S King St",
+    "lat": 47.5981,
+    "lon": -122.33075,
+    "phone": "2066822513",
+    "zone": "America/Los_Angeles",
+    "price": 21,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "All-day breakfast. Cinnamon French toast topped with caramelized bananas and brown sugar, served with bacon and maple syrup.",
+    "menu": "https://13coins.com/order/13coinspioneer",
+    "hoursURL": "https://13coins.com/13-coins-pioneer-square",
+    "hours": [
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-01:00"
+      ],
+      [
+        "07:00-01:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "portage-bay-roosevelt",
+    "name": "Portage Bay Cafe – Roosevelt",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "4130 Roosevelt Way NE",
+    "lat": 47.6581,
+    "lon": -122.3175,
+    "phone": "2065478230",
+    "zone": "America/Los_Angeles",
+    "price": 19.25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "House-made challah with bananas and rum caramel sauce. Price from the online ordering menu.",
+    "menu": "https://order.toasttab.com/online/portage-bay-cafe-roosevelt-4130-roosevelt-way-ne/item-bananas-foster-french-toast_0af854e1-7a77-411c-9749-5ca25a565fd0",
+    "hoursURL": "https://www.portagebaycafe.com/",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "portage-bay-south-lake-union",
+    "name": "Portage Bay Cafe – South Lake Union",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "391 Terry Ave N",
+    "lat": 47.6217,
+    "lon": -122.3371,
+    "phone": "2064626400",
+    "zone": "America/Los_Angeles",
+    "price": 19.25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "House-made challah with bananas and rum caramel sauce. Price from the online ordering menu.",
+    "menu": "https://www.toasttab.com/local/order/portage-bay-cafe-south-lake-union-391-terry-ave-n/item-bananas-foster-french-toast-veg_0af854e1-7a77-411c-9749-5ca25a565fd0",
+    "hoursURL": "https://www.portagebaycafe.com/",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "portage-bay-ballard",
+    "name": "Portage Bay Cafe – Ballard",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "2821 NW Market St, Suite C",
+    "lat": 47.6686,
+    "lon": -122.3929,
+    "phone": "2067831547",
+    "zone": "America/Los_Angeles",
+    "price": 19.25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "House-made challah with bananas and rum caramel sauce. Price from the online ordering menu.",
+    "menu": "https://order.toasttab.com/online/portage-bay-cafe-ballard-2821-nw-market-suite-c",
+    "hoursURL": "https://www.portagebaycafe.com/",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "portage-bay-on-65th",
+    "name": "Portage Bay Cafe – On 65th",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "900 NE 65th St",
+    "lat": 47.6759,
+    "lon": -122.3183,
+    "phone": "2065293252",
+    "zone": "America/Los_Angeles",
+    "price": 19.25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "House-made challah with bananas and rum caramel sauce. Price from the online ordering menu.",
+    "menu": "https://order.toasttab.com/online/portage-bay-cafe-65th-900-ne-65th/item-bananas-foster-french-toast-veg_0af854e1-7a77-411c-9749-5ca25a565fd0",
+    "hoursURL": "https://www.portagebaycafe.com/",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [],
+      [],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
   },
   {
     "id": "tableau-new-orleans",

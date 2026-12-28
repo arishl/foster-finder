@@ -26,7 +26,7 @@ def menu_links(url,p):
         if re.search(r'(wedding|catering|beverage|cocktail|wine-list|kids|\.jpg|\.png|\.zip|\.mp4)',path): continue
         if dest.hostname.removeprefix('www.')!=host and not (path.endswith('.pdf') and any(dest.hostname==cdn or dest.hostname.endswith('.'+cdn) for cdn in CDNS)):continue
         if re.search('dessert|sweet|dolci|after-dinner|bananas?-foster',path):ranked[link]=0
-        elif re.search('dinner|food-menu|dining-menu',path):ranked[link]=1
+        elif re.search('brunch|breakfast|dinner|food-menu|dining-menu',path):ranked[link]=1
         elif re.search(r'menus?|dining|/food/|\.pdf$',path):ranked[link]=2
     return sorted(ranked,key=ranked.get)
 
@@ -49,15 +49,16 @@ def discover():
     known=set()
     for r in records():
         known.add(urldefrag(r['menu']).url)
-        if r['state']=='IL':
-            for key in ['menu','hoursURL']:seeds[urldefrag(r[key]).url]='Chicagoland'
+        area={'IL':'Chicagoland','WA':'Puget Sound','CA':'Bay Area'}.get(r['state'])
+        if area and (r['state']!='CA' or 37<r['lat']<38.6):
+            for key in ['menu','hoursURL']:seeds[urldefrag(r[key]).url]=area
     pages=collect(list(seeds))
     frontier=list(seeds)
     for depth in range(2):
         extra={}
         for url in frontier:
             p=pages[url]
-            if depth and seeds[url]!='Chicagoland':continue
+            if depth and seeds[url] not in ('Chicagoland','Puget Sound','Bay Area'):continue
             links=[l for l in menu_links(url,p) if l not in pages and l not in extra]
             for link in links[:2 if depth else 4]: extra[link]=seeds[url]
             if urlsplit(url).hostname=='perryssteakhouse.com':

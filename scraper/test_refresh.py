@@ -57,3 +57,9 @@ class TestDiscovery(unittest.TestCase):
             self.assertEqual(list(discover_branches({url})),[])
             data[menu]['text']='Bananas Foster Butter Cake $18'
             self.assertEqual(list(discover_branches(set())),[])
+    def test_named_price(self):
+        from parse import named_price
+        name='Bananas Foster French Toast'
+        self.assertEqual(named_price('Bananas Foster $11\nBananas Foster French Toast\n$14.95',name),14.95)
+        self.assertIsNone(named_price('Bananas Foster French Toast Platter $18',name))
+        self.assertIsNone(named_price('Bananas Foster French Toast $18\nBananas Foster French Toast $15',name))

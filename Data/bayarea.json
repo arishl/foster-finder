@@ -1,0 +1,919 @@
+[
+  {
+    "id": "iron-gate-belmont",
+    "name": "The Iron Gate",
+    "city": "Belmont",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1360 El Camino Real",
+    "lat": 37.5166,
+    "lon": -122.2746,
+    "zone": "America/Los_Angeles",
+    "price": 45,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Flambé dessert for two. Select Dessert on the restaurant’s menu. Check lunch availability.",
+    "menu": "https://www.iron-gate.com/Menus.dc.html",
+    "hoursURL": "https://www.iron-gate.com/",
+    "hours": [
+      [
+        "17:00-20:00"
+      ],
+      [],
+      [
+        "11:30-14:30",
+        "17:00-20:30"
+      ],
+      [
+        "11:30-14:30",
+        "17:00-20:30"
+      ],
+      [
+        "11:30-14:30",
+        "17:00-20:30"
+      ],
+      [
+        "11:30-14:30",
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ],
+    "phone": "6505927893",
+    "service": [
+      [
+        "17:00-20:00"
+      ],
+      [],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-20:30"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "taurus-san-carlos",
+    "name": "Taurus Steakhouse",
+    "city": "San Carlos",
+    "state": "CA",
+    "stateName": "California",
+    "address": "727 Laurel St",
+    "lat": 37.5036,
+    "lon": -122.2593,
+    "zone": "America/Los_Angeles",
+    "price": 41,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Bananas with Caribbean rum and ice cream.",
+    "menu": "https://taurussteak.com/our-menu/",
+    "hoursURL": "https://taurussteak.com/",
+    "hours": [
+      [
+        "17:00-22:00"
+      ],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ],
+    "phone": "6503948878"
+  },
+  {
+    "id": "brendas-french-soul-food-sf",
+    "name": "Brenda’s French Soul Food",
+    "city": "San Francisco",
+    "state": "CA",
+    "stateName": "California",
+    "address": "652 Polk St",
+    "lat": 37.7829,
+    "lon": -122.4191,
+    "zone": "America/Los_Angeles",
+    "price": 18,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Full order from the brunch menu, served until 3 PM.",
+    "menu": "https://frenchsoulfood.com/southern-brunch-everyday/",
+    "hoursURL": "https://frenchsoulfood.com/",
+    "hours": [
+      [
+        "08:00-20:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-20:00"
+      ],
+      [
+        "08:00-20:00"
+      ],
+      [
+        "08:00-20:00"
+      ]
+    ],
+    "phone": "4153458100",
+    "service": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "brendas-oakland",
+    "name": "Brenda’s Oakland",
+    "city": "Oakland",
+    "state": "CA",
+    "stateName": "California",
+    "address": "4045 Broadway",
+    "lat": 37.828,
+    "lon": -122.2535,
+    "zone": "America/Los_Angeles",
+    "price": 17,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Full order from the breakfast menu. A half order is also available.",
+    "menu": "https://brendasoakland.com/menus/breakfast/",
+    "hoursURL": "https://brendasoakland.com/menus/supper/",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ]
+    ],
+    "phone": "5109290510",
+    "service": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "scotts-jack-london-oakland",
+    "name": "Scott’s Seafood Grill & Bar",
+    "city": "Oakland",
+    "state": "CA",
+    "stateName": "California",
+    "address": "2 Broadway",
+    "lat": 37.7947,
+    "lon": -122.2774,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Bread Pudding",
+    "note": "A signature house-made bread pudding. Check availability during Sunday brunch.",
+    "menu": "https://www.scottsjls.com/menus",
+    "hoursURL": "https://www.scottsjls.com/",
+    "hours": [
+      [
+        "10:00-14:30",
+        "15:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "phone": "5104443456",
+    "variant": true
+  },
+  {
+    "id": "hobees-palo-alto",
+    "name": "Hobee’s",
+    "city": "Palo Alto",
+    "state": "CA",
+    "stateName": "California",
+    "address": "4224 El Camino Real",
+    "lat": 37.4076,
+    "lon": -122.1217,
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Brioche French toast with caramelized bananas, buttery streusel sauce and vanilla ice cream.",
+    "menu": "https://www.hobees.com/locations/palo-alto",
+    "hoursURL": "https://www.hobees.com/locations/palo-alto",
+    "hours": [
+      [
+        "08:00-14:30"
+      ],
+      [],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:30"
+      ]
+    ],
+    "phone": "6508566124",
+    "variant": true
+  },
+  {
+    "id": "hobees-sunnyvale",
+    "name": "Hobee’s",
+    "city": "Sunnyvale",
+    "state": "CA",
+    "stateName": "California",
+    "address": "800 West Ahwanee Ave",
+    "lat": 37.3955,
+    "lon": -122.0374,
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Brioche French toast with caramelized bananas, buttery streusel sauce and vanilla ice cream.",
+    "menu": "https://www.hobees.com/locations/sunnyvale",
+    "hoursURL": "https://www.hobees.com/locations/sunnyvale",
+    "hours": [
+      [
+        "08:00-14:30"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:30"
+      ]
+    ],
+    "phone": "4085243580",
+    "variant": true
+  },
+  {
+    "id": "hobees-downtown-san-jose",
+    "name": "Hobee’s",
+    "city": "San Jose",
+    "state": "CA",
+    "stateName": "California",
+    "address": "261 North Second St",
+    "lat": 37.3404,
+    "lon": -121.8929,
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Brioche French toast with caramelized bananas, buttery streusel sauce and vanilla ice cream.",
+    "menu": "https://www.hobees.com/locations/downtown-san-jose",
+    "hoursURL": "https://www.hobees.com/locations/downtown-san-jose",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "phone": "4087911117",
+    "variant": true
+  },
+  {
+    "id": "jacks-pleasant-hill",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "Pleasant Hill",
+    "state": "CA",
+    "stateName": "California",
+    "address": "60 Crescent Drive, Suite A",
+    "lat": 37.9457,
+    "lon": -122.0619,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-pleasant-hill",
+    "hoursURL": "https://www.ilovejacks.com/pleasant-hill",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "9258496195",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "jacks-san-bruno",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "San Bruno",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1050 Admiral Court, Suite A",
+    "lat": 37.6383,
+    "lon": -122.4207,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-san-bruno",
+    "hoursURL": "https://www.ilovejacks.com/san-bruno",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "6505892222",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "jacks-san-mateo",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "San Mateo",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1750 S El Camino Real",
+    "lat": 37.5519,
+    "lon": -122.3142,
+    "zone": "America/Los_Angeles",
+    "price": 17.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-san-mateo",
+    "hoursURL": "https://www.ilovejacks.com/san-mateo",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "6503501077",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "jacks-san-jose",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "San Jose",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1502 Saratoga Ave",
+    "lat": 37.2967,
+    "lon": -121.9896,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-san-jose",
+    "hoursURL": "https://www.ilovejacks.com/san-jose",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "4086802684",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "jacks-newark",
+    "name": "Jack’s Restaurant & Bar",
+    "city": "Newark",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1029 Newpark Mall Road",
+    "lat": 37.5261,
+    "lon": -122.0001,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "Texas French toast with caramelized bananas and cinnamon cream. Confirm the breakfast cutoff before going.",
+    "menu": "https://www.ilovejacks.com/breakfast-newark",
+    "hoursURL": "https://www.ilovejacks.com/newark",
+    "hours": [
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-21:00"
+      ],
+      [
+        "08:00-22:00"
+      ],
+      [
+        "08:00-22:00"
+      ]
+    ],
+    "phone": "5107890027",
+    "service": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "brothers-cafe-san-mateo",
+    "name": "Brothers Cafe",
+    "city": "San Mateo",
+    "state": "CA",
+    "stateName": "California",
+    "address": "1338 W Hillsdale Blvd",
+    "lat": 37.5327,
+    "lon": -122.3277,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Brioche French Toast",
+    "note": "Caramelized bananas, whipped cinnamon cream and powdered sugar. Listed on the breakfast menu.",
+    "menu": "https://brotherscafes.com/menu/brothers-cafe-san-mateo-1338-west-hillsdale-boulevard",
+    "hoursURL": "https://sanmateolocal.com/business/brothers-cafe.html",
+    "hours": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ],
+    "variant": true,
+    "phone": "6503897263"
+  },
+  {
+    "id": "brothers-cafe-south-san-francisco",
+    "name": "Brothers Cafe",
+    "city": "South San Francisco",
+    "state": "CA",
+    "stateName": "California",
+    "address": "382 Grand Ave",
+    "lat": 37.6555,
+    "lon": -122.4127,
+    "zone": "America/Los_Angeles",
+    "price": 16.95,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Brioche French Toast",
+    "note": "Caramelized bananas, whipped cinnamon cream and powdered sugar. Listed on the breakfast menu.",
+    "menu": "https://brotherscafes.com/order/brotherscafes",
+    "hoursURL": "https://toast.app/r/brotherscafes/order?diningOption=pickup",
+    "hours": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "08:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "08:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "08:00-15:00",
+        "16:00-21:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ],
+    "variant": true,
+    "service": [
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ],
+      [
+        "08:00-15:00"
+      ]
+    ]
+  },
+  {
+    "id": "huckleberrys-fairfield",
+    "name": "Huckleberry’s",
+    "city": "Fairfield",
+    "state": "CA",
+    "stateName": "California",
+    "address": "3101 Travis Boulevard",
+    "lat": 38.261,
+    "lon": -122.072,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast Platter",
+    "note": "French toast topped with sautéed bananas and pecans. Listed on the chain menu. Check local availability.",
+    "menu": "https://huckleberrys.com/menu-items/bananas-foster-french-toast-platter/",
+    "hoursURL": "https://huckleberrys.com/locations/huckleberrys-fairfield/",
+    "hours": [
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ]
+    ],
+    "variant": true,
+    "phone": "7074273800"
+  },
+  {
+    "id": "huckleberrys-san-jose",
+    "name": "Huckleberry’s",
+    "city": "San Jose",
+    "state": "CA",
+    "stateName": "California",
+    "address": "2071 Camden Avenue",
+    "lat": 37.2615,
+    "lon": -121.9353,
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast Platter",
+    "note": "French toast topped with sautéed bananas and pecans. Listed on the chain menu. Check local availability.",
+    "menu": "https://huckleberrys.com/menu-items/bananas-foster-french-toast-platter/",
+    "hoursURL": "https://huckleberrys.com/locations/huckleberrys-san-jose/",
+    "hours": [
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ]
+    ],
+    "variant": true,
+    "phone": "4089636345"
+  }
+]

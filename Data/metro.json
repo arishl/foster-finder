@@ -1,0 +1,185 @@
+[
+  {
+    "id": "makse-vacaville",
+    "name": "Mäksē Restaurant",
+    "city": "Vacaville",
+    "state": "CA",
+    "stateName": "California",
+    "address": "555 Main St",
+    "phone": "7076859744",
+    "lat": 38.3567,
+    "lon": -121.9876,
+    "price": 15,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster",
+    "note": "Caramelized bananas and vanilla ice cream. The menu also offers a double portion. Confirm when dinner service begins on weekends.",
+    "menu": "https://www.makserestaurant.com/menus/dinner?location=makse-restaurant",
+    "hoursURL": "https://www.makserestaurant.com/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [],
+      [],
+      [
+        "16:00-20:00"
+      ],
+      [
+        "16:00-20:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "10:00-21:00"
+      ]
+    ],
+    "zone": "America/Los_Angeles",
+    "service": [
+      [
+        "16:00-21:00"
+      ],
+      [],
+      [],
+      [
+        "16:00-20:00"
+      ],
+      [
+        "16:00-20:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "melting-pot-bellevue",
+    "name": "The Melting Pot",
+    "city": "Bellevue",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "302 108th Ave NE",
+    "phone": "4256462744",
+    "lat": 47.612625,
+    "lon": -122.195846,
+    "price": 28,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster Fondue",
+    "note": "White chocolate, fresh bananas and dulce de leche, flambéed tableside. The small portion serves up to two.",
+    "menu": "https://www.meltingpot.com/bellevue-wa/chocolate-fondue-dessert-menu.aspx",
+    "hoursURL": "https://www.meltingpot.com/bellevue-wa/",
+    "hours": [
+      [
+        "12:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "12:00-22:00"
+      ]
+    ],
+    "zone": "America/Los_Angeles",
+    "variant": true
+  },
+  {
+    "id": "melting-pot-tacoma",
+    "name": "The Melting Pot",
+    "city": "Tacoma",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "2121 Pacific Ave",
+    "phone": "2535353939",
+    "lat": 47.2423,
+    "lon": -122.4354,
+    "price": 28,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster Fondue",
+    "note": "White chocolate, fresh bananas and dulce de leche, flambéed tableside. The small portion serves up to two.",
+    "menu": "https://www.meltingpot.com/tacoma-wa/chocolate-fondue-dessert-menu.aspx",
+    "hoursURL": "https://www.meltingpot.com/tacoma-wa/",
+    "hours": [
+      [
+        "12:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "12:00-22:00"
+      ]
+    ],
+    "zone": "America/Los_Angeles",
+    "variant": true
+  },
+  {
+    "id": "osteria-capri-downers-grove",
+    "name": "Osteria by Capri",
+    "city": "Downers Grove",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "2111 Butterfield Rd",
+    "phone": "6304343896",
+    "lat": 41.8317,
+    "lon": -88.0328,
+    "price": null,
+    "priceUnit": "dish",
+    "dish": "Tableside Bananas Foster",
+    "note": "Chef Joey Capri described this tableside dessert in a 2025 interview. It is not on the regular online menu. Call to confirm before visiting.",
+    "menu": "https://www.osteriabycapri.com/dg",
+    "hoursURL": "https://www.osteriabycapri.com/dg",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "zone": "America/Chicago",
+    "special": true,
+    "evidenceURL": "https://www.chicagofoodmagazine.com/cfm-asks-joey-capri-chef-of-osteria-by-capri-in-downers-grove"
+  }
+]

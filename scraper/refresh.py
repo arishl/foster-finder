@@ -2,7 +2,7 @@
 import json, re, argparse, datetime, fcntl, os
 from zoneinfo import ZoneInfo
 from collect import ROOT,collect,records
-from parse import hours, price, check_week
+from parse import hours, price, check_week, named_price
 from discover import discover,DISH
 from branches import discover_branches
 
@@ -29,7 +29,8 @@ def validate(rows):
 
 def reconcile(r,pages,today):
     m,h=pages[r['menu']],pages[r['hoursURL']]
-    p=None if r.get('variant') else price(m['text'])
+    p=named_price(m['text'],r['dish']) if r.get('variant') else price(m['text'])
+    if r.get('special'): p=None
     if r['id']=='bluegrass-highland-park':
         full=re.search(r'(?im)^bananas foster\n[^\n]+\nFull (\d+(?:\.\d\d)?) \(5 scoops\)',m['text'])
         p=float(full[1]) if full else None

@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#ffdb70"><title>Foster Finder • Bananas Foster near you</title>
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="style.css?v=map1">
+<link rel="stylesheet" href="style.css?v=metro1">
 </head><body>
 <header><div class="wrap">
 <div class="brand"><div><h1>Foster Finder</h1><p>Find Bananas Foster near you</p></div><span class="art hero"></span></div>
@@ -12,8 +12,9 @@
 <nav><button id="open" aria-pressed="false"><i data-icon="clock"></i>Open now</button><button id="cheap" aria-pressed="false"><i data-icon="price"></i>Price ↑</button><button id="saved" aria-pressed="false"><i data-icon="heart"></i>Saved</button></nav>
 </div></header>
 <main class="wrap">
-<div class="heading"><h2 id="title">Chicago area</h2><button id="mapToggle" aria-controls="mapPanel" aria-pressed="false"><i data-icon="map"></i>Map</button><button id="all">All US</button></div>
+<div class="heading"><div class="area"><h2 id="title">Chicago area</h2><select id="areaSelect" aria-label="Choose metro area"><option value="" disabled>Choose area</option><option>Chicago</option><option>San Francisco</option><option>Seattle</option><option value="us">All US</option></select></div><button id="mapToggle" aria-controls="mapPanel" aria-pressed="false"><i data-icon="map"></i>Map</button><button id="all">All US</button></div>
 <p id="summary" role="status">Loading restaurants…</p>
+<div id="types"><button id="anyDish" aria-pressed="true">All dishes</button><button id="classic" aria-pressed="false">Classic only</button></div>
 <section id="mapPanel" hidden>
 <div id="map" role="region" aria-label="Restaurant map"></div>
 <div class="mapLine"><span id="mapHint" role="status"></span><button id="fit">Recenter</button></div>
@@ -24,4 +25,4 @@
 <dialog id="detail"><div id="sheet"></div></dialog>
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=map1"></script></body></html>
+<script src="app.js?v=metro1"></script></body></html>

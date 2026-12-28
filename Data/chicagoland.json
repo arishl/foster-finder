@@ -1,0 +1,680 @@
+[
+  {
+    "id": "prairie-moon-evanston",
+    "name": "Prairie Moon",
+    "city": "Evanston",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1635 Chicago Ave",
+    "lat": 42.04775,
+    "lon": -87.67935,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 9.95,
+    "priceUnit": "dish",
+    "note": "Cinnamon bread pudding with bananas, banana caramel and vanilla cream. The kitchen may close before the bar.",
+    "menu": "https://www.prairiemoonrestaurant.com/menus",
+    "hoursURL": "https://www.prairiemoonrestaurant.com/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "15:00-23:00"
+      ]
+    ],
+    "phone": "8478648328",
+    "service": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:30"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "vault-232-lake-zurich",
+    "name": "Vault 232",
+    "city": "Lake Zurich",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "35 W Main St",
+    "lat": 42.19668,
+    "lon": -88.09369,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 16,
+    "priceUnit": "dish",
+    "note": "Brioche bread pudding with caramelized bananas and vanilla ice cream. Listed on the dinner menu.",
+    "menu": "https://www.opentable.com/restaurant/profile/1277641",
+    "hoursURL": "https://www.opentable.com/restaurant/profile/1277641",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ]
+    ],
+    "phone": "8474384900"
+  },
+  {
+    "id": "sullivans-naperville",
+    "name": "Sullivan’s Steakhouse",
+    "city": "Naperville",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "244 S Main St",
+    "lat": 41.77142,
+    "lon": -88.14958,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 14,
+    "priceUnit": "dish",
+    "note": "A warm bread pudding served with caramel sauce and vanilla bean ice cream.",
+    "menu": "https://www.sullivanssteakhouse.com/naperville/menus/dessert/",
+    "hoursURL": "https://www.sullivanssteakhouse.com/naperville/",
+    "hours": [
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "phone": "6303050230"
+  },
+  {
+    "id": "driftwood-oakbrook-terrace",
+    "name": "Driftwood Grille",
+    "city": "Oakbrook Terrace",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "17W648 22nd St, Suite A",
+    "lat": 41.84582,
+    "lon": -87.97242,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 12,
+    "priceUnit": "dish",
+    "note": "Pretzel bread soaked in custard, served with bananas, caramel and vanilla bean ice cream. Online ordering price.",
+    "menu": "https://order.driftwoodgrille.com/order/driftwood-grille-obt/item-bananas-foster-bread-pudding_013f4b7b-5658-4431-9a9a-131c2d7c4ffe",
+    "hoursURL": "https://driftwoodgrille.com/hours-location/",
+    "hours": [
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-00:00"
+      ],
+      [
+        "11:00-00:00"
+      ]
+    ],
+    "phone": "8153743893",
+    "service": [
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "maple-tree-inn-homewood",
+    "name": "Maple Tree Inn",
+    "city": "Homewood",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "18849 Dixie Highway",
+    "lat": 41.5489,
+    "lon": -87.666,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Bread Pudding",
+    "variant": true,
+    "price": 15,
+    "priceUnit": "dish",
+    "note": "The bread pudding sits on a layer of banana crème brûlée with praline sauce.",
+    "menu": "https://mapletreeinnrestaurant.com/eat",
+    "hoursURL": "https://mapletreeinnrestaurant.com/location",
+    "hours": [
+      [
+        "14:00-21:00"
+      ],
+      [],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "14:00-21:00"
+      ]
+    ],
+    "phone": "7083883461"
+  },
+  {
+    "id": "le-chocolat-naperville",
+    "name": "The Bistro at Le Chocolat du Bouchard",
+    "city": "Naperville",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "127 S Washington St",
+    "lat": 41.77383,
+    "lon": -88.14826,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Dessert Crêpe",
+    "variant": true,
+    "price": 10,
+    "priceUnit": "dish",
+    "note": "The OpenTable menu lists this rum-flambéed crêpe only on Friday and Saturday evenings. Call ahead to verify.",
+    "menu": "https://www.opentable.com/r/the-bistro-le-chocolat-du-bouchard-naperville",
+    "hoursURL": "https://www.lechocolatdubouchard.com/contact-us",
+    "hours": [
+      [
+        "11:30-18:00"
+      ],
+      [],
+      [
+        "11:30-18:00"
+      ],
+      [
+        "11:30-18:00"
+      ],
+      [
+        "11:30-20:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "phone": "6303555720",
+    "service": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "19:00-22:00"
+      ],
+      [
+        "19:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "eddie-vs-oak-brook",
+    "name": "Eddie V’s Prime Seafood",
+    "city": "Oak Brook",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3001 Butterfield Rd",
+    "lat": 41.8448,
+    "lon": -87.9917,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Butter Cake",
+    "variant": true,
+    "price": null,
+    "priceUnit": "dish",
+    "note": "The restaurant’s OpenTable listing features a Bananas Foster butter cake. Call to verify availability and price.",
+    "menu": "https://www.opentable.com/r/eddie-vs-oak-brook",
+    "hoursURL": "https://www.opentable.com/r/eddie-vs-oak-brook",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-23:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "phone": "6303710002"
+  },
+  {
+    "id": "tribu-caffe-chicago",
+    "name": "Tribu Caffe",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3856 N Ashland Ave",
+    "lat": 41.95245,
+    "lon": -87.6693,
+    "zone": "America/Chicago",
+    "dish": "Banana Foster French Toast",
+    "variant": true,
+    "price": 16,
+    "priceUnit": "dish",
+    "note": "Challah with caramelized bananas, pecans, whipped cream and powdered sugar.",
+    "menu": "https://www.tribucaffechicago.com/menu?menu=menu",
+    "hoursURL": "https://www.tribucaffechicago.com/",
+    "hours": [
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ]
+    ],
+    "phone": "7739048436"
+  },
+  {
+    "id": "breakfast-club-grill-chicago",
+    "name": "The Breakfast Club and Grill",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1381 W Hubbard St",
+    "lat": 41.88988,
+    "lon": -87.66225,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster French Toast",
+    "variant": true,
+    "price": 10.95,
+    "priceUnit": "dish",
+    "note": "Starting price for cinnamon and vanilla challah French toast with Bananas Foster sauce.",
+    "menu": "https://thebreakfastclubchicago.com/menu",
+    "hoursURL": "https://thebreakfastclubchicago.com/",
+    "hours": [
+      [
+        "07:30-14:30"
+      ],
+      [
+        "07:30-14:00"
+      ],
+      [],
+      [
+        "07:30-14:00"
+      ],
+      [
+        "07:30-14:00"
+      ],
+      [
+        "07:30-14:00"
+      ],
+      [
+        "07:30-14:30"
+      ]
+    ],
+    "phone": "3126662372"
+  },
+  {
+    "id": "soule-to-soule-chicago",
+    "name": "Soule To Soule",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1931 W Chicago Ave",
+    "lat": 41.89569,
+    "lon": -87.67603,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Pancake Stack",
+    "variant": true,
+    "price": 16,
+    "priceUnit": "dish",
+    "note": "Two buttermilk pancakes with caramelized bananas and Bananas Foster sauce. Listed on the brunch menu.",
+    "menu": "https://souletosoule.com/food/brunch",
+    "hoursURL": "https://souletosoule.com/",
+    "hours": [
+      [
+        "09:00-16:00"
+      ],
+      [],
+      [
+        "09:00-16:00"
+      ],
+      [
+        "09:00-16:00"
+      ],
+      [
+        "09:00-16:00"
+      ],
+      [
+        "09:00-16:00"
+      ],
+      [
+        "09:00-16:00"
+      ]
+    ],
+    "phone": "3125263825"
+  },
+  {
+    "id": "wolfhound-chicago",
+    "name": "The Wolfhound Bar & Kitchen",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3188 N Elston Ave",
+    "lat": 41.93921,
+    "lon": -87.69847,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster French Toast",
+    "variant": true,
+    "price": 15,
+    "priceUnit": "dish",
+    "note": "Weekend brunch only. Check the current brunch menu before visiting.",
+    "menu": "https://wolfhoundchicago.com/wp-content/uploads/2025/04/brunch-menu-41925-1.pdf#page=2",
+    "hoursURL": "https://wolfhoundchicago.com/",
+    "hours": [
+      [
+        "10:30-21:00"
+      ],
+      [],
+      [
+        "16:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ],
+      [
+        "16:00-23:00"
+      ],
+      [
+        "12:00-00:00"
+      ],
+      [
+        "10:30-00:00"
+      ]
+    ],
+    "service": [
+      [
+        "10:30-14:00"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "10:30-14:00"
+      ]
+    ]
+  },
+  {
+    "id": "ellys-glenview",
+    "name": "Elly’s Pancake House",
+    "city": "Glenview",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1624 N Milwaukee Ave",
+    "lat": 42.0825,
+    "lon": -87.8597,
+    "zone": "America/Chicago",
+    "dish": "Banana Foster Belgian Waffle",
+    "variant": true,
+    "price": 14.49,
+    "priceUnit": "dish",
+    "note": "Belgian waffle topped with caramelized bananas, roasted pecans and cinnamon.",
+    "menu": "https://www.ellysglenview.com/pick-up/",
+    "hoursURL": "https://www.ellysglenview.com/",
+    "hours": [
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ],
+      [
+        "07:00-15:00"
+      ]
+    ],
+    "phone": "8476359500"
+  },
+  {
+    "id": "hidden-manna-matteson",
+    "name": "Hidden Manna Cafe",
+    "city": "Matteson",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3613 216th St",
+    "lat": 41.4988,
+    "lon": -87.7047,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster Breakfast",
+    "variant": true,
+    "price": 17.99,
+    "priceUnit": "dish",
+    "note": "Starting price for a choice of pancake, waffle or French toast with banana topping. Check breakfast service before visiting.",
+    "menu": "https://hiddenmannacafe.com/food/breakfast",
+    "hoursURL": "https://hiddenmannacafe.com/",
+    "hours": [
+      [
+        "10:00-15:00"
+      ],
+      [
+        "11:00-17:00"
+      ],
+      [
+        "11:00-17:00"
+      ],
+      [],
+      [
+        "11:00-17:00"
+      ],
+      [],
+      [
+        "11:00-19:00"
+      ]
+    ],
+    "phone": "7082485571",
+    "service": [
+      [
+        "10:00-15:00"
+      ],
+      [
+        "11:00-17:00"
+      ],
+      [
+        "11:00-17:00"
+      ],
+      [],
+      [
+        "11:00-17:00"
+      ],
+      [],
+      [
+        "11:00-17:00"
+      ]
+    ]
+  },
+  {
+    "id": "rays-bbq-chicago",
+    "name": "Ray’s BBQ & Brunch",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1357 N Western Ave",
+    "lat": 41.90684,
+    "lon": -87.68725,
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster French Toast",
+    "variant": true,
+    "price": 17.75,
+    "priceUnit": "dish",
+    "note": "Brunch menu served Wednesday through Sunday. Hours reflect online ordering. Confirm dine-in availability.",
+    "menu": "https://raysbbq.com/menu",
+    "hoursURL": "https://www.raysbbq.com/",
+    "hours": [
+      [
+        "08:00-14:30",
+        "15:30-19:30"
+      ],
+      [],
+      [],
+      [
+        "10:30-14:30"
+      ],
+      [
+        "10:30-14:30"
+      ],
+      [
+        "08:00-14:30",
+        "16:00-20:00"
+      ],
+      [
+        "08:00-14:30",
+        "16:00-20:00"
+      ]
+    ],
+    "phone": "7737709080",
+    "service": [
+      [
+        "11:00-14:00"
+      ],
+      [],
+      [],
+      [
+        "11:00-14:00"
+      ],
+      [
+        "11:00-14:00"
+      ],
+      [
+        "11:00-14:00"
+      ],
+      [
+        "11:00-14:00"
+      ]
+    ]
+  }
+]

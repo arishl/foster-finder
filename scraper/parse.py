@@ -100,3 +100,12 @@ def dinner_hours(text):
         for offset in range((end-start)%7+1):
             week[(start+offset)%7].append(clock(m[3])+'-'+clock(m[4]))
     if all(week):return check_week(week)
+
+
+def named_price(text,dish):
+    """Require the exact variant and an explicit dollar price, never a nearby dish."""
+    title=r"\s+".join(re.escape(word) for word in dish.split())
+    matches=re.findall(r"^"+title+r"[ \t]*(?:[-–:] *|\n)?\$ *"+MONEY+r" *$",text,re.I|re.M)
+    values=set(map(float,matches))
+    if len(values)==1 and 3<=min(values)<=200:
+        return values.pop()

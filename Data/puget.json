@@ -1,0 +1,635 @@
+[
+  {
+    "id": "metropolitan-grill-seattle",
+    "name": "The Metropolitan Grill",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "820 Second Avenue",
+    "lat": 47.60384,
+    "lon": -122.3338,
+    "phone": "2066243287",
+    "zone": "America/Los_Angeles",
+    "price": null,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Flambéed tableside with rum, caramel and vanilla ice cream. Call for the current price. Dinner hours are used for dessert.",
+    "menu": "https://www.themetropolitangrill.com/menus/",
+    "hoursURL": "https://www.themetropolitangrill.com/reservations/",
+    "hours": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:00-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:00-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:00-22:00"
+      ],
+      [
+        "11:00-15:00",
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ],
+    "service": [
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ],
+      [
+        "16:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "john-howie-steak-bellevue",
+    "name": "John Howie Steak",
+    "city": "Bellevue",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "11111 NE 8th St, Ste 125",
+    "lat": 47.61772,
+    "lon": -122.1917,
+    "phone": "4254400880",
+    "zone": "America/Los_Angeles",
+    "price": 32,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Dessert for two made with banana liqueur, cinnamon, rum and vanilla ice cream. Dinner hours shown.",
+    "menu": "https://johnhowiesteak.com/dessert/",
+    "hoursURL": "https://johnhowiesteak.com/hours-directions/",
+    "hours": [
+      [
+        "16:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "flavour-bistro-duvall",
+    "name": "Flavour Bistro",
+    "city": "Duvall",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "15715 Main St NE, Ste 101",
+    "lat": 47.74255,
+    "lon": -121.9862,
+    "phone": "4253186095",
+    "zone": "America/Los_Angeles",
+    "price": 12,
+    "priceUnit": "dish",
+    "dish": "Banana Foster",
+    "note": "Chef Clive’s signature dessert appears on the dinner menu. Dinner hours from OpenTable.",
+    "menu": "https://flavourbistro.com/menu?menu=brunch",
+    "hoursURL": "https://www.opentable.com/r/flavour-bistro-reservations-fall-city",
+    "hours": [
+      [],
+      [],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-21:00"
+      ],
+      [
+        "17:00-22:00"
+      ],
+      [
+        "17:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "cask-cleaver-mount-vernon",
+    "name": "Cask & Cleaver Steakhouse",
+    "city": "Mount Vernon",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "416 Myrtle Street",
+    "lat": 48.4198,
+    "lon": -122.3344,
+    "phone": "3604190674",
+    "zone": "America/Los_Angeles",
+    "price": 16,
+    "priceUnit": "dish",
+    "dish": "Bill’s Bananas Foster",
+    "note": "Flaming bourbon with bananas, roasted pistachios and vanilla bean ice cream.",
+    "menu": "https://www.candcsteakhouse.com/menu?menu=dessert",
+    "hoursURL": "https://www.candcsteakhouse.com/",
+    "hours": [
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-20:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ]
+    ]
+  },
+  {
+    "id": "toulouse-petit-seattle",
+    "name": "Toulouse Petit Kitchen & Lounge",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "601 Queen Anne Ave N",
+    "lat": 47.62461,
+    "lon": -122.35705,
+    "phone": "2064329069",
+    "zone": "America/Los_Angeles",
+    "price": 20,
+    "priceUnit": "dish",
+    "dish": "Toulouse Bananas Foster",
+    "variant": true,
+    "note": "Rum flambé with spice cake, candied pecans and vanilla bean ice cream. Confirm dessert service during late-night hours.",
+    "menu": "https://www.toulousepetit.com/wp-content/uploads/2026/06/Dessert-Menu_6.26.2026.pdf#page=2",
+    "hoursURL": "https://www.opentable.com/restaurant/profile/46096",
+    "hours": [
+      [
+        "09:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-23:00"
+      ],
+      [
+        "10:00-15:00",
+        "15:30-00:00"
+      ],
+      [
+        "09:00-15:00",
+        "15:30-00:00"
+      ]
+    ],
+    "service": [
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ],
+      [
+        "15:30-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "woodblock-redmond",
+    "name": "Woodblock",
+    "city": "Redmond",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "16175 Cleveland Street, Suite 109",
+    "lat": 47.6737,
+    "lon": -122.1242,
+    "phone": "4252859416",
+    "zone": "America/Los_Angeles",
+    "price": 13,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Bread Pudding",
+    "note": "Bananas and brioche baked in custard with pineapple rum caramel and a choice of ice cream.",
+    "menu": "https://www.woodblockredmond.com/dessert",
+    "hoursURL": "https://www.woodblockredmond.com/locate",
+    "hours": [
+      [
+        "11:00-20:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "11:30-23:00"
+      ],
+      [
+        "11:00-23:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "lobster-shop-tacoma",
+    "name": "Lobster Shop",
+    "city": "Tacoma",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "4015 Ruston Way",
+    "lat": 47.285,
+    "lon": -122.492,
+    "phone": "2537592165",
+    "zone": "America/Los_Angeles",
+    "price": 15,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster Bombe",
+    "note": "White chocolate mousse and caramel sauce. Confirm availability at lunch.",
+    "menu": "https://www.lobstershop.com/wp-content/uploads/LS-Dessert-0201.pdf",
+    "hoursURL": "https://www.lobstershop.com/",
+    "hours": [
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-22:00"
+      ],
+      [
+        "11:00-22:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "13-coins-bellevue",
+    "name": "13 Coins – Bellevue",
+    "city": "Bellevue",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "900 Bellevue Way NE, Suite 100",
+    "lat": 47.61836,
+    "lon": -122.20165,
+    "phone": "4254551313",
+    "zone": "America/Los_Angeles",
+    "price": 21,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "All-day breakfast. Cinnamon French toast topped with caramelized bananas and brown sugar, served with bacon and maple syrup.",
+    "menu": "https://13coins.com/menu/13coinsbellevue",
+    "hoursURL": "https://13coins.com/13-coins-bellevue",
+    "hours": [
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-01:00"
+      ],
+      [
+        "07:00-01:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "13-coins-seatac",
+    "name": "13 Coins – SeaTac",
+    "city": "SeaTac",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "18000 International Blvd",
+    "lat": 47.44095,
+    "lon": -122.29435,
+    "phone": "2062439500",
+    "zone": "America/Los_Angeles",
+    "price": 21,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "All-day breakfast. Cinnamon French toast topped with caramelized bananas and brown sugar, served with bacon and maple syrup.",
+    "menu": "https://13coins.com/order/13coins",
+    "hoursURL": "https://13coins.com/13-coins-seatac",
+    "hours": [
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-23:00"
+      ],
+      [
+        "06:00-01:00"
+      ],
+      [
+        "06:00-01:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "13-coins-pioneer-square",
+    "name": "13 Coins – Pioneer Square",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "255 S King St",
+    "lat": 47.5981,
+    "lon": -122.33075,
+    "phone": "2066822513",
+    "zone": "America/Los_Angeles",
+    "price": 21,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "All-day breakfast. Cinnamon French toast topped with caramelized bananas and brown sugar, served with bacon and maple syrup.",
+    "menu": "https://13coins.com/order/13coinspioneer",
+    "hoursURL": "https://13coins.com/13-coins-pioneer-square",
+    "hours": [
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-23:00"
+      ],
+      [
+        "07:00-01:00"
+      ],
+      [
+        "07:00-01:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "portage-bay-roosevelt",
+    "name": "Portage Bay Cafe – Roosevelt",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "4130 Roosevelt Way NE",
+    "lat": 47.6581,
+    "lon": -122.3175,
+    "phone": "2065478230",
+    "zone": "America/Los_Angeles",
+    "price": 19.25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "House-made challah with bananas and rum caramel sauce. Price from the online ordering menu.",
+    "menu": "https://order.toasttab.com/online/portage-bay-cafe-roosevelt-4130-roosevelt-way-ne/item-bananas-foster-french-toast_0af854e1-7a77-411c-9749-5ca25a565fd0",
+    "hoursURL": "https://www.portagebaycafe.com/",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "07:30-13:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "portage-bay-south-lake-union",
+    "name": "Portage Bay Cafe – South Lake Union",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "391 Terry Ave N",
+    "lat": 47.6217,
+    "lon": -122.3371,
+    "phone": "2064626400",
+    "zone": "America/Los_Angeles",
+    "price": 19.25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "House-made challah with bananas and rum caramel sauce. Price from the online ordering menu.",
+    "menu": "https://www.toasttab.com/local/order/portage-bay-cafe-south-lake-union-391-terry-ave-n/item-bananas-foster-french-toast-veg_0af854e1-7a77-411c-9749-5ca25a565fd0",
+    "hoursURL": "https://www.portagebaycafe.com/",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "07:30-13:30"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "portage-bay-ballard",
+    "name": "Portage Bay Cafe – Ballard",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "2821 NW Market St, Suite C",
+    "lat": 47.6686,
+    "lon": -122.3929,
+    "phone": "2067831547",
+    "zone": "America/Los_Angeles",
+    "price": 19.25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "House-made challah with bananas and rum caramel sauce. Price from the online ordering menu.",
+    "menu": "https://order.toasttab.com/online/portage-bay-cafe-ballard-2821-nw-market-suite-c",
+    "hoursURL": "https://www.portagebaycafe.com/",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  },
+  {
+    "id": "portage-bay-on-65th",
+    "name": "Portage Bay Cafe – On 65th",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "address": "900 NE 65th St",
+    "lat": 47.6759,
+    "lon": -122.3183,
+    "phone": "2065293252",
+    "zone": "America/Los_Angeles",
+    "price": 19.25,
+    "priceUnit": "dish",
+    "dish": "Bananas Foster French Toast",
+    "note": "House-made challah with bananas and rum caramel sauce. Price from the online ordering menu.",
+    "menu": "https://order.toasttab.com/online/portage-bay-cafe-65th-900-ne-65th/item-bananas-foster-french-toast-veg_0af854e1-7a77-411c-9749-5ca25a565fd0",
+    "hoursURL": "https://www.portagebaycafe.com/",
+    "hours": [
+      [
+        "08:00-14:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [],
+      [],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-13:00"
+      ],
+      [
+        "08:00-14:00"
+      ]
+    ],
+    "variant": true
+  }
+]

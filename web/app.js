@@ -13,7 +13,12 @@ const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[k]+'
 document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon))
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const radius=55
-const chicago=[41.882,-87.629],days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
+const metros=[
+ {city:'Chicago',label:'Chicago area',center:[41.882,-87.629],match:/^(chicago|chciago|chicgao|chigaco|chicag|chicago area|chicagoland|chi|606\d\d)( il| illinois)?$/},
+ {city:'San Francisco',label:'SF Bay Area',center:[37.787,-122.407],match:/^(s f|sf|san fran|san francisco|san francisco area|san francisco bay|sf bay|bay|san francisco bay area|sf bay area|bay area|941\d\d)( ca| california)?$/},
+ {city:'Seattle',label:'Seattle area',center:[47.609,-122.335],match:/^(seattle|seattle area|sea|puget sound|981\d\d)( wa| washington)?$/}
+]
+const days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
 let rows=[],origin=null,request=0,notice='',liked=new Set()
 try{liked=new Set(JSON.parse(localStorage.getItem('favorites')||'[]'))}catch{}
 const enabled=id=>$(id).getAttribute('aria-pressed')==='true'
@@ -51,14 +56,14 @@ const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,''
 const states={IL:'Illinois',LA:'Louisiana',NY:'New York',WA:'Washington',OR:'Oregon',TX:'Texas',FL:'Florida',TN:'Tennessee',IN:'Indiana',CA:'California',NV:'Nevada',HI:'Hawaii'}
 function search(){
  const q=norm($('q').value)
- const chi=/^(chicago|chciago|chicgao|chigaco|chicag|chicago area|chicagoland|chi|606\d\d)( il| illinois)?$/.test(q)
- const center=origin||(chi?chicago:null)
+ const metro=metros.find(m=>m.match.test(q))
+ const center=origin||metro?.center
  const code=rows.some(r=>r.state.toLowerCase()===q)
- const results=rows.filter(r=>chi||!q||(code?r.state.toLowerCase()===q:norm([r.city,r.state,r.stateName||states[r.state]||'',r.name,r.address].join(' ')).includes(q)))
+ const results=rows.filter(r=>metro||!q||(code?r.state.toLowerCase()===q:norm([r.city,r.state,r.stateName||states[r.state]||'',r.name,r.address,r.dish].join(' ')).includes(q)))
  .map(r=>({r,dist:center?distance(center,r):null,status:statusAt(r)}))
- .filter(x=>(!center||x.dist<=radius)&&(!enabled('saved')||liked.has(x.r.id))&&(!enabled('open')||x.status[0]))
+ .filter(x=>(!center||x.dist<=radius)&&(!enabled('classic')||!x.r.variant)&&(!enabled('saved')||liked.has(x.r.id))&&(!enabled('open')||(!x.r.special&&x.status[0])))
  .sort((a,b)=>(enabled('cheap')?((a.r.price??999)-(b.r.price??999)):0)||(a.dist-b.dist))
- return {results,center,chi}
+ return {results,center,metro}
 }
 function links(r){
  const address=encodeURIComponent(r.address+', '+r.city+', '+r.state+', USA')
@@ -102,9 +107,9 @@ function drawMap(results,force=false){
   if(me)me.remove()
   if(origin)me=L.circleMarker(origin,{radius:8,color:'white',weight:3,fillColor:'#1569dc',fillOpacity:1}).bindTooltip('Your location').addTo(map)
   const markers=results.map(({r,status})=>{
-   const label=r.name+', '+r.city+' · '+cost(r)
+   const label=r.name+', '+r.city+' · '+r.dish+' · '+cost(r)
    const pin=L.divIcon({className:'placePin',iconSize:[48,44],iconAnchor:[24,42],
-    html:'<span class="'+(status[0]?'available':'')+'">'+(r.price==null?icon('location'):'$'+r.price)+'</span>'})
+    html:'<span class="'+(status[0]&&!r.special?'available':'')+'">'+(r.price==null?icon('location'):'$'+r.price)+'</span>'})
    const marker=L.marker([r.lat,r.lon],{icon:pin,title:label})
    marker.on('add',()=>marker.getElement().setAttribute('aria-label',label))
    return marker.on('click',()=>details(r))
@@ -132,10 +137,11 @@ $('mapToggle').onclick=()=>{
 }
 set('mapToggle',new URLSearchParams(location.search).get('view')==='map')
 function show(){
- const {results,center,chi}=search()
- $('title').textContent=enabled('saved')?'Saved spots':origin?'Near you':chi?'Chicago area':$('q').value?'Search results':'United States'
- $('summary').textContent=notice||results.length+' '+(results.length===1?'restaurant':'restaurants')+(center?' · Within '+radius+' mi of '+(origin?'your location':'downtown Chicago'):' · Local hours')
- $('list').innerHTML=results.map(({r,dist,status},i)=>'<article><div class="info"><span class="art a'+i%3+'"></span><div><h3><button data-detail="'+r.id+'">'+esc(r.name)+'</button></h3><p class="address">'+esc(r.city+', '+r.state)+(dist!=null?' · '+dist.toFixed(1)+' mi':'')+'</p>'+(r.variant?'<b class="variant">'+esc(r.dish)+'</b>':'')+'<div class="cost">'+cost(r)+'</div>'+statusLine(status)+'</div></div><button class="save" data-like="'+r.id+'" aria-label="Save '+esc(r.name)+'" aria-pressed="'+liked.has(r.id)+'">'+icon('heart')+'</button>'+links(r)+'</article>').join('')||'<article><h3>No matches</h3><p>Try a different city or clear your filters.</p><button class="source" data-reset="yes">Explore all restaurants</button></article>'
+ const {results,center,metro}=search()
+ $('title').textContent=enabled('saved')?'Saved spots':origin?'Near you':metro?metro.label:$('q').value?'Search results':'United States'
+ $('areaSelect').value=metro?.city||''
+ $('summary').textContent=notice||results.length+' '+(results.length===1?'restaurant':'restaurants')+(center?' · Within '+radius+' mi of '+(origin?'your location':'downtown '+metro.city):' · Local hours')
+ $('list').innerHTML=results.map(({r,dist,status},i)=>'<article><div class="info"><span class="art a'+i%3+'"></span><div><h3><button data-detail="'+r.id+'">'+esc(r.name)+'</button></h3><p class="address">'+esc(r.city+', '+r.state)+(dist!=null?' · '+dist.toFixed(1)+' mi':'')+'</p>'+(r.special?'<b class="variant">Occasional · Call first</b>':r.variant?'<b class="variant">'+esc(r.dish)+'</b>':'')+'<div class="cost">'+cost(r)+'</div>'+statusLine(status)+'</div></div><button class="save" data-like="'+r.id+'" aria-label="Save '+esc(r.name)+'" aria-pressed="'+liked.has(r.id)+'">'+icon('heart')+'</button>'+links(r)+'</article>').join('')||'<article><h3>No matches</h3><p>Try a different city or clear your filters.</p><button class="source" data-reset="yes">Explore all restaurants</button></article>'
  drawMap(results)
 }
 function week(r,times,label){
@@ -143,16 +149,32 @@ function week(r,times,label){
  return '<h4>'+label+' · local time</h4>'+times.map((slots,i)=>'<div class="hours" '+(days[i]===day?'style="font-weight:700;color:var(--green)"':'')+'>'+days[i]+'<span>'+(slots.map(s=>split(s).map(clock).join(' – ')).join('<br>')||'Closed')+'</span></div>').join('')
 }
 function details(r){
- $('sheet').innerHTML='<button class="close" aria-label="Close" data-close="yes">'+icon('close')+'</button><div class="art a1"></div><h2>'+esc(r.name)+'</h2>'+statusLine(statusAt(r))+'<p>'+esc(r.address+', '+r.city+', '+r.state)+'</p><b>'+esc(r.dish)+' · '+cost(r)+'</b><p>'+esc(r.note)+'</p>'+links(r)+(r.service?week(r,r.service,'Estimated dessert hours'):'')+week(r,r.hours,'Restaurant hours')+'<p><small>Regular schedule only. Confirm dessert availability before going.'+(r.priceChecked?' Price checked '+r.priceChecked+'.':'')+(r.hoursChecked?' Hours checked '+r.hoursChecked+'.':'')+'</small></p><a class="source" target="_blank" rel="noopener" href="'+esc(r.hoursURL)+'">Published hours ↗</a>'+(r.phone?'<a class="source" href="tel:+1'+r.phone+'">Call restaurant</a>':'')
+ $('sheet').innerHTML='<button class="close" aria-label="Close" data-close="yes">'+icon('close')+'</button><div class="art a1"></div><h2>'+esc(r.name)+'</h2>'+statusLine(statusAt(r))+'<p>'+esc(r.address+', '+r.city+', '+r.state)+'</p><b>'+esc(r.dish)+' · '+cost(r)+'</b><p>'+esc(r.note)+'</p>'+(r.evidenceURL?'<a class="source" rel="noopener" target="_blank" href="'+esc(r.evidenceURL)+'">Chef interview ↗</a>':'')+links(r)+(r.service?week(r,r.service,'Estimated serving hours'):'')+week(r,r.hours,'Restaurant hours')+'<p><small>Regular schedule only. Confirm dessert availability before going.'+(r.priceChecked?' Price checked '+r.priceChecked+'.':'')+(r.hoursChecked?' Hours checked '+r.hoursChecked+'.':'')+'</small></p><a class="source" target="_blank" rel="noopener" href="'+esc(r.hoursURL)+'">Published hours ↗</a>'+(r.phone?'<a class="source" href="tel:+1'+String(r.phone).replace(/\D/g,'')+'">Call restaurant</a>':'')
  $('sheet').querySelector('[data-detail]').remove()
  $('detail').showModal()
  $('detail').scrollTop=0
 }
-function reset(){origin=null;notice='';request++;$('q').value='';['open','saved','cheap'].forEach(id=>set(id,false));show()}
+function setClassic(on){
+ set('classic',on);set('anyDish',!on)
+}
+$('anyDish').onclick=()=>{setClassic(false);show()}
+$('classic').onclick=()=>{setClassic(true);show()}
+$('areaSelect').onchange=()=>{
+ const value=$('areaSelect').value
+ if(value==='us')return reset()
+ $('q').value=value
+ $('q').oninput()
+}
+function changeQuery(){
+ const url=new URL(location.href)
+ url.searchParams.set('q',$('q').value)
+ history.replaceState(null,'',url)
+}
+function reset(){setClassic(false);origin=null;notice='';request++;$('q').value='';changeQuery();['open','saved','cheap'].forEach(id=>set(id,false));show()}
 $('all').onclick=reset
 $('search').onsubmit=e=>{e.preventDefault();$('q').blur();show()}
-$('q').oninput=()=>{origin=null;notice='';request++;show()}
-$('q').onfocus=()=>{if($('q').value==='Chicago')$('q').select()}
+$('q').oninput=()=>{origin=null;notice='';request++;changeQuery();show()}
+$('q').onfocus=()=>{if(metros.some(m=>m.match.test(norm($('q').value))))$('q').select()}
 for(const id of ['open','cheap','saved'])$(id).onclick=()=>{set(id,!enabled(id));show()}
 $('locate').onclick=()=>{
  const n=++request
@@ -161,7 +183,7 @@ $('locate').onclick=()=>{
  notice='Finding your location…';show()
  navigator.geolocation.getCurrentPosition(({coords})=>{
  if(n!==request)return
- origin=[coords.latitude,coords.longitude];viewportKey=null;notice='';$('q').value='';set('cheap',false);show()
+ origin=[coords.latitude,coords.longitude];viewportKey=null;notice='';$('q').value='';changeQuery();set('cheap',false);show()
  },fail,{timeout:10000,maximumAge:60000})
 }
 document.onclick=e=>{
