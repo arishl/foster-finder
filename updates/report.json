@@ -1,0 +1,384 @@
+{
+  "at": "2026-12-28T21:41:22.033027+00:00",
+  "restaurants": 88,
+  "states": [
+    "AL",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DC",
+    "FL",
+    "GA",
+    "HI",
+    "IA",
+    "IL",
+    "IN",
+    "LA",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "NC",
+    "NE",
+    "NJ",
+    "NV",
+    "NY",
+    "OH",
+    "OR",
+    "PA",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "WA"
+  ],
+  "pricesChecked": 27,
+  "hoursChecked": 35,
+  "changes": {},
+  "review": {
+    "perrys-summit-area": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-gilbert": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-park-meadows": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-coral-gables": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-oak-brook": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-schaumburg": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-vernon-hills": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-raleigh": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-cool-springs": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-domain-northside": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-downtown": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-frisco": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-grapevine": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-park-district": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-baybrook": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-champions": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-katy": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-memorial-city": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-sugar-land": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-the-woodlands": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-la-cantera": {
+      "price": "price unavailable or ambiguous"
+    },
+    "perrys-short-pump": {
+      "price": "price unavailable or ambiguous"
+    },
+    "el-gaucho-tacoma": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "el-gaucho-vancouver": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "copelands-covington": {
+      "price": "price unavailable or ambiguous"
+    },
+    "copelands-slidell": {
+      "price": "price unavailable or ambiguous"
+    },
+    "copelands-jefferson": {
+      "price": "price unavailable or ambiguous"
+    },
+    "copelands-kenner": {
+      "price": "price unavailable or ambiguous"
+    },
+    "copelands-harvey": {
+      "price": "price unavailable or ambiguous"
+    },
+    "copelands-houma": {
+      "price": "price unavailable or ambiguous"
+    },
+    "copelands-shreveport": {
+      "price": "price unavailable or ambiguous"
+    },
+    "copelands-jacksonville": {
+      "hours": "no complete location-specific schedule"
+    },
+    "mirabella-chicago": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "1875-french-lick": {
+      "hours": "no complete location-specific schedule"
+    },
+    "golden-steer-nyc": {
+      "hours": "no complete location-specific schedule"
+    },
+    "italian-prime-depew": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "monterey-nyc": {
+      "hours": "The read operation timed out"
+    },
+    "slims-bal-harbour": {
+      "hours": "no complete location-specific schedule"
+    },
+    "evangelines-st-louis": {
+      "hours": "no complete location-specific schedule"
+    },
+    "giannis-wayzata": {
+      "hours": "no complete location-specific schedule"
+    },
+    "carbones-hartford": {
+      "hours": "no complete location-specific schedule"
+    },
+    "occidental-washington": {
+      "hours": "no complete location-specific schedule"
+    },
+    "mendenhall-inn": {
+      "hours": "no complete location-specific schedule"
+    },
+    "fava-glen-mills": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "le-petit-triangle-cleveland": {
+      "hours": "no complete location-specific schedule"
+    },
+    "steakhouse-85-new-brunswick": {
+      "price": "price unavailable or ambiguous",
+      "hours": "The read operation timed out",
+      "dish": "check menu or possible removal"
+    },
+    "golden-steer-las-vegas": {
+      "hours": "no complete location-specific schedule"
+    },
+    "hugos-cellar-las-vegas": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "bimini-steakhouse-reno": {
+      "price": "price unavailable or ambiguous"
+    },
+    "porterhouse-san-mateo": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "buzzard-billys-des-moines": {
+      "hours": "no complete location-specific schedule"
+    },
+    "buzzard-billys-lincoln": {
+      "hours": "no complete location-specific schedule"
+    },
+    "olivias-jonesville": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "touch-of-tuscany-hurricane": {
+      "price": "price unavailable or ambiguous"
+    },
+    "afton-house-inn": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "dowlings-at-the-carlyle": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "hys-honolulu": {
+      "hours": "no complete location-specific schedule"
+    },
+    "stonehouse-montecito": {
+      "price": "price unavailable or ambiguous",
+      "hours": {
+        "verify changed schedule and dessert service": [
+          [
+            "07:00-10:00",
+            "11:00-14:00",
+            "17:00-21:00"
+          ],
+          [
+            "07:00-10:00",
+            "11:00-14:00",
+            "17:00-21:00"
+          ],
+          [
+            "07:00-10:00",
+            "11:00-14:00",
+            "17:00-21:00"
+          ],
+          [
+            "07:00-10:00",
+            "11:00-14:00",
+            "17:00-21:00"
+          ],
+          [
+            "07:00-10:00",
+            "11:00-14:00",
+            "17:00-21:00"
+          ],
+          [
+            "07:00-10:00",
+            "11:00-14:00",
+            "17:00-21:00"
+          ],
+          [
+            "07:00-10:00",
+            "11:00-14:00",
+            "17:00-21:00"
+          ]
+        ]
+      }
+    },
+    "brennans-new-orleans": {
+      "price": "price unavailable or ambiguous"
+    },
+    "arnauds-new-orleans": {
+      "hours": "no complete location-specific schedule"
+    },
+    "brennans-houston": {
+      "hours": "no complete location-specific schedule"
+    },
+    "berns-tampa": {
+      "hours": "no complete location-specific schedule"
+    },
+    "sperrys-belle-meade": {
+      "price": "price unavailable or ambiguous",
+      "dish": "check menu or possible removal"
+    },
+    "sperrys-cool-springs": {
+      "price": "price unavailable or ambiguous",
+      "dish": "check menu or possible removal"
+    },
+    "tableau-new-orleans": {
+      "hours": "no complete location-specific schedule"
+    },
+    "dickie-brennans-new-orleans": {
+      "hours": "The read operation timed out"
+    },
+    "arabellas-winter-haven": {
+      "hours": "no complete location-specific schedule"
+    },
+    "kiepersol-tyler": {
+      "hours": "no complete location-specific schedule"
+    },
+    "tonys-houston": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "table-100-flowood": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "woodys-tupelo": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "no complete location-specific schedule",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "cabernet-alpharetta": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "havanas-carolina-beach": {
+      "hours": "no complete location-specific schedule"
+    },
+    "nineteen-86-glendale": {
+      "price": "The read operation timed out",
+      "hours": "no complete location-specific schedule",
+      "dish": "The read operation timed out"
+    },
+    "americana-las-vegas": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "prim-longview": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "florida-keys-marathon": {
+      "hours": "no complete location-specific schedule"
+    },
+    "seagars-miramar-beach": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "la-merise-denver": {
+      "hours": "no complete location-specific schedule"
+    },
+    "bon-ami-denver": {
+      "hours": "no complete location-specific schedule"
+    },
+    "steakhouse-10-englewood": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "el-gaucho-seattle": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "el-gaucho-bellevue": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "el-gaucho-portland": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "delmonico-las-vegas": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "michels-honolulu": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "dal-rae-pico-rivera": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    }
+  }
+}
