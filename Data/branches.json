@@ -1,0 +1,518 @@
+[
+  {
+    "id": "eddie-merlots-ashburn",
+    "name": "Eddie Merlot’s",
+    "city": "Ashburn",
+    "state": "VA",
+    "stateName": "Virginia",
+    "address": "20350 Minot Dr",
+    "lat": 39.0218867,
+    "lon": -77.4756645,
+    "phone": "5715103898",
+    "zone": "America/New_York",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/ashburn/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/ashburn/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-bloomfield-hills",
+    "name": "Eddie Merlot’s",
+    "city": "Bloomfield Hills",
+    "state": "MI",
+    "stateName": "Michigan",
+    "address": "37000 Woodward Ave, Ste 100",
+    "lat": 42.5596232,
+    "lon": -83.2226645,
+    "phone": "2487124095",
+    "zone": "America/Detroit",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/bloomfield-hills/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/bloomfield-hills/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-boston",
+    "name": "Eddie Merlot’s",
+    "city": "Boston",
+    "state": "MA",
+    "stateName": "Massachusetts",
+    "address": "505 Congress St",
+    "lat": 42.3480302,
+    "lon": -71.0411811,
+    "phone": "8572335009",
+    "zone": "America/New_York",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/boston/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/boston/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-burr-ridge",
+    "name": "Eddie Merlot’s",
+    "city": "Burr Ridge",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "201 Bridewell Drive",
+    "lat": 41.7517021,
+    "lon": -87.9146716,
+    "phone": "6304682098",
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/burr-ridge/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/burr-ridge/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-cincinnati",
+    "name": "Eddie Merlot’s",
+    "city": "Cincinnati",
+    "state": "OH",
+    "stateName": "Ohio",
+    "address": "10808 Montgomery Rd",
+    "lat": 39.2592752,
+    "lon": -84.3392918,
+    "phone": "5134891212",
+    "zone": "America/New_York",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/cincinnati/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/cincinnati/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-columbus",
+    "name": "Eddie Merlot’s",
+    "city": "Columbus",
+    "state": "OH",
+    "stateName": "Ohio",
+    "address": "1570 Polaris Pkwy",
+    "lat": 40.1420173,
+    "lon": -82.9762464,
+    "phone": "6144337307",
+    "zone": "America/New_York",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/columbus/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/columbus/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-englewood",
+    "name": "Eddie Merlot’s",
+    "city": "Englewood",
+    "state": "CO",
+    "stateName": "Colorado",
+    "address": "10110 East Dry Creek Rd",
+    "lat": 39.579839,
+    "lon": -104.8731,
+    "phone": "7207442622",
+    "zone": "America/Denver",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/englewood/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/englewood/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-fort-wayne",
+    "name": "Eddie Merlot’s",
+    "city": "Fort Wayne",
+    "state": "IN",
+    "stateName": "Indiana",
+    "address": "1502 Illinois Rd South",
+    "lat": 41.0723894,
+    "lon": -85.19316909999999,
+    "phone": "2604592222",
+    "zone": "America/Indiana/Indianapolis",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/fort-wayne/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/fort-wayne/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-indianapolis",
+    "name": "Eddie Merlot’s",
+    "city": "Indianapolis",
+    "state": "IN",
+    "stateName": "Indiana",
+    "address": "3645 E. 96th St",
+    "lat": 39.9264824,
+    "lon": -86.1042061,
+    "phone": "3178468303",
+    "zone": "America/Indiana/Indianapolis",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/indianapolis/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/indianapolis/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-lincolnshire",
+    "name": "Eddie Merlot’s",
+    "city": "Lincolnshire",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "185 North Milwaukee Ave",
+    "lat": 42.203694,
+    "lon": -87.9318685,
+    "phone": "8472762000",
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/lincolnshire/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/lincolnshire/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-pittsburgh",
+    "name": "Eddie Merlot’s",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "stateName": "Pennsylvania",
+    "address": "444 Liberty Ave, Ste 100",
+    "lat": 40.4409134,
+    "lon": -80.0043778,
+    "phone": "4122357676",
+    "zone": "America/New_York",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/pittsburgh/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/pittsburgh/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  },
+  {
+    "id": "eddie-merlots-warrenville",
+    "name": "Eddie Merlot’s",
+    "city": "Warrenville",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "28254 Diehl Rd",
+    "lat": 41.8027364,
+    "lon": -88.1701095,
+    "phone": "6303931900",
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster",
+    "priceUnit": "dish",
+    "menu": "https://www.eddiemerlots.com/warrenville/menus/dessertmenu/",
+    "hoursURL": "https://www.eddiemerlots.com/warrenville/",
+    "hours": [
+      [
+        "15:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "16:00-21:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ],
+    "note": "Listed on the dessert menu. Regular dinner hours shown.",
+    "price": 18.0,
+    "priceChecked": "2026-12-28",
+    "hoursChecked": "2026-12-28"
+  }
+]

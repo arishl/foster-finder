@@ -3,7 +3,8 @@ import json, re, argparse, datetime, fcntl, os
 from zoneinfo import ZoneInfo
 from collect import ROOT,collect,records
 from parse import hours, price, check_week
-from discover import discover
+from discover import discover,DISH
+from branches import discover_branches
 
 OUT=ROOT/'updates'
 OUT.mkdir(exist_ok=True)
@@ -28,7 +29,10 @@ def validate(rows):
 
 def reconcile(r,pages,today):
     m,h=pages[r['menu']],pages[r['hoursURL']]
-    p=price(m['text'])
+    p=None if r.get('variant') else price(m['text'])
+    if r['id']=='bluegrass-highland-park':
+        full=re.search(r'(?im)^bananas foster\n[^\n]+\nFull (\d+(?:\.\d\d)?) \(5 scoops\)',m['text'])
+        p=float(full[1]) if full else None
     week=hours(h,r)
     changes={}
     review={}
@@ -50,16 +54,25 @@ def reconcile(r,pages,today):
             changes['hours']=[r['hours'],week]
             r['hours']=week
         r['hoursChecked']=today
-    if not re.search(r"\bbananas?['’]?\s+foster\b",m['text'],re.I):
+    if not DISH.search(m['text']):
         review['dish']=m.get('error') or 'check menu or possible removal'
     return changes,review
 
-def run(publish_only=False):
+def run(publish_only=False,expand=False):
     files=sorted((ROOT/'Data').glob('*.json'))
     sources={f:f.read_bytes() for f in files}
     groups={f:json.loads(b) for f,b in sources.items()}
     rows=[r for g in groups.values() for r in g]
     validate(rows)
+    if expand:
+        additions=list(discover_branches({r['hoursURL'] for r in rows}))
+        if additions:
+            target=ROOT/'Data/branches.json'
+            groups.setdefault(target,[]).extend(additions)
+            files=sorted(groups)
+            rows.extend(additions)
+            validate(rows)
+            print('New locations:',[r['id'] for r in additions])
     if not publish_only:
         pages=collect(list(dict.fromkeys(r[k] for r in rows for k in ['menu','hoursURL'])))
         if all('error' in p for p in pages.values()): raise RuntimeError('No reachable sources. Check network access.')
@@ -78,7 +91,7 @@ def run(publish_only=False):
         with (OUT/'history.jsonl').open('a') as log:
             log.write(json.dumps(dict(at=now,changes=changes))+'\n')
         for f,items in groups.items():
-            if items!=json.loads(sources[f]): write(f,items)
+            if f not in sources or items!=json.loads(sources[f]): write(f,items)
         write(OUT/'report.json',report)
         print({k:v for k,v in report.items() if k not in ['review','changes','states']})
     order={'south':0,'west':1,'east':2,'chains':99}
@@ -92,5 +105,5 @@ if __name__=='__main__':
     args=parser.parse_args()
     with (OUT/'.lock').open('w') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        run(args.publish_only)
+        run(args.publish_only,args.discover and not args.publish_only)
         if args.discover: discover()

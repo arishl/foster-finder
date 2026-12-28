@@ -1,9 +1,182 @@
 [
   {
-    "id":"mirabella-chicago","name":"Mirabella Italian Cuisine","city":"Chicago","state":"IL","stateName":"Illinois",
-    "address":"3454 W Addison St","phone":"7734631962","lat":41.94686,"lon":-87.71444,"zone":"America/Chicago",
-    "price":25,"priceUnit":"forTwo","dish":"Bananas Foster","note":"Prepared tableside for two at this Irving Park Italian restaurant.",
-    "menu":"https://mirabellaitaliancuisinechicago.com/menu","hoursURL":"https://mirabellaitaliancuisine.com/",
-    "hours":[["11:00-21:00"],[],["15:00-22:00"],["15:00-22:00"],["15:00-22:00"],["15:00-22:00"],["15:00-22:00"]]
+    "id": "mirabella-chicago",
+    "name": "Mirabella Italian Cuisine",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "3454 W Addison St",
+    "phone": "7734631962",
+    "lat": 41.94686,
+    "lon": -87.71444,
+    "zone": "America/Chicago",
+    "price": 25,
+    "priceUnit": "forTwo",
+    "dish": "Bananas Foster",
+    "note": "Prepared tableside for two at this Irving Park Italian restaurant.",
+    "menu": "https://mirabellaitaliancuisinechicago.com/menu",
+    "hoursURL": "https://mirabellaitaliancuisine.com/",
+    "hours": [
+      [
+        "11:00-21:00"
+      ],
+      [],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ],
+      [
+        "15:00-22:00"
+      ]
+    ]
+  },
+  {
+    "id": "bluegrass-highland-park",
+    "name": "Bluegrass",
+    "city": "Highland Park",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "1636 Old Deerfield Rd",
+    "phone": "8478310595",
+    "lat": 42.1702,
+    "lon": -87.822,
+    "price": 19,
+    "priceUnit": "dish",
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster",
+    "note": "The full order comes with five scoops. A three-scoop taster is also on the dinner menu.",
+    "menu": "https://www.bluegrasshp.com/menus/dinner-menu/",
+    "hoursURL": "https://www.bluegrasshp.com/",
+    "hours": [
+      [],
+      [],
+      [
+        "11:30-14:00",
+        "16:30-20:00"
+      ],
+      [
+        "11:30-14:00",
+        "16:30-20:00"
+      ],
+      [
+        "11:30-14:00",
+        "16:30-20:00"
+      ],
+      [
+        "11:30-14:00",
+        "16:30-20:30"
+      ],
+      [
+        "16:30-20:30"
+      ]
+    ],
+    "service": [
+      [],
+      [],
+      [
+        "16:30-20:00"
+      ],
+      [
+        "16:30-20:00"
+      ],
+      [
+        "16:30-20:00"
+      ],
+      [
+        "16:30-20:30"
+      ],
+      [
+        "16:30-20:30"
+      ]
+    ]
+  },
+  {
+    "id": "judes-crystal-lake",
+    "name": "Jude’s Cocktails",
+    "city": "Crystal Lake",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "19 N Williams St",
+    "phone": "8155758337",
+    "lat": 42.2422,
+    "lon": -88.3181,
+    "price": 10,
+    "priceUnit": "dish",
+    "zone": "America/Chicago",
+    "dish": "Bananas Foster",
+    "note": "Listed in the desserts section. Check availability during weekend brunch.",
+    "menu": "https://www.judescocktails.com/menu",
+    "hoursURL": "https://www.judescocktails.com/",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-21:00"
+      ],
+      [
+        "11:00-23:00"
+      ],
+      [
+        "10:00-23:00"
+      ]
+    ]
+  },
+  {
+    "id": "cafe-touche-chicago",
+    "name": "Café Touché",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "address": "6731 N Northwest Hwy",
+    "phone": null,
+    "lat": 42.0029,
+    "lon": -87.8185,
+    "price": 11,
+    "priceUnit": "dish",
+    "zone": "America/Chicago",
+    "dish": "Banana Foster Cone",
+    "note": "A waffle cone with bananas, rum, caramel, vanilla gelato and whipped cream.",
+    "menu": "https://cafetouche.com/menu/",
+    "hoursURL": "https://cafetouche.com/reservations",
+    "hours": [
+      [
+        "10:00-21:00"
+      ],
+      [],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-21:30"
+      ],
+      [
+        "11:30-22:00"
+      ],
+      [
+        "10:00-22:00"
+      ]
+    ],
+    "variant": true
   }
 ]

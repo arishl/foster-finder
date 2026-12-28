@@ -1,6 +1,7 @@
 'use strict'
 const $=id=>document.getElementById(id)
 const icons={
+ map:'M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17M15 5v17',
  search:'M21 21l-5-5 M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0',
  heart:'M12 21 3 12C-3 4 7 0 12 7 17 0 27 4 21 12Z',
  location:'M21 3 3 11l8 2 2 8Z',
@@ -11,6 +12,7 @@ const icons={
 const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[k]+'"/></svg>'
 document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon))
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const radius=55
 const chicago=[41.882,-87.629],days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
 let rows=[],origin=null,request=0,notice='',liked=new Set()
 try{liked=new Set(JSON.parse(localStorage.getItem('favorites')||'[]'))}catch{}
@@ -54,7 +56,7 @@ function search(){
  const code=rows.some(r=>r.state.toLowerCase()===q)
  const results=rows.filter(r=>chi||!q||(code?r.state.toLowerCase()===q:norm([r.city,r.state,r.stateName||states[r.state]||'',r.name,r.address].join(' ')).includes(q)))
  .map(r=>({r,dist:center?distance(center,r):null,status:statusAt(r)}))
- .filter(x=>(!chi||x.dist<=40)&&(!enabled('saved')||liked.has(x.r.id))&&(!enabled('open')||x.status[0]))
+ .filter(x=>(!center||x.dist<=radius)&&(!enabled('saved')||liked.has(x.r.id))&&(!enabled('open')||x.status[0]))
  .sort((a,b)=>(enabled('cheap')?((a.r.price??999)-(b.r.price??999)):0)||(a.dist-b.dist))
  return {results,center,chi}
 }
@@ -64,11 +66,77 @@ function links(r){
  return '<div class="actions"><button data-detail="'+r.id+'">Hours</button><a href="'+esc(r.menu)+'" target="_blank" rel="noopener">Menu '+icon('arrow')+'</a><a class="route" href="'+maps+address+'">'+icon('location')+' Directions</a></div>'
 }
 function statusLine([on,msg]){return '<div class="status"><b class="'+(on?'on':'')+'">'+(on?'Open':'Closed')+'</b> · '+msg+'</div>'}
+let map,pins,me,viewportKey,renderKey
+let tileError=false
+function makeMap(){
+ map=L.map('map',{minZoom:1,maxZoom:19,scrollWheelZoom:false,zoomControl:false})
+ L.control.zoom({position:'bottomright'}).addTo(map)
+ map.attributionControl.setPrefix(false)
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+  attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+ }).on('tileerror',()=>{
+  tileError=true
+  $('mapHint').textContent='Some map tiles failed to load. See the list below.'
+ }).addTo(map)
+ pins=L.markerClusterGroup({
+  maxClusterRadius:38,showCoverageOnHover:false,
+  iconCreateFunction:group=>L.divIcon({className:'groupPin',iconSize:[38,38],
+   html:'<span aria-label="Zoom to '+group.getChildCount()+' restaurants">'+group.getChildCount()+'</span>'})
+ }).addTo(map)
+}
+function drawMap(results,force=false){
+ const panel=$('mapPanel')
+ panel.hidden=!enabled('mapToggle')||!results.length
+ if(panel.hidden){if(pins) pins.clearLayers(); renderKey=null;return}
+ if(!window.L||!L.markerClusterGroup){
+  $('mapHint').textContent='Map unavailable. See the list below.'
+  $('map').hidden=true
+  return
+ }
+ if(!map)makeMap()
+ map.invalidateSize({pan:false})
+ const key=JSON.stringify([origin,results.map(x=>x.r.id).sort()])
+ const content=JSON.stringify(results.map(x=>[x.r.id,x.r.price,x.status[0]]))
+ if(content!==renderKey||key!==viewportKey){
+  pins.clearLayers()
+  if(me)me.remove()
+  if(origin)me=L.circleMarker(origin,{radius:8,color:'white',weight:3,fillColor:'#1569dc',fillOpacity:1}).bindTooltip('Your location').addTo(map)
+  const markers=results.map(({r,status})=>{
+   const label=r.name+', '+r.city+' · '+cost(r)
+   const pin=L.divIcon({className:'placePin',iconSize:[48,44],iconAnchor:[24,42],
+    html:'<span class="'+(status[0]?'available':'')+'">'+(r.price==null?icon('location'):'$'+r.price)+'</span>'})
+   const marker=L.marker([r.lat,r.lon],{icon:pin,title:label})
+   marker.on('add',()=>marker.getElement().setAttribute('aria-label',label))
+   return marker.on('click',()=>details(r))
+  })
+  pins.addLayers(markers)
+  renderKey=content
+ }
+ if(force||key!==viewportKey){
+  const points=results.map(x=>[x.r.lat,x.r.lon])
+  if(origin)points.push(origin)
+  map.fitBounds(points,{paddingTopLeft:[34,55],paddingBottomRight:[34,35],maxZoom:14,animate:false})
+  viewportKey=key
+ }
+ if(!tileError)$('mapHint').textContent=origin?('Within '+radius+' mi · Blue dot is you'):'Tap a pin for details · Approximate locations'
+}
+$('fit').onclick=()=>drawMap(search().results,true)
+$('mapToggle').onclick=()=>{
+ const on=!enabled('mapToggle')
+ set('mapToggle',on)
+ const url=new URL(location.href)
+ if(on)url.searchParams.set('view','map')
+ else url.searchParams.delete('view')
+ history.replaceState(null,'',url)
+ drawMap(search().results,true)
+}
+set('mapToggle',new URLSearchParams(location.search).get('view')==='map')
 function show(){
  const {results,center,chi}=search()
- $('title').textContent=enabled('saved')?'Saved spots':origin?'Nearest first':chi?'Chicago area':$('q').value?'Search results':'United States'
- $('summary').textContent=notice||results.length+' '+(results.length===1?'restaurant':'restaurants')+(center?' · Miles from '+(origin?'your location':'downtown Chicago'):' · Local hours')
- $('list').innerHTML=results.map(({r,dist,status},i)=>'<article><div class="info"><span class="art a'+i%3+'"></span><div><h3><button data-detail="'+r.id+'">'+esc(r.name)+'</button></h3><p class="address">'+esc(r.city+', '+r.state)+(dist!=null?' · '+dist.toFixed(1)+' mi':'')+'</p><div class="cost">'+cost(r)+'</div>'+statusLine(status)+'</div></div><button class="save" data-like="'+r.id+'" aria-label="Save '+esc(r.name)+'" aria-pressed="'+liked.has(r.id)+'">'+icon('heart')+'</button>'+links(r)+'</article>').join('')||'<article><h3>No matches</h3><p>Try a different city or clear your filters.</p><button class="source" data-reset="yes">Explore all restaurants</button></article>'
+ $('title').textContent=enabled('saved')?'Saved spots':origin?'Near you':chi?'Chicago area':$('q').value?'Search results':'United States'
+ $('summary').textContent=notice||results.length+' '+(results.length===1?'restaurant':'restaurants')+(center?' · Within '+radius+' mi of '+(origin?'your location':'downtown Chicago'):' · Local hours')
+ $('list').innerHTML=results.map(({r,dist,status},i)=>'<article><div class="info"><span class="art a'+i%3+'"></span><div><h3><button data-detail="'+r.id+'">'+esc(r.name)+'</button></h3><p class="address">'+esc(r.city+', '+r.state)+(dist!=null?' · '+dist.toFixed(1)+' mi':'')+'</p>'+(r.variant?'<b class="variant">'+esc(r.dish)+'</b>':'')+'<div class="cost">'+cost(r)+'</div>'+statusLine(status)+'</div></div><button class="save" data-like="'+r.id+'" aria-label="Save '+esc(r.name)+'" aria-pressed="'+liked.has(r.id)+'">'+icon('heart')+'</button>'+links(r)+'</article>').join('')||'<article><h3>No matches</h3><p>Try a different city or clear your filters.</p><button class="source" data-reset="yes">Explore all restaurants</button></article>'
+ drawMap(results)
 }
 function week(r,times,label){
  const day=new Intl.DateTimeFormat('en-US',{weekday:'short',timeZone:r.zone}).format(new Date())
@@ -93,7 +161,7 @@ $('locate').onclick=()=>{
  notice='Finding your location…';show()
  navigator.geolocation.getCurrentPosition(({coords})=>{
  if(n!==request)return
- origin=[coords.latitude,coords.longitude];notice='';$('q').value='';set('cheap',false);show()
+ origin=[coords.latitude,coords.longitude];viewportKey=null;notice='';$('q').value='';set('cheap',false);show()
  },fail,{timeout:10000,maximumAge:60000})
 }
 document.onclick=e=>{

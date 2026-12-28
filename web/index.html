@@ -2,7 +2,9 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffdb70"><title>Foster Finder • Bananas Foster near you</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="vendor/MarkerCluster.css">
+<link rel="stylesheet" href="style.css?v=map1">
 </head><body>
 <header><div class="wrap">
 <div class="brand"><div><h1>Foster Finder</h1><p>Find Bananas Foster near you</p></div><span class="art hero"></span></div>
@@ -10,10 +12,16 @@
 <nav><button id="open" aria-pressed="false"><i data-icon="clock"></i>Open now</button><button id="cheap" aria-pressed="false"><i data-icon="price"></i>Price ↑</button><button id="saved" aria-pressed="false"><i data-icon="heart"></i>Saved</button></nav>
 </div></header>
 <main class="wrap">
-<div class="heading"><h2 id="title">Chicago area</h2><button id="all">All US</button></div>
+<div class="heading"><h2 id="title">Chicago area</h2><button id="mapToggle" aria-controls="mapPanel" aria-pressed="false"><i data-icon="map"></i>Map</button><button id="all">All US</button></div>
 <p id="summary" role="status">Loading restaurants…</p>
+<section id="mapPanel" hidden>
+<div id="map" role="region" aria-label="Restaurant map"></div>
+<div class="mapLine"><span id="mapHint" role="status"></span><button id="fit">Recenter</button></div>
+</section>
 <div id="list"></div>
 <footer>Selected U.S. restaurants · Distances are approximate. Times refer to each restaurant’s local schedule. Confirm holiday hours and dessert availability before traveling.</footer>
 </main>
 <dialog id="detail"><div id="sheet"></div></dialog>
-<script src="app.js"></script></body></html>
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/leaflet.markercluster.js"></script>
+<script src="app.js?v=map1"></script></body></html>
