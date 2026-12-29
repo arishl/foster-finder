@@ -250,8 +250,7 @@
     "hoursURL": "https://www.scottsjls.com/",
     "hours": [
       [
-        "10:00-14:30",
-        "15:00-21:00"
+        "10:00-21:00"
       ],
       [
         "11:00-22:00"
@@ -273,7 +272,8 @@
       ]
     ],
     "phone": "5104443456",
-    "variant": true
+    "variant": true,
+    "hoursChecked": "2026-12-29"
   },
   {
     "id": "hobees-palo-alto",

@@ -1,132 +1,633 @@
 {
-  "scanned": 86,
+  "scanned": 444,
   "errors": {
     "https://donshula.com/wp-content/uploads/2023/03/DSAK-Combined-Menus-3.16.23.pdf": "HTTP Error 404: Not Found",
+    "https://elgaucho.com/portland/": "HTTP Error 403: Forbidden",
     "https://www.seagars.com/resources/media/user/1617026119-Seagar%27s_Fact_Sheet_2021_%281%29.pdf": "HTTP Error 403: Forbidden",
+    "https://www.glionhawaii.com/wp-content/uploads/G.LION-HAWAII-EVENTS-PITCH-DECK-2025.pdf": "HTTP Error 403: Forbidden",
+    "https://elgaucho.com/boise/": "HTTP Error 403: Forbidden",
     "https://silverslipper-ms.com/wp-content/uploads/2019/02/BBBG_WebMenu_2019.pdf": "HTTP Error 404: Not Found",
+    "https://firevine.com/wp-content/uploads/El-Gaucho-Boise-Announcement-Press-Release.pdf": "HTTP Error 403: Forbidden",
+    "https://fireandvinehospitality.com/wp-content/uploads/EGS-Union-Stables-Fact-Sheet-August-2023.pdf": "HTTP Error 403: Forbidden",
     "https://media-cdn.getbento.com/accounts/1b7228f836b14ac8e6bbf596b273e439/media/LEc007CTTK3ZcBqdJzTC_EASTER%202022.pdf": "HTTP Error 403: Forbidden",
-    "https://www.hyatt.com/content/dam/hotel/propertysites/assets/unbound/phlph/documents/en_us/special-events/Bellevue_Menu_2025.pdf": "HTTP Error 403: Forbidden"
+    "https://salvatoreshospitality.com/wp-content/uploads/2026/11/Salvatores-Dessert-Menu.pdf": "HTTP Error 403: Forbidden",
+    "https://elgaucho.com/portland/?no_redirect=true": "HTTP Error 403: Forbidden",
+    "https://www.hyatt.com/content/dam/hotel/propertysites/assets/unbound/phlph/documents/en_us/special-events/Bellevue_Menu_2025.pdf": "HTTP Error 403: Forbidden",
+    "https://moooburlington.com/mooo-burlington-menu/": "HTTP Error 403: Forbidden",
+    "https://wwsteakco.com/": "HTTP Error 403: Forbidden",
+    "https://www.squireonthesquare.com/menu-squire-on-the-square": "HTTP Error 403: Forbidden",
+    "https://taurussteak.com/our-menu/": "[Errno -3] Temporary failure in name resolution",
+    "https://taurussteak.com/": "[Errno -3] Temporary failure in name resolution",
+    "https://www.hobees.com/locations/palo-alto": "HTTP Error 403: Forbidden",
+    "https://www.hobees.com/locations/sunnyvale": "HTTP Error 403: Forbidden",
+    "https://www.hobees.com/locations/downtown-san-jose": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/breakfast-pleasant-hill": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/pleasant-hill": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/breakfast-san-bruno": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/san-bruno": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/breakfast-san-mateo": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/san-mateo": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/breakfast-san-jose": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/san-jose": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/breakfast-newark": "HTTP Error 403: Forbidden",
+    "https://www.ilovejacks.com/newark": "HTTP Error 403: Forbidden",
+    "https://brotherscafes.com/menu/brothers-cafe-san-mateo-1338-west-hillsdale-boulevard": "HTTP Error 403: Forbidden",
+    "https://brotherscafes.com/order/brotherscafes": "HTTP Error 403: Forbidden",
+    "https://toast.app/r/brotherscafes/order?diningOption=pickup": "HTTP Error 403: Forbidden",
+    "https://elgaucho.com/tacoma/": "HTTP Error 403: Forbidden",
+    "https://elgaucho.com/vancouver/": "HTTP Error 403: Forbidden",
+    "https://mirabellaitaliancuisinechicago.com/menu": "HTTP Error 403: Forbidden",
+    "https://mirabellaitaliancuisine.com/": "HTTP Error 403: Forbidden",
+    "https://www.judescocktails.com/menu": "HTTP Error 403: Forbidden",
+    "https://www.judescocktails.com/": "HTTP Error 403: Forbidden",
+    "https://cafetouche.com/menu/": "HTTP Error 403: Forbidden",
+    "https://cafetouche.com/reservations": "HTTP Error 403: Forbidden",
+    "https://www.opentable.com/restaurant/profile/1277641": "The read operation timed out",
+    "https://order.driftwoodgrille.com/order/driftwood-grille-obt/item-bananas-foster-bread-pudding_013f4b7b-5658-4431-9a9a-131c2d7c4ffe": "HTTP Error 403: Forbidden",
+    "https://www.opentable.com/r/the-bistro-le-chocolat-du-bouchard-naperville": "The read operation timed out",
+    "https://www.opentable.com/r/eddie-vs-oak-brook": "The read operation timed out",
+    "https://thebreakfastclubchicago.com/menu": "HTTP Error 403: Forbidden",
+    "https://thebreakfastclubchicago.com/": "HTTP Error 403: Forbidden",
+    "https://souletosoule.com/food/brunch": "HTTP Error 403: Forbidden",
+    "https://souletosoule.com/": "HTTP Error 403: Forbidden",
+    "https://wolfhoundchicago.com/wp-content/uploads/2025/04/brunch-menu-41925-1.pdf": "HTTP Error 403: Forbidden",
+    "https://wolfhoundchicago.com/": "HTTP Error 403: Forbidden",
+    "https://hiddenmannacafe.com/food/breakfast": "HTTP Error 403: Forbidden",
+    "https://hiddenmannacafe.com/": "HTTP Error 403: Forbidden",
+    "https://www.makserestaurant.com/menus/dinner?location=makse-restaurant": "HTTP Error 403: Forbidden",
+    "https://www.makserestaurant.com/": "HTTP Error 403: Forbidden",
+    "https://johnhowiesteak.com/dessert/": "HTTP Error 403: Forbidden",
+    "https://johnhowiesteak.com/hours-directions/": "HTTP Error 403: Forbidden",
+    "https://flavourbistro.com/menu?menu=brunch": "HTTP Error 403: Forbidden",
+    "https://www.opentable.com/r/flavour-bistro-reservations-fall-city": "The read operation timed out",
+    "https://www.opentable.com/restaurant/profile/46096": "The read operation timed out",
+    "https://13coins.com/menu/13coinsbellevue": "HTTP Error 403: Forbidden",
+    "https://13coins.com/13-coins-bellevue": "HTTP Error 403: Forbidden",
+    "https://13coins.com/order/13coins": "HTTP Error 403: Forbidden",
+    "https://13coins.com/13-coins-seatac": "HTTP Error 403: Forbidden",
+    "https://13coins.com/order/13coinspioneer": "HTTP Error 403: Forbidden",
+    "https://13coins.com/13-coins-pioneer-square": "HTTP Error 403: Forbidden",
+    "https://order.toasttab.com/online/portage-bay-cafe-roosevelt-4130-roosevelt-way-ne/item-bananas-foster-french-toast_0af854e1-7a77-411c-9749-5ca25a565fd0": "HTTP Error 403: Forbidden",
+    "https://www.toasttab.com/local/order/portage-bay-cafe-south-lake-union-391-terry-ave-n/item-bananas-foster-french-toast-veg_0af854e1-7a77-411c-9749-5ca25a565fd0": "HTTP Error 403: Forbidden",
+    "https://order.toasttab.com/online/portage-bay-cafe-ballard-2821-nw-market-suite-c": "HTTP Error 403: Forbidden",
+    "https://order.toasttab.com/online/portage-bay-cafe-65th-900-ne-65th/item-bananas-foster-french-toast-veg_0af854e1-7a77-411c-9749-5ca25a565fd0": "HTTP Error 403: Forbidden",
+    "https://elgaucho.com/seattle/": "HTTP Error 403: Forbidden",
+    "https://elgaucho.com/bellevue/": "HTTP Error 403: Forbidden",
+    "https://media-cdn.getbento.com/accounts/52ab5ceaf07f5af7bf2e927a2fbad5e1/media/kIzDhKcTgaERZZCF4nXw_Dinner-Hartford-winter.pdf": "HTTP Error 403: Forbidden",
+    "https://media-cdn.getbento.com/accounts/52ab5ceaf07f5af7bf2e927a2fbad5e1/media/V4D34K4RYSZKZC1xvQNw_Lunch-Hartford-winter.pdf": "HTTP Error 403: Forbidden",
+    "https://media-cdn.getbento.com/accounts/52ab5ceaf07f5af7bf2e927a2fbad5e1/media/SeqmGLtRamSMnp4bckR8_Lounge-Hartford-winter.pdf": "HTTP Error 403: Forbidden",
+    "https://hyswaikiki.com/wp-content/uploads/2025/10/HYS-LARGE-PARTY-PDR-POLICY.pdf": "HTTP Error 404: Not Found",
+    "https://images.getbento.com/accounts/1b7228f836b14ac8e6bbf596b273e439/media/NDBKK1kuQ4mPohzKbafJ_Wine List 102026.pdf": "URL can't contain control characters. '/accounts/1b7228f836b14ac8e6bbf596b273e439/media/NDBKK1kuQ4mPohzKbafJ_Wine List 102026.pdf' (found at least ' ')",
+    "https://media-cdn.getbento.com/accounts/1b7228f836b14ac8e6bbf596b273e439/media/NDBKK1kuQ4mPohzKbafJ_Wine%20List%20102026.pdf": "HTTP Error 403: Forbidden",
+    "https://media-cdn.getbento.com/accounts/1254e2f43fff2a2ad0b9e4efa2e8b7e2/media/637WqGX7SzeCbOeYhWqm_Tonys%20Dinner%20Menu%20Current%20copy.pdf": "HTTP Error 403: Forbidden",
+    "https://media-cdn.getbento.com/accounts/1254e2f43fff2a2ad0b9e4efa2e8b7e2/media/on8HvjKS5e7FoLXp7M9T_Tonys%20Lunch%20Menu%20October.pdf": "HTTP Error 403: Forbidden",
+    "https://media-cdn.getbento.com/accounts/1254e2f43fff2a2ad0b9e4efa2e8b7e2/media/611owKQteIvNy1QBqYgS_summertasting2026.pdf": "HTTP Error 403: Forbidden",
+    "https://media-cdn.getbento.com/accounts/1254e2f43fff2a2ad0b9e4efa2e8b7e2/media/qPivfSLRMKI6i0b1Nlwn_Spirits%20List%20April%202026.pdf": "HTTP Error 403: Forbidden",
+    "https://huckleberrys.com/wp-content/uploads/2024/06/Huckleberrs-Nutrition-Guide-2024.pdf": "size limit",
+    "https://www.porterhousesanmateo.com/pdf/Dinner Menu FALL 2026.pdf": "URL can't contain control characters. '/pdf/Dinner Menu FALL 2026.pdf' (found at least ' ')",
+    "https://www.themetropolitangrill.com/gameday-sunday-brunch/": "HTTP Error 404: Not Found",
+    "https://www.porterhousesanmateo.com/pdf/3-Course Private Dining Menus Fall-Winter 2026.pdf": "URL can't contain control characters. '/pdf/3-Course Private Dining Menus Fall-Winter 2026.pdf' (found at least ' ')",
+    "https://www.porterhousesanmateo.com/pdf/4-Course Private Dining Menus Fall - Winter 2026.pdf": "URL can't contain control characters. '/pdf/4-Course Private Dining Menus Fall - Winter 2026.pdf' (found at least ' ')"
   },
   "leads": [
     {
       "url": "https://favaglenmills.com/west-hollywood-hollywood-los-angeles-weho-robby-s-west-hollywood-food-menu?menu_id=58000",
       "searchArea": "California",
-      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho"
+      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.goldennugget.com/contentassets/53d5d601447b448685c3a005cf7a906f/va-lounge-menu-2-2022.pdf",
       "searchArea": "California",
-      "excerpt": "Bananas Foster Sauce, Finished Tableside\n15 Far Niente \u2018Dolce\u2019, Semillon /\nSauvignon Blanc\nNapa\b 25 Wines by the Glass\nInniskilli"
+      "excerpt": "Bananas Foster Sauce, Finished Tableside\n15 Far Niente \u2018Dolce\u2019, Semillon /\nSauvignon Blanc\nNapa\b 25 Wines by the Glass\nInniskilli",
+      "possibleVariation": true,
+      "priceCandidate": null
     },
     {
       "url": "https://duotaps.com/the-north-house",
       "searchArea": "Connecticut",
-      "excerpt": "Bananas Foster (For Two)\n$18.00\nBananas saut\u00e9ed with butter, brown sugar, rum, and banana liqueur, flamb\u00e9ed tableside and served "
+      "excerpt": "Bananas Foster (For Two)\n$18.00\nBananas saut\u00e9ed with butter, brown sugar, rum, and banana liqueur, flamb\u00e9ed tableside and served ",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.hualalairesort.com/wp-content/uploads/2026/02/Dessert-Menu-Hawaii-2.13.26.pdf",
       "searchArea": "Hawaii",
-      "excerpt": "BANANAS FOSTER FOR TWO 45\nHawaiian Vanilla Bean Gelato, Macadamia Nut Brittle,\nBanana Bread\nDESSERT COCKTAILS DESSERT WINES\nCR\u00c8ME"
+      "excerpt": "BANANAS FOSTER FOR TWO 45\nHawaiian Vanilla Bean Gelato, Macadamia Nut Brittle,\nBanana Bread\nDESSERT COCKTAILS DESSERT WINES\nCR\u00c8ME",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://hyswaikiki.com/group-dining/",
       "searchArea": "Hawaii",
-      "excerpt": "Bananas Foster Cake\nBanana Chiffon, Caramelized Banana, Brown Sugar, Warm Spice\nKona Coffee Panna Cotta\nSeasonal Berries, Chocola"
+      "excerpt": "Bananas Foster, Chocolate Lover\u2019s, Apple Streusel, or Cherries Jubilee Flamb\u00e9 ($3 Supplement) \u2013 Subject to Availability, and Pre-",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://hyswaikiki.com/menus-krn/",
       "searchArea": "Hawaii",
-      "excerpt": "Bananas Foster Cake\n\u30d0\u30ca\u30ca\u30b7\u30d5\u30a9\u30f3\u3001\u30ad\u30e3\u30e9\u30e1\u30ea\u30bc\u3057\u305f\u30d0\u30ca\u30ca\u3001\u30d6\u30e9\u30a6\u30f3\u30b7\u30e5\u30ac\u30fc\u3001\u6e29\u304b\u306a\u30b9\u30d1\u30a4\u30b9\n\u30b3\u30ca\u30b3\u30fc\u30d2\u30fc\u30fb\u30d1\u30f3\u30ca\u30b3\u30c3\u30bf \u00b7 Kona Coffee Panna Cotta\n\u5b63\u7bc0\u306e\u30d9\u30ea\u30fc\u3001 \u30c1\u30e7\u30b3\u30ec\u30fc\u30c8\u30ac\u30ca\u30c3\u30b7\u30e5\n\u30c6\u30fc\u30d6\u30eb\u30b5\u30a4\u30c9\u30fb\u30d5\u30e9\u30f3\u30d9"
+      "excerpt": "Bananas Foster\n$25\n\u30d0\u30ca\u30ca\u3001\u30aa\u30ec\u30f3\u30b8\u3001\u30b7\u30ca\u30e2\u30f3\u3001\u30d0\u30ca\u30ca\u30ea\u30ad\u30e5\u30fc\u30eb\u3001\u30aa\u30ec\u30f3\u30b8\u30ad\u30e5\u30e9\u30bd\u30fc\u3001\u30c0\u30fc\u30af\u30e9\u30e0\n\u30da\u30a2\u30ea\u30f3\u30b0\uff1a\u30bd\u30fc\u30c6\u30eb\u30cc\u3001\n\u30b7\u30e3\u30c8\u30fc\u30fb\u30b0\u30e9\u30f4\u30a1\u30d5\u30e9\u30f3\u30b9\u30fb\u30dc\u30eb\u30c9\u30fc\u5730\u65b9 \u00b7 $13 (2oz)\nHY\u2019S P\u00c2TISSERIE\n\u30c8\u30ea\u30d7\u30eb \u30b7\u30c8\u30e9\u30b9",
+      "possibleVariation": false,
+      "priceCandidate": 25.0
     },
     {
       "url": "https://hyswaikiki.com/hys50/",
       "searchArea": "Hawaii",
-      "excerpt": "Bananas Foster Cake\nBanana Chiffon, Caramelized Banana, Brown Sugar, Warm Spice\nKona Coffee Panna Cotta\nSeasonal Berries, Chocola"
+      "excerpt": "Bananas Foster, Chocolate Lover\u2019s, Apple Streusel, or Cherries Jubilee Flamb\u00e9 ($3 Supplement) \u2013 Subject to Availability, and Pre-",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.hydeparkrestaurants.com/birmingham-menu/",
       "searchArea": "Kentucky",
-      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 17\nVanilla Bean Creme Brulee\nSweet custard with imported M"
+      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 17\nVanilla Bean Creme Brulee\nSweet custard with imported M",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.hydeparkrestaurants.com/indianapolis-menu/",
       "searchArea": "Kentucky",
-      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 13\nSalted Caramel Cheesecake\nToasted pecans, caramel sauce"
+      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 13\nSalted Caramel Cheesecake\nToasted pecans, caramel sauce",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.brennansneworleans.com/menus/breakfasttastingmenu/",
       "searchArea": "Louisiana",
-      "excerpt": "Bananas Foster\nInvented At Brennan's ~ Bananas, Butter, Brown Sugar, Cinnamon, Rum, Housemade Vanilla Bean Ice Cream, Flamb\u00e9ed Ta"
+      "excerpt": "Bananas Foster\nInvented At Brennan's ~ Bananas, Butter, Brown Sugar, Cinnamon, Rum, Housemade Vanilla Bean Ice Cream, Flamb\u00e9ed Ta",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.courtoftwosisters.com/dinner",
       "searchArea": "Louisiana",
-      "excerpt": "Bananas Foster \u24bc\u24cb\nFlamb\u00e9ed tableside with Brandy and Banana Liqueur served over Vanilla Ice Cream \u200b\nTHREE COURSE DINNER\n$19 plus "
+      "excerpt": "Bananas Foster \u24bc\u24cb\nFlamb\u00e9ed tableside with Brandy and Banana Liqueur served over Vanilla Ice Cream \u200b\nTHREE COURSE DINNER\n$19 plus ",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://goldensteer.com/pages/new-york",
       "searchArea": "Maine",
-      "excerpt": "Bananas Foster\n$26\nCaramelized bananas flamb\u00e9ed tableside with Dark Rum and Brown Sugar, served over Housemade Vanilla Ice Cream\n"
+      "excerpt": "Bananas Foster\n$26\nCaramelized bananas flamb\u00e9ed tableside with Dark Rum and Brown Sugar, served over Housemade Vanilla Ice Cream\n",
+      "possibleVariation": false,
+      "priceCandidate": 26.0
     },
     {
       "url": "https://nicksq.com/wp-content/uploads/2025/01/Copy-of-Nicks-Private-Events.pdf",
       "searchArea": "Maine",
-      "excerpt": "Bananas Foster &\nCurated Selection of Desserts for the Table\n$49 $62 $76\n*Board Member & Chair the Board menus can add an offerin"
+      "excerpt": "Bananas Foster &\nCurated Selection of Desserts for the Table\n$49 $62 $76\n*Board Member & Chair the Board menus can add an offerin",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://maryland.livecasinohotel.com/-/media/files/maryland/food-and-beverage/private-dining-events/primerib-event-guide-v1.ashx",
       "searchArea": "Maryland",
-      "excerpt": "BANANAS FOSTER FAMILY STYLE\nbanana foster tartine, banana pastry cream, caramelized bananas, flambe tableside\n$22 per person\nPA S"
+      "excerpt": "BANANAS FOSTER FAMILY STYLE\nbanana foster tartine, banana pastry cream, caramelized bananas, flambe tableside\n$22 per person\nPA S",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.oldemillinn.com/catering-menus/",
       "searchArea": "Maryland",
-      "excerpt": "BANANAS FOSTER STATION\nBananas saut\u00e9ed in brown sugar, butter, and a splash of rum!\nServed over deep chocolate brownies and Frenc"
+      "excerpt": "Bananas Foster Station\nDelicate Crepe Filled with Warm Bananas Foster Topped with Vanilla Ice Cream\nSeasonal Dessert Display\nSpri",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.tableonehundred.com/menus/",
       "searchArea": "Mississippi",
-      "excerpt": "Bananas Foster\nTraditional tableside preparation with vanilla ice cream. Serves two.\nAdditional portion\ngluten free\nAfter Dinner "
+      "excerpt": "Bananas Foster\nTraditional tableside preparation with vanilla ice cream. Serves two.\nAdditional portion\ngluten free\nAfter Dinner ",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.brennanshouston.com/menus/",
       "searchArea": "Mississippi",
-      "excerpt": "BANANAS FOSTER\nA tableside flamb\u00e9 of Bananas with Caribbean Rum and Cinnamon served over Vanilla Bean Ice Cream\n$ 14\nDessert Wine"
+      "excerpt": "BANANAS FOSTER\nA tableside flamb\u00e9 of Bananas with Caribbean Rum and Cinnamon served over Vanilla Bean Ice Cream\n$ 14\nDessert Wine",
+      "possibleVariation": false,
+      "priceCandidate": 14.0
     },
     {
       "url": "https://www.evangelinesstl.com/menu",
       "searchArea": "Missouri",
-      "excerpt": "Bananas Foster (gluten free. vegetarian) 12\nServed with Vanilla Ice Cream. Flamb\u00e9ed tableside add 6\nBread Pudding (vegetarian) 10"
+      "excerpt": "Bananas Foster (gluten free. vegetarian) 12\nServed with Vanilla Ice Cream. Flamb\u00e9ed tableside add 6\nBread Pudding (vegetarian) 10",
+      "possibleVariation": false,
+      "priceCandidate": 12.0
     },
     {
       "url": "https://www.marketpavilion.com/images/Grill_225_Dessert_Menu_8_6_21.pdf",
       "searchArea": "South Carolina",
-      "excerpt": "Bananas Foster\ntraditional bananas foster flamb\u00e9ed tableside and served with cinnamon ice cream\n$60 (2 guest minimum)\n$15 for eac"
+      "excerpt": "Bananas Foster\ntraditional bananas foster flamb\u00e9ed tableside and served with cinnamon ice cream\n$60 (2 guest minimum)\n$15 for eac",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.marketpavilion.com/images/Grill_2255_Dessert_Menu_2021.pdf",
       "searchArea": "South Carolina",
-      "excerpt": "Bananas Foster\ntraditional bananas foster flamb\u00e9ed tableside and served with cinnamon ice cream\n$60 (2 guest minimum)\n$15 for eac"
+      "excerpt": "Bananas Foster\ntraditional bananas foster flamb\u00e9ed tableside and served with cinnamon ice cream\n$60 (2 guest minimum)\n$15 for eac",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.greenbrier.com/content/uploads/2024/06/Q2_Magazine_V4.pdf",
       "searchArea": "Virginia",
-      "excerpt": "Bananas Foster\nOriginating in New Orleans, bananas foster is known as much for the show as it is for the taste.\n\u201cIt\u2019s classic ban"
+      "excerpt": "Bananas Foster\nOriginating in New Orleans, bananas foster is known as much for the show as it is for the taste.\n\u201cIt\u2019s classic ban",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.doublecutsteakhouse.com/media/lbpomtzx/wi-del-redds-drink-menu-17875x9_020426_.pdf",
       "searchArea": "Wisconsin",
-      "excerpt": "BANANAS FOSTER 17\nRumchata, Ole Smoky Banana Cream Pudding, White Tea, Ginger, White Cranberry\nCrude \u201cPooter\u201d smoke & sea salt bi"
+      "excerpt": "BANANAS FOSTER 17\nRumchata, Ole Smoky Banana Cream Pudding, White Tea, Ginger, White Cranberry\nCrude \u201cPooter\u201d smoke & sea salt bi",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://rare-madison.com/madison-downtown-madison-rare-steakhouse-mentions-and-awards-page",
       "searchArea": "Wisconsin",
-      "excerpt": "bananas Foster dessert, famous for creating ripples of excitement across the dining room, is the perfect sweet ending. Watching i"
+      "excerpt": "bananas Foster dessert, famous for creating ripples of excitement across the dining room, is the perfect sweet ending. Watching i",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://brendasoakland.com/menus/supper/",
+      "searchArea": "Bay Area",
+      "excerpt": "Bananas Foster\n7.50\nFresh Banana & Butter-Rum Syrup, Yum!\nClassic Vanilla\n6.75\nChocolate\n6.75\nStrawberry\n7.00\nDrinks\nMr. Espresso",
+      "possibleVariation": false,
+      "priceCandidate": 7.5
+    },
+    {
+      "url": "https://perryssteakhouse.com/wp-content/uploads/2025/10/25PER01-021-PDM_Sept-Rollout_Dinner_Menu.pdf",
+      "searchArea": "Alabama",
+      "excerpt": "Bananas Foster or Lemon Bar\nBOTH MENU OPTIONS INCLUDE ICED TEA, SODAS, AND FRESH BREAD\nADD STARTER COURSE\nADD APPETIZER TRIO (Cho",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=58000",
+      "searchArea": "California",
+      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=125167",
+      "searchArea": "California",
+      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=134464",
+      "searchArea": "California",
+      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://hyswaikiki.com/ja/group-dining/",
+      "searchArea": "Hawaii",
+      "excerpt": "Bananas Foster, Chocolate Lover\u2019s, Apple Streusel, or Cherries Jubilee Flamb\u00e9 ($3 Supplement) \u2013 Subject to Availability, and Pre-",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://hyswaikiki.com/ko/group-dining/",
+      "searchArea": "Hawaii",
+      "excerpt": "Bananas Foster, Chocolate Lover\u2019s, Apple Streusel, or Cherries Jubilee Flamb\u00e9 ($3 Supplement) \u2013 Subject to Availability, and Pre-",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.hydeparkrestaurants.com/beachwood-menu/",
+      "searchArea": "Kentucky",
+      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 17\nVanilla Bean Creme Brulee\nSweet custard with imported M",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.hydeparkrestaurants.com/daytona-beach-menu/",
+      "searchArea": "Kentucky",
+      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 17\nVanilla Bean Creme Brulee\nSweet Custard With Imported M",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.hydeparkrestaurants.com/delray-menu-1/",
+      "searchArea": "Kentucky",
+      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 20\nSalted Caramel Cheesecake\nToasted pecans, caramel sauce",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.hydeparkrestaurants.com/downtown-columbus-menu/",
+      "searchArea": "Kentucky",
+      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 17\nFlourless Chocolate Torte\nSemi-sweet, glazed with dark ",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.hydeparkrestaurants.com/dublin-menu/",
+      "searchArea": "Kentucky",
+      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\n$ 16\nVanilla Bean Creme Brulee\nSweet custard with imported Madagascar",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.hydeparkrestaurants.com/northville-menu/",
+      "searchArea": "Kentucky",
+      "excerpt": "bananas foster and vanilla bean ice cream, flamed tableside\nServes 2\n$ 17\nVanilla Bean Creme Brulee\nSweet custard with imported M",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.hydeparkrestaurants.com/pittsburgh-menu/",
+      "searchArea": "Kentucky",
+      "excerpt": "Bananas Foster and Vanilla Bean Ice Cream, Flamed Tableside\nServes 2\n$ 17\nVanilla Bean Creme Brulee\nSweet Custard with Imported M",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.hydeparkrestaurants.com/sarasota-menu/",
+      "searchArea": "Kentucky",
+      "excerpt": "Bananas Foster and Vanilla Bean Ice Cream, Flamed Tableside\nServes 2\n$ 17\nVanilla Bean Creme Brulee\nSweet Custard, Imported Madag",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.courtoftwosisters.com/brunch",
+      "searchArea": "Louisiana",
+      "excerpt": "Bananas Foster \u24bc \u24cb\nand Vanilla Ice Cream\nPecan Pie \u24cb\nand homemade Whipped Cream\nBread Pudding \u24cb\nwith Whiskey Sauce\nBrownies \u24cb\nAss",
+      "possibleVariation": false,
+      "priceCandidate": null
     },
     {
       "url": "https://www.courtoftwosisters.com/menu",
       "searchArea": "Louisiana",
-      "excerpt": "bananas foster, bread pudding with whiskey sauce, and pecan pie\u2014all enjoyed under the open sky.\nMENU\nCreole Dinner\n\u00c0 la Carte\nAs "
+      "excerpt": "bananas foster, bread pudding with whiskey sauce, and pecan pie\u2014all enjoyed under the open sky.\nMENU\nCreole Dinner\n\u00c0 la Carte\nAs ",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://goldensteer.com/pages/menu-steaks",
+      "searchArea": "Maine",
+      "excerpt": "Bananas Foster*\n$25\nHouse Specialty. Fresh bananas gently saut\u00e9ed with butter, brown sugar, and cinnamon, finished with rum and b",
+      "possibleVariation": false,
+      "priceCandidate": 25.0
+    },
+    {
+      "url": "https://www.oliviaschophouse.com/dinner",
+      "searchArea": "Michigan",
+      "excerpt": "Bananas Foster\nServed with vanilla bean ice cream 14\nColossal Chocolate Cake\nLayers of moist chocolate cake with chocolate fudge ",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.evangelinesstl.com/sunday-swing-jazz-brunch",
+      "searchArea": "Missouri",
+      "excerpt": "Bananas Foster Stuffed French Toast\nBattered French baguette stuffed with cream cheese and bananas. topped with fresh fruit and f",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://touchoftuscanyutah.com/menu/bananas-foster",
+      "searchArea": "Utah",
+      "excerpt": "Bananas Foster - House-Made - | Touch of Tuscany, Hurricane, Utah\nSkip to content\nMenu\nDrinks\nEvents\nVisit\nGift cards\nCall (435) ",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://rare-madison.com/madison-downtown-madison-rare-steakhouse-food-menu",
+      "searchArea": "Wisconsin",
+      "excerpt": "Bananas Foster\n$24.00\nFresh bananas, house-made caramel, vanilla ice cream. Made table side\nClassic Chocolate Cake\n$12.00\nThree l",
+      "possibleVariation": false,
+      "priceCandidate": 24.0
+    },
+    {
+      "url": "https://www.sullivanssteakhouse.com/naperville/menus/dinner-menu-t2/",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster Bread Pudding\nAllergen Guide\n* Consuming raw or undercooked meats, \ufb01sh, shell\ufb01sh, or fresh shell eggs may increase",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.sullivanssteakhouse.com/wp-content/uploads/2026/10/Sullivans-Steakhouse-Allergen-Guide-09-26.pdf",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster Bread Pudding X X X\nKey Lime Pie X X X\nChocolate Bliss X X X X\nVanilla Cr\u00e8me Br\u00fbl\u00e9e X X\nPeanut Butter Pie X X X X\n",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://brendasoakland.com/menus/lunch/",
+      "searchArea": "Bay Area",
+      "excerpt": "Bananas Foster\n7.50\nFresh Banana & Butter-Rum Syrup, Yum!\nClassic Vanilla\n6.75\nChocolate\n6.75\nStrawberry\n7.00\nDrinks\nMr. Espresso",
+      "possibleVariation": false,
+      "priceCandidate": 7.5
+    },
+    {
+      "url": "https://scottsjls.com/menus",
+      "searchArea": "Bay Area",
+      "excerpt": "Bananas Foster Bread Pudding\nRaspberry Jack\nCr\u00e8me Br\u00fbl\u00e9e\nChocolate Velvet Cake\nKey Lime Pie\nScott\u2019s Black and Tan\nMenu items and ",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.eddiemerlots.com/wp-content/uploads/2026/05/Eddie-Merlot-Allergen-Guide-05-26.pdf",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster \uf074 \uf074\nTREE SHELL-\nLOUNGE MENU EGGS*** FISH DAIRY PEANUTS SOY** WHEAT FRIED*** GLUTEN\nNUTS FISH FREE\nAhi Tuna Wontons",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.bluegrasshp.com/wp-content/uploads/2026/11/bluegrass-dinner-Nov-3-26.pdf",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster\nBananas caramelized in butter and brown sugar with light & dark\nrum and cr\u00e8me de banana, served over vanilla bean ",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://driftwoodgrille.com/food-menu/",
+      "searchArea": "Chicagoland",
+      "excerpt": "BANANAS FOSTER BREAD PUDDING 12\nCustard Soaked Pretzel Bread, Bananas, Caramel, Vanilla Bean Ice Cream\nROOT BEER FLOAT 8\nSprecher",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.tribucaffechicago.com/menu",
+      "searchArea": "Chicagoland",
+      "excerpt": "BANANA FOSTER FRENCH TOAST\nTwo pieces of challah bread, caramelized bananas, pecans, whipped cream, powdered sugar.\n$16.00\nTRIBU",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.ellysglenview.com/our-menu/",
+      "searchArea": "Chicagoland",
+      "excerpt": "Banana Foster $14.49\ncaramelized bananas \u2022 roasted pecans \u2022 cinnamon\nChicken n\u2019 Bacon $16.99\ncrispy chicken \u2022 bacon waffle \u2022 hon",
+      "possibleVariation": false,
+      "priceCandidate": 14.49
+    },
+    {
+      "url": "https://www.ellysglenview.com/menu",
+      "searchArea": "Chicagoland",
+      "excerpt": "Banana Foster 14.49\nspiral cinnamon swirl caramelized apples \u2022 roasted pecans caramelized bananas\nvanilla glaze \u2022 cinnamon cinna",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.ellysglenview.com/our-menu",
+      "searchArea": "Chicagoland",
+      "excerpt": "Banana Foster $14.49\ncaramelized bananas \u2022 roasted pecans \u2022 cinnamon\nChicken n\u2019 Bacon $16.99\ncrispy chicken \u2022 bacon waffle \u2022 hon",
+      "possibleVariation": false,
+      "priceCandidate": 14.49
+    },
+    {
+      "url": "https://raysbbq.com/menu?menu=All+Day+Menu",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster French Toast\n$ 18.64\nThe Manila Breakfast\nLonganisa sausage, garlic rice, side of achara pickles, 2 eggs any style",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.raysbbq.com/mdkye1op/rays-bbq-and-brunch-chicago-60622/order-online?menu=All+Day+Menu&category=Popular",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster French Toast\n$ 18.64\nThe Manila Breakfast\nLonganisa sausage, garlic rice, side of achara pickles, 2 eggs any style",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://storyvillechicago.com/menu/brunch-menu/",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster French Toast 16\nCaramelized bananas, brown sugar glaze, whipped cream, candied pecans.\nCajun Breakfast Skillet 26\n",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://storyvillechicago.com/menu/",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster Topped Cheesecake\n$15.00\nBananas Foster\n$14.00\nBread Pudding\n$12.00\nAffogato\n$9.00\nGrasshopper\n$16.00\nBananas Fost",
+      "possibleVariation": false,
+      "priceCandidate": 14.0
+    },
+    {
+      "url": "https://storyvillechicago.com/menu/lulus-menu/",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster Martini 18\nAged rum, cr\u00e8me de banane, banana cream, nutmeg, whipped cream & caramel.\nFernet-Branca 12\nIntensely bi",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.meltingpot.com/restaurant-menu-allergen-and-sensitivites.aspx",
+      "searchArea": "Puget Sound",
+      "excerpt": "Bananas Foster\nGluten: No\nWheat/Other: No\nBulbs/Onions: No\nEggs: No\nFish: No\nGarlic: No\nMilk: Yes\nPeanuts: No\nSesame: No\nShellfis",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.osteriabycapri.com/wpb-menu",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster\nWarm caramelized bananas in a buttery brown sugar rum sauce, served over vanilla ice cream. With a surprise.....\n$",
+      "possibleVariation": false,
+      "priceCandidate": 36.0
+    },
+    {
+      "url": "https://www.portagebaycafe.com/s/june-10-2026.pdf",
+      "searchArea": "Puget Sound",
+      "excerpt": "BANANAS FOSTER FRENCH TOAST pork or rosemary chicken sausage | house-made goat cheese + chives + aleppo pepper | choice\nmicrogree",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.portagebaycafe.com/s/Allergy-Cards-October-2024.pdf",
+      "searchArea": "Puget Sound",
+      "excerpt": "BANANAS FOSTER FRENCH TOAST\nCONTAINS THE FOLLOWING COMMON FOOD ALLERGENS:\nPEANUTS SOY DAIRY\nTREE NUTS WHEAT EGGS\nSESAME SHELLFISH",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.sullivanssteakhouse.com/naperville/menus/privatedining/",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster Bread Pudding\nChocolate Bliss\nCrave\n$108 per person | Available during dinner | Coffee, tea and soda service inclu",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.sullivanssteakhouse.com/anchorage/menus/dessert/",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster Bread Pudding\nCaramel Sauce & Vanilla Bean Ice Cream\n14\nKey Lime Pie\nGraham Cracker Crust & Raspberry Pur\u00e9e\n14\nCho",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.sullivanssteakhouse.com/baton-rouge/menus/dessert-menu-br/",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster Bread Pudding\nCaramel Sauce & Vanilla Bean Ice Cream\n14\nKey Lime Pie\nGraham Cracker Crust & Raspberry Pur\u00e9e\n14\nCho",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.sullivanssteakhouse.com/wp-content/uploads/2026/07/sullivans-steakhouse-Private-Dining-07-2026.pdf",
+      "searchArea": "Chicagoland",
+      "excerpt": "BANANAS FOSTER BREAD PUDDING\nC H O C O L AT E B L I S S\nCHAMPION\nAvailable During Dinner\nENTR\u00c9ES\n$160 Host Selects Four\nper perso",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://raysbbq.com/mdkye1op/rays-bbq-and-brunch-chicago-60622/menu?menu=All+Day+Menu",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster French Toast\n$ 18.64\nThe Manila Breakfast\nLonganisa sausage, garlic rice, side of achara pickles, 2 eggs any style",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.raysbbq.com/mdkye1op/rays-bbq-and-brunch-chicago-60622/order-online?menu=All+Day+Menu",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster French Toast\n$ 18.64\nThe Manila Breakfast\nLonganisa sausage, garlic rice, side of achara pickles, 2 eggs any style",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.raysbbq.com/mdkye1op/rays-bbq-and-brunch-chicago-60622/order-online/menus/all-day-menu/56243094?menu=All+Day+Menu&category=Popular",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster French Toast\n$ 18.64\nThe Manila Breakfast\nLonganisa sausage, garlic rice, side of achara pickles, 2 eggs any style",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.raysbbq.com/mdkye1op/rays-bbq-and-brunch-chicago-60622/order-online/menus/all-day-menu/56243095?menu=All+Day+Menu&category=Popular",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster French Toast\n$ 18.64\nThe Manila Breakfast\nLonganisa sausage, garlic rice, side of achara pickles, 2 eggs any style",
+      "possibleVariation": true,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.meltingpot.com/restaurant-menu-allergen-and-sensitivites.aspx?utm_source=mp_web_local&utm_medium=mp_web_internal&utm_campaign=AllergensSensitivities",
+      "searchArea": "Puget Sound",
+      "excerpt": "Bananas Foster\nGluten: No\nWheat/Other: No\nBulbs/Onions: No\nEggs: No\nFish: No\nGarlic: No\nMilk: Yes\nPeanuts: No\nSesame: No\nShellfis",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.osteriabycapri.com/wpb-menu?location=West+Palm+Beach",
+      "searchArea": "Chicagoland",
+      "excerpt": "Bananas Foster\nWarm caramelized bananas in a buttery brown sugar rum sauce, served over vanilla ice cream. With a surprise.....\n$",
+      "possibleVariation": false,
+      "priceCandidate": 36.0
+    },
+    {
+      "url": "https://www.candcsteakhouse.com/menu?location=Myrtle+Street&menu=dessert",
+      "searchArea": "Puget Sound",
+      "excerpt": "Bananas Foster\nTahin roasted pistachios, bananas, banana syrup, vanilla bean ice cream, finished with flaming bourbon\n$16\nGluten ",
+      "possibleVariation": false,
+      "priceCandidate": null
+    },
+    {
+      "url": "https://www.woodblockredmond.com/brunch",
+      "searchArea": "Puget Sound",
+      "excerpt": "banana foster french toast / 15\nfruit compote, maple syrup\n+add bacon 4\nMama\u2019s plate / 18\n2 eggs any style, breakfast potatoes, ",
+      "possibleVariation": true,
+      "priceCandidate": null
     }
   ]
 }

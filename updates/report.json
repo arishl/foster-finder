@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-28T21:41:22.033027+00:00",
-  "restaurants": 88,
+  "at": "2026-12-29T19:03:23.732010+00:00",
+  "restaurants": 152,
   "states": [
     "AL",
     "AZ",
@@ -15,6 +15,7 @@
     "IL",
     "IN",
     "LA",
+    "MA",
     "MI",
     "MN",
     "MO",
@@ -33,10 +34,141 @@
     "VA",
     "WA"
   ],
-  "pricesChecked": 27,
-  "hoursChecked": 35,
-  "changes": {},
+  "pricesChecked": 40,
+  "hoursChecked": 46,
+  "changes": {
+    "scotts-jack-london-oakland": {
+      "hours": [
+        [
+          [
+            "10:00-14:30",
+            "15:00-21:00"
+          ],
+          [
+            "11:00-22:00"
+          ],
+          [
+            "11:00-22:00"
+          ],
+          [
+            "11:00-22:00"
+          ],
+          [
+            "11:00-22:00"
+          ],
+          [
+            "11:00-23:00"
+          ],
+          [
+            "11:00-23:00"
+          ]
+        ],
+        [
+          [
+            "10:00-21:00"
+          ],
+          [
+            "11:00-22:00"
+          ],
+          [
+            "11:00-22:00"
+          ],
+          [
+            "11:00-22:00"
+          ],
+          [
+            "11:00-22:00"
+          ],
+          [
+            "11:00-23:00"
+          ],
+          [
+            "11:00-23:00"
+          ]
+        ]
+      ]
+    }
+  },
   "review": {
+    "iron-gate-belmont": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "taurus-san-carlos": {
+      "price": "[Errno -3] Temporary failure in name resolution",
+      "hours": "[Errno -3] Temporary failure in name resolution",
+      "dish": "[Errno -3] Temporary failure in name resolution"
+    },
+    "brendas-french-soul-food-sf": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "brendas-oakland": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "scotts-jack-london-oakland": {
+      "price": "price unavailable or ambiguous"
+    },
+    "hobees-palo-alto": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "hobees-sunnyvale": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "hobees-downtown-san-jose": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "jacks-pleasant-hill": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "jacks-san-bruno": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "jacks-san-mateo": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "jacks-san-jose": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "jacks-newark": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "brothers-cafe-san-mateo": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "no complete location-specific schedule",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "brothers-cafe-south-san-francisco": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "huckleberrys-fairfield": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "huckleberrys-san-jose": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
     "perrys-summit-area": {
       "price": "price unavailable or ambiguous"
     },
@@ -104,14 +236,14 @@
       "price": "price unavailable or ambiguous"
     },
     "el-gaucho-tacoma": {
-      "price": "price unavailable or ambiguous",
-      "hours": "no complete location-specific schedule",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "el-gaucho-vancouver": {
-      "price": "price unavailable or ambiguous",
-      "hours": "no complete location-specific schedule",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "copelands-covington": {
       "price": "price unavailable or ambiguous"
@@ -142,6 +274,85 @@
       "hours": "HTTP Error 403: Forbidden",
       "dish": "HTTP Error 403: Forbidden"
     },
+    "bluegrass-highland-park": {
+      "hours": "no complete location-specific schedule"
+    },
+    "judes-crystal-lake": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "cafe-touche-chicago": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "prairie-moon-evanston": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "vault-232-lake-zurich": {
+      "price": "The read operation timed out",
+      "hours": "The read operation timed out",
+      "dish": "The read operation timed out"
+    },
+    "sullivans-naperville": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "driftwood-oakbrook-terrace": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "no complete location-specific schedule",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "maple-tree-inn-homewood": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "le-chocolat-naperville": {
+      "price": "The read operation timed out",
+      "hours": "no complete location-specific schedule",
+      "dish": "The read operation timed out"
+    },
+    "eddie-vs-oak-brook": {
+      "price": "The read operation timed out",
+      "hours": "The read operation timed out",
+      "dish": "The read operation timed out"
+    },
+    "tribu-caffe-chicago": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "breakfast-club-grill-chicago": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "soule-to-soule-chicago": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "wolfhound-chicago": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "ellys-glenview": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "hidden-manna-matteson": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "rays-bbq-chicago": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
     "1875-french-lick": {
       "hours": "no complete location-specific schedule"
     },
@@ -149,15 +360,35 @@
       "hours": "no complete location-specific schedule"
     },
     "italian-prime-depew": {
-      "price": "price unavailable or ambiguous",
-      "hours": "no complete location-specific schedule",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "monterey-nyc": {
       "hours": "The read operation timed out"
     },
     "slims-bal-harbour": {
       "hours": "no complete location-specific schedule"
+    },
+    "makse-vacaville": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "melting-pot-bellevue": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "melting-pot-tacoma": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
+    },
+    "osteria-capri-downers-grove": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule",
+      "dish": "check menu or possible removal"
     },
     "evangelines-st-louis": {
       "hours": "no complete location-specific schedule"
@@ -182,9 +413,9 @@
       "hours": "no complete location-specific schedule"
     },
     "steakhouse-85-new-brunswick": {
-      "price": "price unavailable or ambiguous",
+      "price": "HTTP Error 403: Forbidden",
       "hours": "The read operation timed out",
-      "dish": "check menu or possible removal"
+      "dish": "HTTP Error 403: Forbidden"
     },
     "golden-steer-las-vegas": {
       "hours": "no complete location-specific schedule"
@@ -266,6 +497,72 @@
         ]
       }
     },
+    "metropolitan-grill-seattle": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "john-howie-steak-bellevue": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "flavour-bistro-duvall": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "The read operation timed out",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "cask-cleaver-mount-vernon": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "toulouse-petit-seattle": {
+      "price": "price unavailable or ambiguous",
+      "hours": "The read operation timed out",
+      "dish": "check menu or possible removal"
+    },
+    "woodblock-redmond": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "lobster-shop-tacoma": {
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
+    },
+    "13-coins-bellevue": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "13-coins-seatac": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "13-coins-pioneer-square": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "portage-bay-roosevelt": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "no complete location-specific schedule",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "portage-bay-south-lake-union": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "no complete location-specific schedule",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "portage-bay-ballard": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "no complete location-specific schedule",
+      "dish": "HTTP Error 403: Forbidden"
+    },
+    "portage-bay-on-65th": {
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "no complete location-specific schedule",
+      "dish": "HTTP Error 403: Forbidden"
+    },
     "brennans-new-orleans": {
       "price": "price unavailable or ambiguous"
     },
@@ -279,12 +576,14 @@
       "hours": "no complete location-specific schedule"
     },
     "sperrys-belle-meade": {
-      "price": "price unavailable or ambiguous",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "sperrys-cool-springs": {
-      "price": "price unavailable or ambiguous",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "tableau-new-orleans": {
       "hours": "no complete location-specific schedule"
@@ -303,8 +602,9 @@
       "hours": "no complete location-specific schedule"
     },
     "table-100-flowood": {
-      "price": "price unavailable or ambiguous",
-      "hours": "no complete location-specific schedule"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "no complete location-specific schedule",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "woodys-tupelo": {
       "price": "HTTP Error 403: Forbidden",
@@ -328,9 +628,9 @@
       "hours": "no complete location-specific schedule"
     },
     "prim-longview": {
-      "price": "price unavailable or ambiguous",
-      "hours": "no complete location-specific schedule",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "florida-keys-marathon": {
       "hours": "no complete location-specific schedule"
@@ -351,19 +651,19 @@
       "hours": "no complete location-specific schedule"
     },
     "el-gaucho-seattle": {
-      "price": "price unavailable or ambiguous",
-      "hours": "no complete location-specific schedule",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "el-gaucho-bellevue": {
-      "price": "price unavailable or ambiguous",
-      "hours": "no complete location-specific schedule",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "el-gaucho-portland": {
-      "price": "price unavailable or ambiguous",
-      "hours": "no complete location-specific schedule",
-      "dish": "check menu or possible removal"
+      "price": "HTTP Error 403: Forbidden",
+      "hours": "HTTP Error 403: Forbidden",
+      "dish": "HTTP Error 403: Forbidden"
     },
     "delmonico-las-vegas": {
       "price": "price unavailable or ambiguous",
