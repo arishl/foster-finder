@@ -43,7 +43,7 @@
         "17:45-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "arnauds-new-orleans",
@@ -83,7 +83,7 @@
         "17:30-21:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "brennans-houston",
@@ -129,7 +129,7 @@
         "16:00-21:30"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "berns-tampa",
@@ -187,7 +187,7 @@
         "18:00-23:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "sperrys-belle-meade",
@@ -571,8 +571,8 @@
         "16:00-00:00"
       ]
     ],
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "1875-french-lick",
@@ -611,7 +611,7 @@
         "17:00-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "golden-steer-nyc",
@@ -650,7 +650,7 @@
         "17:00-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "italian-prime-depew",
@@ -756,7 +756,7 @@
         "17:00-22:30"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "slims-bal-harbour",
@@ -795,7 +795,7 @@
         "16:00-23:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "iron-gate-belmont",
@@ -1071,7 +1071,7 @@
     ],
     "phone": "5104443456",
     "variant": true,
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "hobees-palo-alto",
@@ -1754,8 +1754,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-bloomfield-hills",
@@ -1797,8 +1797,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-boston",
@@ -1840,8 +1840,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-burr-ridge",
@@ -1883,8 +1883,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-cincinnati",
@@ -1926,8 +1926,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-columbus",
@@ -1969,8 +1969,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-englewood",
@@ -2012,8 +2012,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-fort-wayne",
@@ -2055,8 +2055,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-indianapolis",
@@ -2098,8 +2098,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-lincolnshire",
@@ -2141,8 +2141,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-pittsburgh",
@@ -2184,8 +2184,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "eddie-merlots-warrenville",
@@ -2227,8 +2227,8 @@
     ],
     "note": "Listed on the dessert menu. Regular dinner hours shown.",
     "price": 18.0,
-    "priceChecked": "2026-12-29",
-    "hoursChecked": "2026-12-29"
+    "priceChecked": "2026-12-30",
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "mirabella-chicago",
@@ -2328,7 +2328,7 @@
         "16:30-20:30"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "judes-crystal-lake",
@@ -3325,7 +3325,7 @@
         "16:00-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "giannis-wayzata",
@@ -3366,7 +3366,7 @@
         "16:00-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "carbones-hartford",
@@ -3430,7 +3430,7 @@
         "16:00-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "occidental-washington",
@@ -3501,7 +3501,7 @@
         "17:00-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "mendenhall-inn",
@@ -3563,7 +3563,7 @@
         "15:00-20:30"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "fava-glen-mills",
@@ -3663,7 +3663,7 @@
         "10:00-21:30"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "steakhouse-85-new-brunswick",
@@ -3744,7 +3744,7 @@
         "16:30-21:45"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "hugos-cellar-las-vegas",
@@ -3825,7 +3825,7 @@
         "17:30-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "porterhouse-san-mateo",
@@ -3929,7 +3929,7 @@
         "11:00-23:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "buzzard-billys-lincoln",
@@ -3993,7 +3993,7 @@
         "14:00-23:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "olivias-jonesville",
@@ -4070,7 +4070,7 @@
         "12:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "afton-house-inn",
@@ -4232,7 +4232,7 @@
         "17:00-21:30"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "stonehouse-montecito",
@@ -4985,7 +4985,7 @@
         "11:00-21:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "dickie-brennans-new-orleans",
@@ -5024,7 +5024,7 @@
         "17:00-21:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "arabellas-winter-haven",
@@ -5068,7 +5068,7 @@
         "17:00-21:30"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "kiepersol-tyler",
@@ -5129,7 +5129,7 @@
         "17:00-21:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "tonys-houston",
@@ -5325,7 +5325,7 @@
         "10:00-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "nineteen-86-glendale",
@@ -5518,7 +5518,7 @@
         "11:30-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "seagars-miramar-beach",
@@ -5600,7 +5600,7 @@
         "17:00-21:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "bon-ami-denver",
@@ -5648,7 +5648,7 @@
         "17:00-21:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   },
   {
     "id": "steakhouse-10-englewood",
@@ -5732,7 +5732,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-gilbert",
@@ -5773,7 +5773,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-park-meadows",
@@ -5814,7 +5814,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-coral-gables",
@@ -5855,7 +5855,7 @@
         "16:00-23:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-oak-brook",
@@ -5896,7 +5896,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-schaumburg",
@@ -5937,7 +5937,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-vernon-hills",
@@ -5978,7 +5978,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-raleigh",
@@ -6019,7 +6019,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-cool-springs",
@@ -6060,7 +6060,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-domain-northside",
@@ -6101,7 +6101,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-downtown",
@@ -6142,7 +6142,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-frisco",
@@ -6183,7 +6183,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-grapevine",
@@ -6224,7 +6224,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-park-district",
@@ -6265,7 +6265,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-baybrook",
@@ -6306,7 +6306,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-champions",
@@ -6347,7 +6347,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-katy",
@@ -6388,7 +6388,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-memorial-city",
@@ -6429,7 +6429,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-sugar-land",
@@ -6470,7 +6470,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-the-woodlands",
@@ -6511,7 +6511,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-la-cantera",
@@ -6552,7 +6552,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "perrys-short-pump",
@@ -6593,7 +6593,7 @@
         "16:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "el-gaucho-tacoma",
@@ -6706,7 +6706,7 @@
         "11:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "copelands-slidell",
@@ -6747,7 +6747,7 @@
         "11:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "copelands-jefferson",
@@ -6788,7 +6788,7 @@
         "11:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "copelands-kenner",
@@ -6829,7 +6829,7 @@
         "11:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "copelands-harvey",
@@ -6870,7 +6870,7 @@
         "11:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "copelands-houma",
@@ -6911,7 +6911,7 @@
         "11:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "copelands-shreveport",
@@ -6952,7 +6952,7 @@
         "11:00-22:00"
       ]
     ],
-    "hoursChecked": "2026-12-29"
+    "hoursChecked": "2026-12-30"
   },
   {
     "id": "copelands-jacksonville",
@@ -6993,6 +6993,6 @@
         "10:00-22:00"
       ]
     ],
-    "priceChecked": "2026-12-29"
+    "priceChecked": "2026-12-30"
   }
 ]
