@@ -87,13 +87,14 @@
     "https://www.porterhousesanmateo.com/pdf/Dinner Menu FALL 2026.pdf": "URL can't contain control characters. '/pdf/Dinner Menu FALL 2026.pdf' (found at least ' ')",
     "https://www.themetropolitangrill.com/gameday-sunday-brunch/": "HTTP Error 404: Not Found",
     "https://www.porterhousesanmateo.com/pdf/3-Course Private Dining Menus Fall-Winter 2026.pdf": "URL can't contain control characters. '/pdf/3-Course Private Dining Menus Fall-Winter 2026.pdf' (found at least ' ')",
-    "https://www.porterhousesanmateo.com/pdf/4-Course Private Dining Menus Fall - Winter 2026.pdf": "URL can't contain control characters. '/pdf/4-Course Private Dining Menus Fall - Winter 2026.pdf' (found at least ' ')"
+    "https://www.porterhousesanmateo.com/pdf/4-Course Private Dining Menus Fall - Winter 2026.pdf": "URL can't contain control characters. '/pdf/4-Course Private Dining Menus Fall - Winter 2026.pdf' (found at least ' ')",
+    "https://www.lobstershop.com/wp-content/uploads/LS-12.30-Twilight.pdf": "HTTP Error 404: Not Found"
   },
   "leads": [
     {
       "url": "https://favaglenmills.com/west-hollywood-hollywood-los-angeles-weho-robby-s-west-hollywood-food-menu?menu_id=58000",
       "searchArea": "California",
-      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho",
+      "excerpt": "Bananas Foster *\n$18.00/pp\nVanilla Ice Cream\nStrawberries Romanoff *\n$18.00/pp\nPistachio Gelato\nPhiladelphia Cheesecake\n$14.00\nWi",
       "possibleVariation": false,
       "priceCandidate": null
     },
@@ -268,21 +269,21 @@
     {
       "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=58000",
       "searchArea": "California",
-      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho",
+      "excerpt": "Bananas Foster *\n$18.00/pp\nVanilla Ice Cream\nStrawberries Romanoff *\n$18.00/pp\nPistachio Gelato\nPhiladelphia Cheesecake\n$14.00\nWi",
       "possibleVariation": false,
       "priceCandidate": null
     },
     {
       "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=125167",
       "searchArea": "California",
-      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho",
+      "excerpt": "Bananas Foster *\n$18.00/pp\nVanilla Ice Cream\nStrawberries Romanoff *\n$18.00/pp\nPistachio Gelato\nPhiladelphia Cheesecake\n$14.00\nWi",
       "possibleVariation": false,
       "priceCandidate": null
     },
     {
       "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=134464",
       "searchArea": "California",
-      "excerpt": "Bananas Foster *\n$15.00/pp\ntableside flamb\u00e9, Banana Liqueur, Dark Rum Flamb\u00e9, Vanilla Gelato\nChef\u2019s Flamb\u00e9 *\n$18.00/pp\nChef\u2019s cho",
+      "excerpt": "Bananas Foster *\n$18.00/pp\nVanilla Ice Cream\nStrawberries Romanoff *\n$18.00/pp\nPistachio Gelato\nPhiladelphia Cheesecake\n$14.00\nWi",
       "possibleVariation": false,
       "priceCandidate": null
     },
