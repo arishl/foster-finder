@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T18:59:57.551058+00:00",
+  "at": "2027-01-01T19:02:19.994874+00:00",
   "restaurants": 152,
   "states": [
     "AL",
@@ -53,9 +53,8 @@
       "hours": "no complete location-specific schedule"
     },
     "brendas-oakland": {
-      "price": "HTTP Error 502: Bad Gateway",
-      "hours": "HTTP Error 502: Bad Gateway",
-      "dish": "HTTP Error 502: Bad Gateway"
+      "price": "price unavailable or ambiguous",
+      "hours": "no complete location-specific schedule"
     },
     "scotts-jack-london-oakland": {
       "price": "price unavailable or ambiguous"

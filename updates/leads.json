@@ -267,21 +267,21 @@
       "priceCandidate": null
     },
     {
-      "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=58000",
+      "url": "https://favaglenmills.com/-food-menu?menu_id=58000",
       "searchArea": "California",
       "excerpt": "Bananas Foster *\n$18.00/pp\nVanilla Ice Cream\nStrawberries Romanoff *\n$18.00/pp\nPistachio Gelato\nPhiladelphia Cheesecake\n$14.00\nWi",
       "possibleVariation": false,
       "priceCandidate": null
     },
     {
-      "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=125167",
+      "url": "https://favaglenmills.com/-food-menu?menu_id=125167",
       "searchArea": "California",
       "excerpt": "Bananas Foster *\n$18.00/pp\nVanilla Ice Cream\nStrawberries Romanoff *\n$18.00/pp\nPistachio Gelato\nPhiladelphia Cheesecake\n$14.00\nWi",
       "possibleVariation": false,
       "priceCandidate": null
     },
     {
-      "url": "https://favaglenmills.com/glen-mills-glen-mills-fava-ristorante-italiano-food-menu?menu_id=134464",
+      "url": "https://favaglenmills.com/-food-menu?menu_id=134464",
       "searchArea": "California",
       "excerpt": "Bananas Foster *\n$18.00/pp\nVanilla Ice Cream\nStrawberries Romanoff *\n$18.00/pp\nPistachio Gelato\nPhiladelphia Cheesecake\n$14.00\nWi",
       "possibleVariation": false,
@@ -507,16 +507,9 @@
     {
       "url": "https://storyvillechicago.com/menu/",
       "searchArea": "Chicagoland",
-      "excerpt": "Bananas Foster Topped Cheesecake\n$15.00\nBananas Foster\n$14.00\nBread Pudding\n$12.00\nAffogato\n$9.00\nGrasshopper\n$16.00\nBananas Fost",
+      "excerpt": "Bananas Foster Topped Cheesecake\n$15.00\nBananas Foster\n$14.00\nBread Pudding\n$12.00\nAffogato\n$9.00\nTawny Port\n$10.00\nFernet-Branca",
       "possibleVariation": false,
       "priceCandidate": 14.0
-    },
-    {
-      "url": "https://storyvillechicago.com/menu/lulus-menu/",
-      "searchArea": "Chicagoland",
-      "excerpt": "Bananas Foster Martini 18\nAged rum, cr\u00e8me de banane, banana cream, nutmeg, whipped cream & caramel.\nFernet-Branca 12\nIntensely bi",
-      "possibleVariation": true,
-      "priceCandidate": null
     },
     {
       "url": "https://www.meltingpot.com/restaurant-menu-allergen-and-sensitivites.aspx",
